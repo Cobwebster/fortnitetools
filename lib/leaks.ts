@@ -61,13 +61,13 @@ export const leaks: LeakPost[] = [
   {
     slug: 'fortnite-out-of-time-live-event-captain-x-reveal',
     title:
-      'Fortnite Out of Time Live Event — Dec 5 Captain X Reveal, Times & Treasure Hour',
+      'Fortnite Out of Time Live Event (Dec 5): Times, Free Gold Captain Skin & Captain X Reveal',
     excerpt:
-      'Epic’s Out of Time finale is 5 Dec 2026 at 2 PM ET (7 PM UK). Special Treasure Hour 11 AM–1:20 PM ET; Captain X’s masked identity is revealed. Watching — Chapter 8 same day; attendance rewards unannounced.',
+      'Official: Chapter Finale — Out Of Time is 5 Dec 2026. Doors 1:20 PM ET (6:20 PM UK); event 2:00 PM ET (7:00 PM UK). Attend for one random unowned Gold Captain outfit this season. Captain X unmasks in a one-time musical performance; The Foundation returns. Final Treasure Hours get season-high boosts (details next week).',
     category: 'season',
     status: 'watching',
     date: '2026-11-28',
-    readTime: 8,
+    readTime: 10,
     featured: true,
     image: '/images/guides/treasure-hunters.jpg',
     tags: [
@@ -80,96 +80,133 @@ export const leaks: LeakPost[] = [
       'fortnite special treasure hour december 5',
       'fortnite finale 2 pm et',
       'fortnite chapter 8 live event',
+      'fortnite free gold captain outfit',
+      'out of time doors open',
+      'the foundation fortnite event',
     ],
     content: `
-## Update — 28 November: Out of Time locked for 5 December
+## Update — 28 November: Epic reveals event details
 
-Epic’s own promo copy on **28 November 2026** puts the season/chapter wrap in plain language: **“We’re Almost Out of Time. Don’t be late!”** The finale **“can’t wait,”** the end of an era **“never sounded so good,”** and players will **find out who’s behind the mask on Dec 5.** In short: a **live event on Saturday 5 December 2026** where the masked **Captain X** identity is revealed.
+Epic’s official **[Out of Time Chapter Finale Event](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)** post (28 November 2026) locks in the show, the free attendance reward, doors-open time, and story beats. Key points:
 
-Epic also confirmed the day’s combat-loot beat: a **special Treasure Hour from 11 AM to 1:20 PM ET** (**16:00–18:20 UK**), then the **Out of Time** event itself at **2 PM ET**.
+- The event playlist is named **Chapter Finale — Out Of Time**, dated **Saturday 5 December 2026**
+- Official trailer tagline: **“Who’s Captain X? What’s inside the Mega Chest? What happens to the Seven? Find out on 12.5.26”** — so the **Mega Chest** and **the Seven** are part of the story
+- Epic says **The Foundation** returns during the event
+- **Free reward:** everyone who attends gets **one random Gold Captain outfit from this season that they do not already own**, plus the **Out of Time Loading Screen**
+- Captain X’s identity is revealed in a **one-time-only musical performance**. Epic: **“It’s the end of Chapter 7 and the beginning of something new…”**
+- **Doors open 1:20 PM ET** (**18:20 UK**); the event **starts 2:00 PM ET** (**19:00 UK**)
+- **Final Treasure Hours** before the show will carry the season’s **highest Pirate Shop Access and treasure drop-rate boosts**; Epic will share exact multipliers **“next week”**
+- Epic newsfeed line: **“The epic conclusion of all Fortnite Chapters begins December 5”** — that wording has fuelled talk that the finale wraps the whole chapter era before Chapter 8; do **not** overclaim beyond the quote
+- An Epic staffer publicly teased that Chapter 8’s new map has a **snow biome** (“Every good new map has a snow biome”) — a **tease**, not a full map reveal. More event teasers were flagged to drop on **30 November**
+
+Earlier same-day promo still stands: **“We’re Almost Out of Time. Don’t be late!”** and the end of an era **“never sounded so good.”**
+
+## Free Gold Captain outfit (official attendance reward)
+
+Per Epic’s finale post, **everyone who attends** the **5 December** end event receives:
+
+1. **One random Gold Captain outfit from this season that you do not already own**
+2. The **Out of Time Loading Screen**
+
+In plain words: the grant is **random**, pulled only from **this season’s Gold Captain outfits you have not unlocked yet** — you do not pick which one. Epic’s listed pool: **Solid Gold Miku**, **Solid Gold Kasane Teto**, **Solid Gold A$AP Rocky**, **Solid Gold Lil Uzi Vert**, and **Solid Gold Captain X**. For how those gold skins sit in the live Treasure Hunters chest economy (Golden Week unvault, Treasure Hours multipliers), see **[Golden Week](/leaks/fortnite-golden-week-november-2026)** and **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
+
+This attendance grant is **separate** from Community Day login cosmetics and Twitch Drops on the same calendar day — those tracks are on the **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** page.
 
 ## When is the Fortnite Out of Time event?
 
-| Region | Out of Time start |
-| --- | --- |
-| **US Eastern (ET, UTC−5)** | **5 Dec · 2:00 PM** |
-| **US Pacific (PT, UTC−8)** | **5 Dec · 11:00 AM** |
-| **UK (GMT, UTC+0)** | **5 Dec · 7:00 PM** |
-| **Central Europe (CET, UTC+1)** | **5 Dec · 8:00 PM** |
-| **Mexico City (UTC−6)** | **5 Dec · 1:00 PM** |
-| **Manila (PHT, UTC+8)** | **6 Dec · 3:00 AM** |
+| Region | Doors open | Event starts |
+| --- | --- | --- |
+| **US Eastern (ET, UTC−5)** | **5 Dec · 1:20 PM** | **5 Dec · 2:00 PM** |
+| **US Pacific (PT, UTC−8)** | **5 Dec · 10:20 AM** | **5 Dec · 11:00 AM** |
+| **UK (GMT, UTC+0)** | **5 Dec · 6:20 PM** | **5 Dec · 7:00 PM** |
+| **Central Europe (CET, UTC+1)** | **5 Dec · 7:20 PM** | **5 Dec · 8:00 PM** |
+| **Mexico City (UTC−6)** | **5 Dec · 12:20 PM** | **5 Dec · 1:00 PM** |
+| **Manila (PHT, UTC+8)** | **6 Dec · 2:20 AM** | **6 Dec · 3:00 AM** |
 
-Same-day special Treasure Hour (before the show):
+Join via Discover → the **Out of Time** / **Chapter Finale — Out Of Time** playlist on console, PC, and mobile. Epic advises getting there early: while waiting you can **explore the map**, **duel squadmates**, and **find hidden secrets on unexplored islands**. Once the pre-show begins, **other By Epic playlists are unavailable** until the event wraps — finish BR matches before **1:20 PM ET**.
+
+Same-day special Treasure Hour (before doors):
 
 | Region | Special Treasure Hour |
 | --- | --- |
 | **ET** | **11:00 AM – 1:20 PM** |
 | **UK (GMT)** | **16:00 – 18:20** |
 
-Odds / multipliers for that special window are **not announced** — see [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours).
+Epic says these **final Treasure Hours** before the event will have the **highest Pirate Shop Access and treasure drop-rate boosts of the season**. Exact multipliers are **not announced yet** — Epic said it will share more details **next week**. Keep that consistent with the **11 AM–1:20 PM ET** window already on this page; live schedule notes: [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours).
 
 ## What’s confirmed vs rumoured
 
-**Confirmed (Epic / in-game systems we already cover):**
-- A **5 December** finale live event branded **Out of Time**
-- **Captain X’s** masked identity is part of that reveal (“who’s behind the mask”)
-- Special **Treasure Hour** **11 AM–1:20 PM ET**, event at **2 PM ET**
-- **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** is still dated **5 December 2026** (scheduling leak that has held through late November) — treat the finale as ending the current Treasure Hunters / Chapter 7 stretch **ahead of** Chapter 8. Exact downtime / queue minutes for the chapter flip are **not announced**
-- Same crowded calendar day: **[Crew changes + N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** (Golden Community ’Brella login window from **9 AM ET**, Golden Jonesy Twitch Drops)
-- **Solid Gold Captain X** is in the **[Golden Week](/leaks/fortnite-golden-week-november-2026)** chest pool (28 Nov–5 Dec) — also covered on [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
+**Confirmed (Epic):**
+- Playlist **Chapter Finale — Out Of Time** on **5 December 2026**
+- **Doors 1:20 PM ET** · event **2:00 PM ET**
+- **Captain X** unmasks in a **one-time-only musical performance**
+- Story beats include the **Mega Chest**, **the Seven**, and **The Foundation** returning
+- **Free** random unowned **Gold Captain** outfit + **Out of Time Loading Screen** for attendees ([Epic post](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5))
+- Final Treasure Hours get **season-high** Access / treasure boosts (exact numbers **next week**)
+- Special Treasure Hour clock **11 AM–1:20 PM ET** ahead of the show
+- Same crowded day: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** login window from **9 AM ET**, Golden Jonesy Twitch Drops, **[Crew changes + N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)**
+- **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** still dated **5 December 2026** (scheduling leak) — treat Out of Time as ending Treasure Hunters / Chapter 7 **ahead of** Chapter 8; downtime minutes **not announced**
 
-**Not confirmed:**
-- Exact event length, script beats, or map set pieces
-- Whether attendance grants a free cosmetic / XP / loading screen — **rewards for attending are unannounced**
-- Exact maintenance start after the show
+**Tease / rumour (labelled):**
+- Epic newsfeed **“The epic conclusion of all Fortnite Chapters begins December 5”** — community talk that this wraps the whole chapter era; stick to the quote
+- Epic staffer **snow biome** hint for the Chapter 8 map — **tease only**
+- More event teasers expected **30 November**
+- Exact show length, full script, and post-event maintenance start — **not announced**
 
 ## Captain X teasers (reported 27–28 Nov)
 
-Captain X teasers have been showing up on big streamer broadcasts. On **28 November**, Captain X appeared on **Kai Cenat’s** stream with the message **“December 5th — Don’t Be Late.”** Earlier, Captain X had been seen alongside **Lil Wayne**. Treat those as public teaser appearances, not as a name reveal — the mask stays on until the **5 Dec** show.
+Captain X teasers have been showing up on big streamer broadcasts. On **28 November**, Captain X appeared on **Kai Cenat’s** stream with the message **“December 5th — Don’t Be Late.”** Earlier, Captain X had been seen alongside **Lil Wayne**. Treat those as public teaser appearances, not as a name reveal — the mask stays on until the **5 Dec** musical performance.
 
 ## Fan theory (speculation only — not a leak)
 
-**Label clearly:** the following is a **fan theory**, **not** a datamine confirmation and **not** an Epic announcement.
+**Label clearly:** the following is a **fan theory**, **not** a datamine confirmation and **not** an Epic identity announcement.
 
-Many players theorise Captain X is a **music artist**, with **Drake** often named, because of the **Lil Wayne** teaser pairing and because a Jam Track tied to Captain X is **“I Follow Rivers”** by **Lykke Li** — a song Drake samples on **“Janice STFU.”** That chain is community speculation only. **Nothing is confirmed** about who is under the mask until Epic shows it on **5 December**.
+Many players theorise Captain X is a **music artist**, with **Drake** often named, because of the **Lil Wayne** teaser pairing and because a Jam Track tied to Captain X is **“I Follow Rivers”** by **Lykke Li** — a song Drake samples on **“Janice STFU.”** Epic’s confirmation that the reveal is a **one-time-only musical performance**, plus **“the end of Chapter 7 and the beginning of something new…”**, **strengthens** that musician theory but **does not confirm** who is under the mask. **Nothing is confirmed** about the identity until Epic shows it on **5 December**.
 
 ## How to watch / tips
 
-1. Be **logged in early** on **5 December** — Community Day login rewards start at **9 AM ET** ([details](/leaks/fortnite-community-day-golden-umbrella)), and the special Treasure Hour opens at **11 AM ET**.
-2. Queue for the event lobby with time to spare before **2 PM ET**. Past Fortnite finales **may** have limited capacity; join early rather than at the last minute.
-3. Finish Treasure Hunters goals you care about (Pirate Shop Access, gold chests, weekly quests) before the wrap — Golden Week chest hunting notes: [Golden Week](/leaks/fortnite-golden-week-november-2026).
-4. Watch in-client MOTD / [News](/news) and [Status](/status) on the day for any last-minute playlist or downtime wording.
-5. Do **not** plan around attendance rewards until Epic names them — they are **unannounced**.
+1. Be **logged in early** on **5 December** — Community Day login rewards start at **9 AM ET** ([details](/leaks/fortnite-community-day-golden-umbrella)); the special Treasure Hour opens at **11 AM ET**.
+2. Finish any last BR matches **before 1:20 PM ET** — other By Epic playlists lock once the pre-show starts.
+3. Queue the **Out of Time** playlist when **doors open at 1:20 PM ET** (**6:20 PM UK**). Epic says get there early; explore, duel, and hunt island secrets while you wait for **2:00 PM ET**.
+4. Attend if you want the **free random Gold Captain outfit** — you must be in the event; login-only Community Day rewards are a separate track.
+5. Finish Treasure Hunters goals you care about before the wrap — Golden Week chest notes: [Golden Week](/leaks/fortnite-golden-week-november-2026).
+6. Watch in-client MOTD / [News](/news) and [Status](/status) on the day for last-minute playlist or downtime wording.
 
 ## Same-day stack (5 December)
 
 | Beat | What we know | Page |
 | --- | --- | --- |
-| Special Treasure Hour | **11 AM–1:20 PM ET** · multipliers **not announced** | [Power Hours](/leaks/pirate-shop-power-hours) |
-| Out of Time live event | **2 PM ET** · Captain X reveal | This page |
-| Community Day | Login from **9 AM ET** until the end-of-chapter event wraps; Golden Jonesy Twitch Drops through **7 Dec 9 AM ET** | [Community Day](/leaks/fortnite-community-day-golden-umbrella) |
+| Special / final Treasure Hours | **11 AM–1:20 PM ET** · season-**highest** boosts; exact multipliers **next week** | [Power Hours](/leaks/pirate-shop-power-hours) |
+| Out of Time live event | Doors **1:20 PM ET** · starts **2:00 PM ET** · Captain X musical reveal · free Gold Captain outfit | This page |
+| Community Day | Login from **9 AM ET**; Golden Jonesy Twitch Drops through **7 Dec 9 AM ET** | [Community Day](/leaks/fortnite-community-day-golden-umbrella) |
 | Crew overhaul | Official **5 Dec** start; **N.E.K.O.** final Crew Pack | [Crew / N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin) |
-| Chapter 8 Season 1 | Still dated **5 Dec** (scheduling leak); downtime timing cautious / unannounced | [Chapter 8 dates](/leaks/fortnite-chapter-8-season-2-release-date) |
+| Chapter 8 Season 1 | Still dated **5 Dec** (scheduling leak); snow-biome **tease** only | [Chapter 8 dates](/leaks/fortnite-chapter-8-season-2-release-date) |
 
 ## Quick FAQ
 
 **When is the Fortnite live event?**
-**Saturday 5 December 2026 at 2 PM ET** (**7 PM UK / 11 AM PT**). Epic brands it **Out of Time**.
+**Saturday 5 December 2026 at 2:00 PM ET** (**7:00 PM UK / 11:00 AM PT**). The playlist is **Chapter Finale — Out Of Time**.
+
+**What time do doors open?**
+**1:20 PM ET** on **5 December** (**6:20 PM UK / 10:20 AM PT**). Epic advises arriving early to explore, duel, and find secrets before the **2:00 PM ET** start.
 
 **What time is it in the UK?**
-**7:00 PM GMT** on **5 December**. The special Treasure Hour before it is **16:00–18:20 UK**.
+Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before it is **16:00–18:20 UK**.
+
+**Do you get a free skin for watching the Fortnite live event?**
+**Yes (official).** Attend and you get **one random Gold Captain outfit from this season that you do not already own**, plus the **Out of Time Loading Screen**. It is random among unowned season Gold Captains — you do not choose. Context: [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Power Hours](/leaks/pirate-shop-power-hours).
+
+**Is The Foundation in the event?**
+**Yes** — Epic says **The Foundation** returns during Out of Time.
 
 **Who is Captain X?**
-**Unknown.** Epic says the **5 December** finale reveals who’s behind the mask. Streamer teasers (including Kai Cenat’s **“Don’t Be Late”** note) do not name the person. Music-artist / Drake chatter is **fan speculation only**.
+**Unknown until 5 December.** Epic will reveal who’s behind the mask in a **one-time-only musical performance**. Streamer teasers do not name the person. Music-artist / Drake chatter is **fan speculation only** — the musical-performance framing strengthens that theory but does **not** confirm an identity.
 
 **Is there a special Treasure Hour?**
-**Yes** — Epic lists **11 AM to 1:20 PM ET** on **5 December**, right before Out of Time. Multipliers for that window are **not announced**.
+**Yes** — **11 AM to 1:20 PM ET** on **5 December**, right before doors. Epic says these final hours get the season’s **highest** Pirate Shop Access and treasure boosts; exact multipliers land **next week**.
 
 **Is this the end of Chapter 7?**
-Treat Out of Time as the **end-of-era / Treasure Hunters finale** ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. Exact downtime timing for the chapter flip is **not announced**.
-
-**Do you get rewards for attending?**
-**Unannounced.** Do not assume a free skin or umbrella from the live event itself — Community Day login / Twitch rewards are a **separate** Epic track.
+Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. The newsfeed line about the **“epic conclusion of all Fortnite Chapters”** is quoted as-is — do not treat it as a full lore manifesto beyond Epic’s words. Exact downtime for the chapter flip is **not announced**.
 
 **Filed / updated:** 28 November 2026. Status: **Watching**.
 `,
@@ -1238,41 +1275,43 @@ Wave 2 first showed in **13 Nov** files. Pre-launch dumps listed glowing Kiriko 
   {
     slug: 'scott-pilgrim-fortnite-collab-leak',
     title:
-      'Scott Pilgrim x Fortnite: Official Shop Date 29 Nov UK (Scott & Ramona)',
+      'Scott Pilgrim x Fortnite — Out Now: Scott & Ramona Bundle Price (3,200 VB)',
     excerpt:
-      'Official: Epic’s weekly Item Shop preview dates Scott Pilgrim & Ramona Flowers for “November 28” US — that is 7 PM ET on 28 Nov / 00:00 UK on 29 Nov 2026. Graphic-novel looks confirmed in the 24 Nov trailer. Named file cosmetics include Power of Love, Scott’s Bass, Large Hammer, Titanium Baseball Bat, Love’s Level Up. Prices still unannounced. Scott Pilgrim Cup (25 Nov) could unlock Scott early.',
+      'Shipped: Scott Pilgrim and Ramona Flowers hit the Item Shop at 00:00 UK on 29 Nov 2026 (7 PM ET 28 Nov), as Epic’s preview said. Scott Pilgrim & Ramona Flowers bundle is 3,200 V-Bucks. Individual item prices not reported here. Graphic-novel looks; named file cosmetics listed below.',
     category: 'cosmetics',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-25',
-    confirmedDate: '2026-11-24',
+    confirmedDate: '2026-11-29',
     readTime: 7,
     featured: true,
     image: '/images/guides/block-party.webp',
     tags: [
       'scott pilgrim fortnite',
-      'scott pilgrim fortnite leak',
+      'scott pilgrim fortnite out now',
       'scott pilgrim fortnite trailer',
       'ramona flowers fortnite',
       'ramona flowers fortnite skin',
-      'scott pilgrim fortnite release date',
+      'scott pilgrim fortnite price',
+      'scott pilgrim ramona bundle 3200',
       'fortnite scott pilgrim skins',
       'scott pilgrim cup fortnite',
       'fortnite lego style collab',
       'power of love sword fortnite emote',
     ],
     content: `
-## Update — 27 November: official shop date (29 Nov UK)
+## Update — 29 November: shipped
 
-**Scott Pilgrim** and **Ramona Flowers** are **officially** dated by Epic’s **weekly Item Shop preview** (posted **26 November 2026**) for **“November 28”** on Epic’s **US** shop card:
+**Scott Pilgrim** and **Ramona Flowers** are **live** in the Item Shop. They arrived at **00:00 UK on 29 November 2026** (**7 PM ET on 28 November**), matching Epic’s weekly Item Shop preview. The **Scott Pilgrim & Ramona Flowers** bundle is **3,200 V-Bucks**. Individual item prices were **not reported** in the sources we track — confirm singles on the [Item Shop tracker](/tools/item-shop).
 
-- **7 PM ET on 28 November 2026**
-- = **00:00 UK on 29 November 2026**
+Shop calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks).
 
-Earlier outlet posts that said **8 PM ET on 29 Nov** (**1 AM UK on 30 Nov**) are **superseded** by Epic’s preview dating — confirm the in-game countdown when the tab appears. The set is **not** in the live **27 Nov 00:00 UK** shop yet (that window shipped **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** instead). **V-Bucks prices** are still **unannounced**.
+## Path to ship
 
-On **25 November 2026**, Fortnite Competitive ran a **Scott Pilgrim Cup**. Top finishers can earn the **Scott Pilgrim** outfit, **Scott’s 1-UP** Back Bling, and a **Scott!** emoticon **early**, before the shop drop. Formats reported: Solo / Duos across Reload (Mobile) and Battle Royale / Zero Build. Eligibility notes from outlet coverage of the Compete tab: age **13+**, account level **50+**, and **2FA** enabled. Exact session times and reward thresholds vary by region — check the **Compete** tab in-game.
+Epic’s **weekly Item Shop preview** (posted **26 November 2026**) dated the set for **“November 28”** on the **US** shop card — **7 PM ET on 28 Nov** = **00:00 UK on 29 Nov**. That preview dating held. Earlier outlet posts that said **8 PM ET on 29 Nov** were wrong.
 
-A **full in-game showcase** of Scott and Ramona also circulated on the evening of **24 November**, after Epic’s trailer.
+On **25 November 2026**, Fortnite Competitive ran a **Scott Pilgrim Cup**. Top finishers could earn the **Scott Pilgrim** outfit, **Scott’s 1-UP** Back Bling, and a **Scott!** emoticon **early**, before the shop drop. Formats reported: Solo / Duos across Reload (Mobile) and Battle Royale / Zero Build. Eligibility notes from outlet coverage of the Compete tab: age **13+**, account level **50+**, and **2FA** enabled.
+
+A **full in-game showcase** of Scott and Ramona circulated on the evening of **24 November**, after Epic’s trailer.
 
 ## Creator background (24 Nov)
 
@@ -1301,7 +1340,7 @@ Around **5:10 PM UK on 23 November 2026**, teaser artwork showed **Scott Pilgrim
 
 ## Named cosmetics (in new cosmetics / files)
 
-Outfits and matching gear already named in Fortnite’s cosmetics feed (added **24 November 2026**):
+Outfits and matching gear named in Fortnite’s cosmetics feed (added **24 November 2026**). The **Scott Pilgrim** and **Ramona Flowers** outfits are in the live shop as part of the **3,200** V-Bucks bundle. Whether every row below appeared as its own shop tile in the **29 Nov** rotation is **not fully itemised here** — confirm live offers on the [Item Shop tracker](/tools/item-shop).
 
 | Item | Type |
 | --- | --- |
@@ -1318,39 +1357,39 @@ Outfits and matching gear already named in Fortnite’s cosmetics feed (added **
 | **Love's Level Up** | Emote |
 | **Scott!** | Emoticon |
 
-Trailer / showcase still support **LEGO** styles, Ramona **Goggles Off** / colour styles, and comic-style shading. Exact shop bundling waits on live tiles. **Prices** are **not announced**.
+Trailer / showcase still support **LEGO** styles, Ramona **Goggles Off** / colour styles, and comic-style shading.
 
 ## Confidence table
 
 | Claim | Status |
 | --- | --- |
-| Official Scott Pilgrim & Ramona Flowers outfits | **Confirmed** (Epic trailer, 24 Nov) |
-| Shop: Epic “November 28” US = **00:00 UK 29 Nov** | **Official** dating (preview) |
-| Named pickaxes / blings / Love's Level Up in cosmetics feed | **In files** |
+| Official Scott Pilgrim & Ramona Flowers outfits | **Shipped** (29 Nov 00:00 UK) |
+| Shop timing matched Epic preview | **Confirmed** |
+| **Scott Pilgrim & Ramona Flowers** bundle **3,200** V-Bucks | **Live** |
+| Named pickaxes / blings / Love's Level Up in cosmetics feed | **In files** (shop tile coverage cautious) |
 | Scott Pilgrim Cup early unlocks | **Reported** (25 Nov Compete) |
-| Exact V‑Buck price / leave timer | **Not announced** |
+| Individual item V‑Buck prices | **Not reported** here |
 
 ## FAQ
 
-**When is Scott Pilgrim coming to Fortnite?**
-**00:00 UK on 29 November 2026** (**7 PM ET on 28 Nov**), per Epic’s Item Shop preview. Confirm the in-game timer. Competitive players may unlock **Scott** early via the **25 Nov** Cup.
+**Is Scott Pilgrim in Fortnite yet?**
+**Yes** — live since **00:00 UK on 29 November 2026** (**7 PM ET on 28 Nov**).
 
-**Is the 8 PM ET on 29 Nov time still right?**
-Treat that as an **older outlet clock**. Prefer Epic’s **“November 28”** US preview card → **29 Nov 00:00 UK**.
+**How much does the bundle cost?**
+The **Scott Pilgrim & Ramona Flowers** bundle is **3,200 V-Bucks**. Individual prices were not reported in the sources we track — check the [Item Shop tracker](/tools/item-shop).
 
-**How much will it cost?**
-**Not announced.** Wait for the [Item Shop tracker](/tools/item-shop).
+**Could you unlock Scott early?**
+Competitive players may have unlocked **Scott** early via the **25 Nov** Scott Pilgrim Cup (outfit, **Scott’s 1-UP**, **Scott!** emoticon reported).
 
 **Graphic novel or live-action?**
 **Graphic novel** looks — confirmed in Epic’s trailer.
 
-## What to watch next
+## Related
 
-- Live tiles at the **29 Nov 00:00 UK** reset: [Item Shop tracker](/tools/item-shop)
-- Calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)
-- Same‑week: [DDLC 28 Nov UK](/leaks/doki-doki-literature-club-fortnite-leak) · [Puss shipped](/leaks/puss-in-boots-fortnite-collab-leak)
+- Live tiles: [Item Shop tracker](/tools/item-shop) · calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)
+- Same‑week: [DDLC shipped](/leaks/doki-doki-literature-club-fortnite-leak) · [Puss shipped](/leaks/puss-in-boots-fortnite-collab-leak)
 
-**Filed:** 12 November 2026. **Updated:** 27 November 2026. Status: **Watching**.
+**Filed:** 12 November 2026. **Shipped:** 29 November 2026. Status: **Shipped**.
 `,
   },
   {
@@ -1841,6 +1880,10 @@ In **Battle Royale**, on **15 November 2026** Kasane Teto’s crew arrives on **
 
 These season start dates are described as coming from **Epic’s internal scheduling**, not a public fortnite.com blog timestamp. They can still move.
 
+## Update — 29 November: Chapter 8 map snow-biome tease
+
+An Epic staffer publicly teased that Chapter 8’s **new map** has a **snow biome** (“Every good new map has a snow biome”). Treat that as a **tease**, not a full map reveal — no POI list, art dump, or official map trailer is attached to the line. Context for the same **5 Dec** wrap day: **[Out of Time live event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
+
 ## Update — 25 November
 
 **5 December 2026** is also when Epic’s official **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** land — tiered monthly V‑Bucks (1,000–1,600), **OG Pass ends**, XP boosts, and **N.E.K.O.** as the **final Crew Pack outfit**.
@@ -1915,7 +1958,10 @@ Epic has **not** shown Chapter 8 concept art or a season trailer yet. Treat the 
 **Will Chapter 8 look like Chapter 4?**
 Only a **report** says a more stylised, Chapter 4–like direction. Wait for Epic art.
 
-**Filed:** 10 November 2026. **Updated:** 26 November 2026. Status: **Watching**.
+**Is there a snow biome on the Chapter 8 map?**
+An Epic staffer **teased** a snow biome — not a full reveal. See the **29 Nov** note above and the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** page.
+
+**Filed:** 10 November 2026. **Updated:** 29 November 2026. Status: **Watching**.
 `,
   },
   {
@@ -2267,23 +2313,27 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — 28 Nov DDLC Live, Scott 29 Nov, Finale 5 Dec',
+      'Upcoming Fortnite Item Shop Leaks — 29 Nov Scott Live, Ember 1 Dec, Finale 5 Dec',
     excerpt:
-      '28 Nov 00:00 UK shop: Doki Doki Literature Club live (bundle 1,800; Monika 1,200), plus Daft Punk, Clix & Chica, and Solo Leveling: ARISE items. Coming: Scott Pilgrim & Ramona 00:00 UK 29 Nov, Ember & Blade 1 Dec, Out of Time finale 5 Dec.',
+      '29 Nov 00:00 UK shop: Scott Pilgrim & Ramona Flowers live (bundle 3,200 VB), new Kitsune Cuties kicks, more WWE skins returned, ICON Series emotes refresh, Catrin Glitch returned. Coming: Ember & Blade 1 Dec; Out of Time finale 5 Dec with a free Gold Captain outfit for attendees.',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-28',
+    date: '2026-11-29',
     readTime: 5,
     featured: true,
     image: '/images/guides/kiriko-featured.webp',
     tags: [
       'fortnite item shop leaks',
+      'fortnite item shop november 29',
       'fortnite item shop november 28',
       'fortnite item shop november 27',
       'fortnite item shop november 26',
       'fortnite item shop november 25',
       'fortnite item shop november 22',
       'fortnite item shop november 23',
+      'scott pilgrim fortnite shop',
+      'kitsune cuties fortnite',
+      'catrin glitch fortnite',
       'ddlc fortnite shop',
       'daft punk fortnite',
       'clix chica fortnite',
@@ -2310,7 +2360,27 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'mainframe break pack discount',
     ],
     content: `
-## Update — 28 November
+## Update — 29 November
+
+### 29 November shop (00:00 UK)
+
+Live Item Shop for the **29 November 2026** reset (**00:00 UK** / **7 PM ET on 28 Nov**):
+
+- **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & **Ramona Flowers** arrived — **Scott Pilgrim & Ramona Flowers** bundle **3,200** V-Bucks (individual prices not reported here)
+- New **Kitsune Cuties** kicks
+- More **WWE** skins returned
+- **ICON Series emotes** refresh
+- **Catrin Glitch** returned
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+### Coming next
+
+- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
+- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
+- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
+
+## 28 November shop
 
 ### 28 November shop (00:00 UK)
 
@@ -2322,13 +2392,6 @@ Live Item Shop for the **28 November 2026** reset (**00:00 UK** / **7 PM ET on 2
 - **Solo Leveling: ARISE** items were in the shop
 
 Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
-
-### Coming next
-
-- **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & **Ramona Flowers** — **00:00 UK on 29 November** (Epic preview **28 Nov** US = **7 PM ET on 28 Nov**)
-- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
-- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December** at **2 PM ET** (**7 PM UK**), with a special Treasure Hour **11 AM–1:20 PM ET**
-- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
 
 ## 27 November shop
 
@@ -2428,13 +2491,14 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **26 Nov (00:00 UK shop)** | Kizuna AI · NFL Touchdown Time · John Cena · Becky Lynch & Bianca Belair · carry-overs | **Landed** — **Puss not in this shop** |
 | **27 Nov (00:00 UK)** | **Puss in Boots** · Chapter 7 Highlights tabs · winter + original outfits | **Landed** · [Puss page](/leaks/puss-in-boots-fortnite-collab-leak) |
 | **28 Nov (00:00 UK)** | **DDLC** · Daft Punk · Clix & Chica · Solo Leveling: ARISE | **Landed** · [DDLC page](/leaks/doki-doki-literature-club-fortnite-leak) |
-| **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona (Epic **28 Nov** US date) | **Official** dating · [page](/leaks/scott-pilgrim-fortnite-collab-leak) |
+| **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona · Kitsune Cuties · more WWE · ICON emotes · Catrin Glitch | **Landed** · [Scott page](/leaks/scott-pilgrim-fortnite-collab-leak) |
 | **1 Dec** | **Ember & Blade** collab outfit | EGS GWP or **1,500** V-Bucks |
-| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / Chapter 8 day | Event **2 PM ET** · not a shop tile |
+| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / Chapter 8 day | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
 
 ## Already shipped (recent)
 
+- **29 Nov (00:00 UK):** **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & Ramona (**3,200** bundle) · **Kitsune Cuties** kicks · more **WWE** · **ICON Series emotes** refresh · **Catrin Glitch**
 - **28 Nov (00:00 UK):** **[DDLC](/leaks/doki-doki-literature-club-fortnite-leak)** (**1,800** bundle · Monika **1,200**) · **Daft Punk** · **Clix & Chica** · **Solo Leveling: ARISE**
 - **27 Nov (00:00 UK):** **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** (**2,400** V-Bucks bundle) · **10 Chapter 7 Highlights** shop tabs · winter-themed + original (default-era) outfits
 - **26 Nov (00:00 UK):** Kizuna AI · NFL Touchdown Time · John Cena · Becky Lynch & Bianca Belair · carry-overs (Digital Circus · Persona · Crash/Spyro · Addison) · Mainframe Break Pack discount text live
@@ -2454,7 +2518,7 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
 
-**Updated:** 28 November 2026.
+**Updated:** 29 November 2026.
 `,
   },
   {
@@ -2560,14 +2624,14 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
   {
     slug: 'pirate-shop-power-hours',
     title:
-      'Fortnite Treasure Hours: 28 Nov Golden Week Odds (15× Outfits) & Past Windows',
+      'Fortnite Treasure Hours: 28 Nov 15× Gold Windows, Final Boosts Before 5 Dec',
     excerpt:
-      'Next: Golden Week Treasure Hours on 28 Nov with 15× Gold Outfits (Epic). Past: two Treasure Hours on Sat 21 Nov — 2–4pm ET (7–9pm UK) and 9–11pm ET (2–4am UK Sun) at 1.5× Token / 7.5× Gold. Full Golden Week rundown on the Golden Week page.',
+      '28 Nov: after a long login-queue outage, Treasure Hours went live ~19:00 UK with all Gold skins 15×, vehicles & decals 10×, Pirate Shop Access 1.5× (2 hours), plus a second window after the 00:00 UK shop reset. Epic: final Treasure Hours before the 5 Dec Out of Time event get season-high boosts (details next week).',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-24',
+    date: '2026-11-28',
     confirmedDate: '2026-11-07',
-    readTime: 4,
+    readTime: 5,
     featured: true,
     image: '/images/guides/pirate-shop-access.jpg',
     tags: [
@@ -2577,15 +2641,32 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
       'pirate shop 2x boost',
       'treasure hours 2.0x',
       'treasure hours today',
+      'treasure hours november 28',
       'treasure hours november 21',
       'fortnite token boost times',
       'solid gold hatsune miku boost',
       'pirate shop token boost',
+      'final treasure hours december 5',
     ],
     content: `
+## Update — 28 November: live Golden Week windows + finale boost tease
+
+On **28 November 2026**, after a **server outage** that left players in **very long login queues**, a **Treasure Hours** window went live around **19:00 UK** with:
+
+- **All Gold skins: 15×**
+- **Vehicles & Decals: 10×**
+- **Pirate Shop Access: 1.5×**
+- Duration: **2 hours**
+
+A **second window** ran later that night after the **00:00 UK** shop reset.
+
+Those multipliers match Epic’s published Golden Week Treasure Hours odds — full pool context: [Fortnite Golden Week](/leaks/fortnite-golden-week-november-2026).
+
+**Final Treasure Hours before 5 December:** Epic says the last Treasure Hours ahead of the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** event will carry the season’s **highest Pirate Shop Access and treasure drop-rate boosts**. Exact multipliers and any clock tweaks land **“next week.”** The special window already dated on that page remains **11 AM–1:20 PM ET** (**16:00–18:20 UK**) on **5 December**, immediately before doors open at **1:20 PM ET**.
+
 ## Update — 28 November: special Treasure Hour on 5 December
 
-Epic announced a **special Treasure Hour** on **Saturday 5 December 2026** from **11 AM to 1:20 PM ET** (**16:00–18:20 UK**), immediately before the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** live event at **2 PM ET**. Odds / multipliers for this special window are **not announced** — confirm in-client if Epic posts them closer to the day.
+Epic announced a **special Treasure Hour** on **Saturday 5 December 2026** from **11 AM to 1:20 PM ET** (**16:00–18:20 UK**), immediately before the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** live event at **2 PM ET**. Season-**highest** boosts are confirmed in principle; **exact** multipliers are still **pending** Epic’s next-week details.
 
 ## Update — 24 November
 
@@ -2641,7 +2722,7 @@ They are **expected** to match **14 Nov** (**1.5× Token**, **7.5× Gold**) and 
 
 We’ll keep this page updated — future Power Hours windows and multipliers will be added here when Epic announces them.
 
-**Filed:** 4 November 2026. **Updated:** 28 November 2026. Status: **Watching** — confirm multipliers in‑client when the windows open.
+**Filed:** 4 November 2026. **Updated:** 28–29 November 2026. Status: **Watching** — confirm multipliers in‑client when the windows open.
 `,
   },
   {
@@ -2844,7 +2925,7 @@ Live catalog: [sprites](/sprites)
     slug: 'treasure-hours-fortune-sprites',
     title: 'Treasure Hours Fortune Sprite Boost',
     excerpt:
-      '14 Nov Treasure Hours ran (one window extended to 7–11pm UK). Leaked next: 21–22 November at 7.5× Gold Outfit / 1.5× Pirate Shop Access / 10× Vehicle & Decal. Confirm live multipliers in Status / MOTD.',
+      'Live schedule and multipliers now tracked on Pirate Shop Power Hours. 28 Nov Golden Week windows ran at 15× Gold / 10× vehicles / 1.5× Access; final Treasure Hours before the 5 Dec Out of Time event get season-high boosts (details next week).',
     category: 'season',
     status: 'watching',
     date: '2026-11-02',
@@ -2854,24 +2935,28 @@ Live catalog: [sprites](/sprites)
     tags: ['fortnite treasure hours', 'fortune sprites', 'power hour'],
     content: `
 ## What are Treasure Hours?
-Epic’s live weekend-style boost windows (Fortune Sprites plus Treasure Hunt prize multipliers). They are not the same as the rarer Pirate Shop Power Hours 2.0× Access windows — those live on [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours).
+Epic’s live weekend-style boost windows (Fortune Sprites plus Treasure Hunt prize multipliers). Live clocks, Golden Week **15×** Gold windows, and the **5 Dec** finale boost note all live on **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)** — keep that page as the schedule source of truth.
+
+## Update — 28–29 November
+
+**28 Nov** Golden Week Treasure Hours ran (including a window around **19:00 UK** after a login-queue outage, then a second window after the **00:00 UK** shop reset) at **Gold skins 15×**, **vehicles & decals 10×**, **Pirate Shop Access 1.5×**. Epic says the **final Treasure Hours** before the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** event on **5 December** will have the season’s **highest** boosts — exact multipliers **next week**.
 
 ## 14 November 2026 (shipped)
 
 The **14 Nov** windows ran. Reports said the first UK evening window was **extended to 7–11pm UK**, with in-game multipliers around **Pirate Shop Access 1.5×** and **Weekly Gold Outfit 7.5×** — always trust Status / MOTD for the live numbers.
 
-## What’s next (leaked)
+## Earlier leaked slots (21–22 Nov)
 
 | Window (UK) | Notes |
 | --- | --- |
-| Sat **21 Nov**, 7:00–9:00pm | Leaked |
-| Sun **22 Nov**, 2:00–4:00am | Leaked |
+| Sat **21 Nov**, 7:00–9:00pm | Past |
+| Sun **22 Nov**, 2:00–4:00am | Past |
 
-Leaked multipliers for those slots: **Gold Outfit 7.5×**, **Pirate Shop Access 1.5×**, **Vehicle & Decal 10×**.
+Leaked multipliers for those slots were **Gold Outfit 7.5×**, **Pirate Shop Access 1.5×**, **Vehicle & Decal 10×**.
 
-Links: [Pirate Shop odds](/leaks/pirate-shop-odds) · [Pirate Shop Access guide](/guides/how-to/how-to-get-pirate-shop-access-fortnite).
+Links: [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours) · [Pirate Shop odds](/leaks/pirate-shop-odds) · [Pirate Shop Access guide](/guides/how-to/how-to-get-pirate-shop-access-fortnite).
 
-**Updated:** 15 November 2026.
+**Updated:** 29 November 2026.
 `,
   },
 ]
