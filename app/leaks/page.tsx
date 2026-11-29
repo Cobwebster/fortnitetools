@@ -80,16 +80,16 @@ export default function LeaksPage() {
                 href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                 className="font-semibold text-primary hover:underline"
               >
-                Out of Time finale
+                Out of Time finale / Captain X reveal
               </Link>
-              {' '}on 5 Dec (free Gold Captain outfit for attendees),{' '}
+              {' '}on 5 Dec,{' '}
               <Link
-                href="/leaks/scott-pilgrim-fortnite-collab-leak"
+                href="/leaks/doki-doki-literature-club-fortnite-leak"
                 className="font-semibold text-primary hover:underline"
               >
-                Scott Pilgrim
+                Doki Doki Literature Club
               </Link>
-              {' '}out now (3,200 VB bundle), DDLC shipped, Golden Week live, Puss in Boots shipped 27 Nov, Crew changes + N.E.K.O. + Community Day on 5 Dec. Still watching: Winterfest, Chapter 8 on 5 Dec.
+              {' '}out now (1,800 VB bundle), Scott Pilgrim on 29 Nov, Golden Week live, Puss in Boots shipped 27 Nov, Crew changes + N.E.K.O. + Community Day on 5 Dec. Still watching: Winterfest, Chapter 8 on 5 Dec.
               Each page links out to live tools once something ships.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">
