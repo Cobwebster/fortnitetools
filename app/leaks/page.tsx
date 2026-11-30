@@ -77,26 +77,33 @@ export default function LeaksPage() {
               Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut.
               Fresh:{' '}
               <Link
+                href="/leaks/fortnite-infinite-season-1"
+                className="font-semibold text-primary hover:underline"
+              >
+                Fortnite Infinite: Season 1
+              </Link>
+              {' '}(official — 5 Dec after Out of Time; Chapters ending),{' '}
+              <Link
                 href="/leaks/fortnite-drake-captain-x"
                 className="font-semibold text-primary hover:underline"
               >
-                Drake / Captain X billboard
+                Drake / Captain X
               </Link>
-              {' '}(Toronto teaser — identity still unconfirmed),{' '}
+              {' '}(identity still unconfirmed),{' '}
               <Link
                 href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                 className="font-semibold text-primary hover:underline"
               >
                 Out of Time finale
               </Link>
-              {' '}on 5 Dec (free Gold Captain outfit for attendees),{' '}
+              {' '}on 5 Dec (free Gold Captain for attendees),{' '}
               <Link
-                href="/leaks/scott-pilgrim-fortnite-collab-leak"
+                href="/leaks/upcoming-item-shop-leaks"
                 className="font-semibold text-primary hover:underline"
               >
-                Scott Pilgrim
+                30 Nov shop
               </Link>
-              {' '}out now (3,200 VB bundle), DDLC shipped, Golden Week live, Puss in Boots shipped 27 Nov, Crew changes + N.E.K.O. + Community Day on 5 Dec. Still watching: Winterfest, Chapter 8 on 5 Dec.
+              {' '}(Black Clover / Lexa / Lady Gaga leak). Scott Pilgrim live, DDLC shipped, Golden Week live, Crew + N.E.K.O. + Community Day on 5 Dec. Still watching: Winterfest.
               Each page links out to live tools once something ships.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">

@@ -59,6 +59,128 @@ export const LEAK_STATUS_LABEL: Record<LeakStatus, string> = {
 
 export const leaks: LeakPost[] = [
   {
+    slug: 'fortnite-infinite-season-1',
+    title: 'Fortnite Infinite Season 1: Release Date (Dec 5), Map, Skins & Teasers',
+    excerpt:
+      'Epic officially announced Fortnite Infinite: Season 1 on 30 Nov 2026 — what was expected as Chapter 8. Launches Saturday 5 Dec after Out of Time. Map key art, Marvel credit, teaser codes, IRL anomalies, and Brite Bomber / Peely loading art covered.',
+    category: 'chapter',
+    status: 'watching',
+    date: '2026-11-30',
+    confirmedDate: '2026-11-30',
+    readTime: 8,
+    featured: true,
+    tags: [
+      'fortnite infinite',
+      'fortnite infinite season 1',
+      'fortnite infinite release date',
+      'fortnite infinite map',
+      'fortnite chapter 8',
+      'fortnite infinite skins',
+      'fortnite marvel infinite',
+      'fortnite infinite teasers',
+      'fortnite infinite codes',
+      'fortnite infinite season 1 date',
+      'loop island fortnite',
+      'fortnite out of time infinite',
+    ],
+    content: `
+## What Epic announced (30 November 2026)
+
+On **30 November 2026**, Epic officially announced **Fortnite Infinite: Season 1** — the next era after Chapter 7. What players widely expected as **Chapter 8** is instead branded **Fortnite Infinite**. Epic’s social channels said numbered Chapters are ending. The new logo reads **Fortnite Infinite** with an infinity symbol beside **S1**, which points to seasons continuing without chapter numbers. How updates are numbered beyond Season 1 has not been explained yet.
+
+**Fortnite Infinite: Season 1** launches on **Saturday 5 December 2026**, immediately after the Chapter 7 finale live event **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Official teaser taglines include **“The future has a beginning”**, **“Become an Infinite ♾ 12.5.26”**, and **“Battle Royale is evolving! Prepare for Infinite, coming December 5.”**
+
+## When does Fortnite Infinite Season 1 start?
+
+| Beat | Time |
+| --- | --- |
+| **Out of Time** doors / lobby | **5 Dec · 10:20 AM PT** / **1:20 PM ET** / **6:20 PM UK** |
+| **Out of Time** event start | **5 Dec · 11:00 AM PT** / **2:00 PM ET** / **7:00 PM UK** |
+| **Fortnite Infinite: Season 1** | **Saturday 5 December 2026**, right after Out of Time |
+
+Out of Time is the Chapter 7 wrap show — Captain X’s identity reveal sits there. Full event detail: **[Out of Time / Captain X](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Identity speculation: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+
+Same day also stacks **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** (including **N.E.K.O.** as the final Crew Pack outfit) and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+
+## First teaser video
+
+The first teaser video on Epic’s new Fortnite Infinite / Portals teaser website shows an object streaking through space and crash-landing on a new island. Some coverage speculates that object is the Zero Point / sliver from the Treasure Hunters story — that reading is **unconfirmed**.
+
+## Official map key art
+
+Epic posted map key art with the line **“Something big is on the horizon…”**, followed by a clean map image. Visible features include:
+
+- Turquoise coastline and sea / water, with rivers running through forests
+- A red-tree biome, beaches, and snowy mountains
+- A huge wall stretching between the mountains; the northern side beyond the wall sits under cloud / mist and is walled off
+- A thin pink beam in the distance
+- A glowing infinity symbol hanging over the island
+
+Some outlets report the island as **“Loop Island”** and the wall area as **“Barrier Bay”** — treat those as **reported labels**, not confirmed in-game POI names. Earlier leaks had already pointed at **water** returning as a major map feature, and an Epic staffer previously teased a **snow biome** for the next map — context: **[Chapter 8 / Infinite dates](/leaks/fortnite-chapter-8-season-2-release-date)**.
+
+Fan theories — for example that the map might grow over time instead of a full reset, or that the wall hints at an Attack on Titan collab — are **speculation only**.
+
+## Skins in the key art / loading screen
+
+The key art and a new loading screen show a new **superhero-style Brite Bomber** (pink hair and llama emblem, black hood, blue-and-purple armour, glowing blade, superhero landing), an **evil / armoured Peely**, and two more **unrevealed** characters in the background. The Battle Pass lineup and unlock paths have **not** been revealed.
+
+## Marvel credit
+
+**Marvel** is credited in the Fortnite Infinite: Season 1 teasers, and at least one cinematic teaser clip is reported to feature Marvel. *Avengers: Doomsday* arrives in theatres in December; theories naming characters such as Doctor Doom are **unconfirmed**.
+
+## Teaser campaign and codes
+
+About **20 teasers** are scheduled across the **five days** before launch — **6 images** and **14 video clips**. Video clips unlock automatically on a timer on the teaser website (**no code required**), roughly **2–3 per day** from **30 November through 4 December**. Some teasers unlock with **codes** entered on the website. The first in-real-life code, **1NC-0M1-NG!**, unlocked a new loading screen showing Brite Bomber and Peely.
+
+## Real-world “anomaly” teasers
+
+The teaser website posts **GPS coordinates** for IRL anomalies. The first puzzle listed three points:
+
+| Coordinates | Reported location |
+| --- | --- |
+| **23°34′14.6″S 46°38′38.9″W** | São Paulo, Brazil |
+| **51°30′19.2″N 0°05′09.2″W** | Central London, UK |
+| **40°42′42.5″N 74°00′52.0″W** | Lower Manhattan, New York |
+
+In London, an infinity-shaped **“Loop Bubble”** hologram / installation appeared, showing a teaser of the new island along with letters forming part of a code. More map teasers followed later on **30 November**.
+
+## Season 2 under the new name
+
+A previously leaked **Season 2** start of **4 March 2027** still appears on the older scheduling write-up — **[dates page](/leaks/fortnite-chapter-8-season-2-release-date)**. Whether that date still applies under **Fortnite Infinite** naming is **unknown**.
+
+## What is confirmed vs not
+
+**Confirmed (Epic / official teasers, 30 Nov 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; map key art features above; Marvel credited in teasers; teaser cadence (~20 pieces; timed clips + some codes).
+
+**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; any specific Marvel character; whether the leaked **4 Mar 2027** Season 2 date still holds.
+
+## Quick FAQ
+
+**Is there a Fortnite Chapter 8?**
+Epic’s reveal brands the next era **Fortnite Infinite: Season 1**. Numbered Chapters are ending. The date players associated with Chapter 8 Season 1 — **5 December 2026** — is now the Infinite Season 1 launch day.
+
+**When does Fortnite Infinite come out?**
+**Saturday 5 December 2026**, immediately after the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale.
+
+**What time does it start?**
+Out of Time starts **11:00 AM PT / 2:00 PM ET / 7:00 PM UK** (doors **40 minutes** earlier). Infinite Season 1 follows that event the same day.
+
+**Is Fortnite ending?**
+**No.** Epic is ending **numbered Chapters** and launching **Fortnite Infinite**, with seasons continuing (**S1** on the logo).
+
+**Is Marvel in Fortnite Infinite?**
+Marvel is **credited** in the Season 1 teasers, and at least one cinematic clip is **reported** to feature Marvel. Specific characters are **unconfirmed**.
+
+**What skins are in Fortnite Infinite Season 1?**
+Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and two unrevealed background characters. The Battle Pass lineup is **not** out yet.
+
+**How do Fortnite Infinite codes and teasers work?**
+Most video clips unlock on a **timer** on the teaser site (no code). Some teasers need **codes**. The first IRL code, **1NC-0M1-NG!**, unlocked a Brite Bomber + Peely loading screen. The site also posts GPS coordinates for real-world anomaly teasers.
+
+**Filed:** 30 November 2026. Status: **Watching**.
+`,
+  },
+  {
     slug: 'fortnite-drake-captain-x',
     title: 'Is Drake Captain X in Fortnite? Toronto Billboard & What We Know',
     excerpt:
@@ -84,6 +206,14 @@ export const leaks: LeakPost[] = [
       'solid gold captain x',
     ],
     content: `
+## Update — 30 November
+
+Captain X has made appearances in **Houston**, **Atlanta**, and **Las Vegas**, which fans link to Drake’s song **“Houstatlantavegas.”** He was also seen in **Beverly Hills** (where Drake owns a home) and around **Lil Wayne**, **Kai Cenat**, and NBA player **Jared McCain**, all of whom have ties to Drake. McCain was filmed saying he would see **“my guy”** on **December 5th**.
+
+The person appearing in costume at these sightings is **very unlikely** to be the actual artist. Captain X’s identity remains **unconfirmed** until the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** reveal on **5 December**.
+
+Out of Time leads directly into **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**.
+
 ## The Toronto billboard (30 November)
 
 Overnight **29/30 November 2026** (community posts circulating from about **02:00 UK on 30 Nov**), a Fortnite **Out of Time** live-event billboard was spotted in **Toronto** (Citytv / Yonge–Dundas area). The digital board reads roughly **“OUT OF TIME / LIVE IN FORTNITE”**, shows a large round **chronograph / sports-watch face**, then **“DEC 05 / 1:20PM EST”**, with a QR code and rating bug.
@@ -160,7 +290,7 @@ Neither is a Drake Icon Series skin.
 
 1. The **one-time musical performance** — that is when Epic says Captain X unmasks. Until then, every identity claim is still theory.
 2. **Free attendance reward** — one random unowned Gold Captain from this season’s pool (which **can** include **Solid Gold Captain X** if you do not already own it) plus the Out of Time Loading Screen. Details: [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
-3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and the Chapter 8 flip window — those are separate from the identity reveal.
+3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — those are separate from the identity reveal.
 
 ## Quick FAQ
 
@@ -1991,13 +2121,14 @@ In **Battle Royale**, on **15 November 2026** Kasane Teto’s crew arrives on **
   },
   {
     slug: 'fortnite-chapter-8-season-2-release-date',
-    title: 'Fortnite Chapter 8 Season 1 & Season 2 Release Dates (Dec 5 & Mar 4)',
+    title: 'Fortnite Chapter 8 Is Fortnite Infinite: Season 1 Dec 5 & Season 2 Mar 4 Dates',
     excerpt:
-      'Chapter 8 Season 1 still dated 5 Dec 2026; Season 2 still 4 Mar 2027 (~89 days) per scheduling leaks. v43.11 (24 Nov) was the final Chapter 7 update for the end event / Community Day. Same crowded 5 Dec: Crew overhaul, N.E.K.O., Community Day rewards. Art-direction chatter points at a Chapter 4–like stylised look — unconfirmed.',
+      'Update 30 Nov: Chapter 8 is officially Fortnite Infinite: Season 1, launching 5 Dec 2026 after Out of Time — numbered Chapters are ending. Season 2 (4 Mar 2027) remains a scheduling leak only. Same crowded 5 Dec: Crew overhaul, N.E.K.O., Community Day.',
     category: 'chapter',
     status: 'watching',
-    date: '2026-11-25',
-    readTime: 5,
+    date: '2026-11-30',
+    confirmedDate: '2026-11-30',
+    readTime: 6,
     featured: true,
     image: '/images/guides/hit-by-chaos.webp',
     tags: [
@@ -2009,14 +2140,21 @@ In **Battle Royale**, on **15 November 2026** Kasane Teto’s crew arrives on **
       'fortnite chapter 8 graphics',
       'fortnite chapter 7 end date',
       'treasure hunters end date',
+      'fortnite infinite release date',
     ],
     content: `
+## Update — 30 November
+
+**Chapter 8** has been officially revealed as **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. Epic announced the new era on **30 November 2026**: numbered Chapters are ending, and **Fortnite Infinite: Season 1** launches on **5 December 2026** immediately after the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale. Full map key art, teasers, Marvel credit, and FAQ live on the Infinite page.
+
+The previously leaked **Season 2** date of **4 March 2027** is still only a **scheduling leak** — whether it still applies under the Infinite naming is unknown.
+
 ## Date summary
 
 | Milestone | Date | Confidence |
 | --- | --- | --- |
-| **Chapter 8 Season 1** | **5 December 2026** | Scheduling leak (10 Nov) — still holding through late-Nov updates |
-| **Chapter 8 Season 2** | **4 March 2027** | Same scheduling leak (~**89 days** for C8S1) |
+| **Fortnite Infinite: Season 1** (was Chapter 8 S1) | **5 December 2026** | **Epic-confirmed** (30 Nov reveal) — after Out of Time |
+| **Season 2** | **4 March 2027** | Scheduling leak only (~**89 days**) — naming under Infinite unknown |
 | Final Chapter 7 patch (**v43.11**) | **24 November 2026**, **9 AM UTC** / **4 AM ET** | Shipped |
 | Treasure Hunters / Community Day wrap day | **5 December 2026** | Epic-confirmed Community Day date |
 
@@ -2055,7 +2193,7 @@ Plan V-Bucks, logins, and Crew around the same week — these are **different sy
 | --- | --- | --- |
 | **28 Nov 9 AM ET** | **[Golden Week](/leaks/fortnite-golden-week-november-2026)** starts — all gold chest goods back, 2× Sprite Dust/XP, 15× Gold Outfits in Treasure Hours | Gameplay |
 | **5 Dec** | **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** — Golden Community ’Brella (login) + Golden Jonesy (Twitch Drops) | Cosmetics |
-| **5 Dec** | **Chapter 8 Season 1** (leaked start) + expected chapter transition / downtime | This page |
+| **5 Dec** | **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** (Epic-confirmed) after Out of Time | Infinite page |
 | **5 Dec** | **[Crew overhaul](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** + Battle Pass / LEGO Mini-Pass cadence Epic called out | Crew |
 
 Exact maintenance / live-event minutes for the chapter flip are **not** in the scheduling leak. Watch in-client timers and [News](/news) / [Status](/status) closer to the day.
@@ -2063,9 +2201,9 @@ Exact maintenance / live-event minutes for the chapter flip are **not** in the s
 ## What this means for players
 
 1. **Finish Treasure Hunters goals** (Pirate Shop Access, Hope bonus skins, gold chests) before the **5 Dec** Access / promo deadlines where they apply — see [Hope bonus skins](/leaks/fortnite-treasure-hunter-hope-gilded-hunter-hope-bonus-skins).
-2. **Log in on Community Day** even if you are mostly waiting for Chapter 8 cosmetics — the Golden ’Brella is a login reward, not a shop tile.
-3. **Do not assume** Chapter 8 Battle Pass contents from C7 themes. Theme, POIs, and pass rows are still unconfirmed.
-4. Season context hub: [/season](/season). Early Chapter 8 systems chatter: [finishing moves](/leaks/chapter-8-finishing-moves).
+2. **Log in on Community Day** even if you are mostly waiting for Infinite cosmetics — the Golden ’Brella is a login reward, not a shop tile.
+3. **Do not assume** Infinite Season 1 Battle Pass contents from C7 themes. Pass rows are still unconfirmed — map key art is on the [Infinite page](/leaks/fortnite-infinite-season-1).
+4. Season context hub: [/season](/season). Early systems chatter: [finishing moves](/leaks/chapter-8-finishing-moves).
 
 ## What will Chapter 8 look like?
 
@@ -2079,23 +2217,22 @@ Epic has **not** shown Chapter 8 concept art or a season trailer yet. Treat the 
 
 - Exact launch hour or downtime / queue window on 5 Dec
 - Live-event script or end-of-chapter show length
-- Chapter 8 theme, map, mythics, or Battle Pass contents
-- Official art direction / POI names
-- Whether the **5 Dec / 4 Mar** dates move
+- Full Infinite Season 1 Battle Pass contents, mythics, and official POI names (see [Infinite page](/leaks/fortnite-infinite-season-1) for key art)
+- Whether the leaked **4 Mar 2027** Season 2 date still holds under Infinite naming
 
 ## Quick FAQ
 
 **When does Fortnite Chapter 8 start?**
-**5 December 2026** for **Season 1**, according to the scheduling leak that has held through late November updates.
+Epic’s **30 Nov** reveal brands it **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** on **5 December 2026** (after Out of Time). Numbered Chapters are ending.
 
-**When is Chapter 8 Season 2?**
-**4 March 2027** in the same leak (~**89 days** after Season 1).
+**When is Season 2?**
+**4 March 2027** in the older scheduling leak (~**89 days** after Season 1). That date is **still unconfirmed** under Infinite naming.
 
-**Is v43.11 the Chapter 8 update?**
-**No** — **v43.11** is the **final Chapter 7** patch (24 Nov) for the end event / Community Day prep. Chapter 8 is the **5 Dec** transition.
+**Is v43.11 the Chapter 8 / Infinite update?**
+**No** — **v43.11** is the **final Chapter 7** patch (24 Nov) for the end event / Community Day prep. Infinite Season 1 is the **5 Dec** transition.
 
-**Is the Chapter 8 date official?**
-**Not via a public “Chapter 8 launches at…” blog line** in the sources we are tracking — it is a **scheduling leak**, while Community Day / Crew / Golden Week pieces on the same calendar **are** Epic-confirmed.
+**Is the 5 December date official?**
+**Yes for Infinite Season 1** — Epic confirmed the brand and launch day on **30 November 2026**. Community Day / Crew / Golden Week pieces on the same calendar remain Epic-confirmed as before.
 
 **Will Chapter 8 look like Chapter 4?**
 Only a **report** says a more stylised, Chapter 4–like direction. Wait for Epic art.
@@ -2103,7 +2240,7 @@ Only a **report** says a more stylised, Chapter 4–like direction. Wait for Epi
 **Is there a snow biome on the Chapter 8 map?**
 An Epic staffer **teased** a snow biome — not a full reveal. See the **29 Nov** note above and the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** page.
 
-**Filed:** 10 November 2026. **Updated:** 29 November 2026. Status: **Watching**.
+**Filed:** 10 November 2026. **Updated:** 30 November 2026. Status: **Watching**.
 `,
   },
   {
@@ -2455,17 +2592,22 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — 29 Nov Scott Live, Ember 1 Dec, Finale 5 Dec',
+      'Upcoming Fortnite Item Shop Leaks — 30 Nov Black Clover, Ember 1 Dec, Finale 5 Dec',
     excerpt:
-      '29 Nov 00:00 UK shop: Scott Pilgrim & Ramona Flowers live (bundle 3,200 VB), new Kitsune Cuties kicks, more WWE skins returned, ICON Series emotes refresh, Catrin Glitch returned. Coming: Ember & Blade 1 Dec; Out of Time finale 5 Dec with a free Gold Captain outfit for attendees.',
+      '30 Nov 00:00 UK shop leak: Black Clover collab return, Oathbound Lexa, Platinum Lady Gaga. PS Plus free Yokai Kicks Pack (Trilogy outfit, ~7 years) claimable through 22 Feb 2027. Coming: Ember & Blade 1 Dec; Out of Time finale 5 Dec.',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-29',
-    readTime: 5,
+    date: '2026-11-30',
+    readTime: 6,
     featured: true,
     image: '/images/guides/kiriko-featured.webp',
     tags: [
       'fortnite item shop leaks',
+      'fortnite item shop november 30',
+      'black clover fortnite return',
+      'platinum lady gaga fortnite',
+      'trilogy skin fortnite ps plus',
+      'yokai kicks pack fortnite',
       'fortnite item shop november 29',
       'fortnite item shop november 28',
       'fortnite item shop november 27',
@@ -2502,6 +2644,31 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'mainframe break pack discount',
     ],
     content: `
+## Update — 30 November shop
+
+### 30 November shop (00:00 UK)
+
+The Item Shop that reset at **00:00 UK on 30 November 2026** was leaked to bring back:
+
+- The **Black Clover** collab
+- **Oathbound Lexa**
+- **Platinum Lady Gaga**
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+### PlayStation Plus — Yokai Kicks Pack (Trilogy return)
+
+Separately, the PlayStation Plus exclusive **Trilogy** outfit returned for the first time in about **7 years** as part of the free **Yokai Kicks Pack** for active **PS Plus** members on the PlayStation Store. The pack released **26 November 2026** and also includes **2 kicks**, a **Googly** glider, a contrail, and a pickaxe.
+
+**How to claim:** get **Fortnite – Yokai Kicks Pack** free on the PlayStation Store with an active PS Plus membership, then launch Fortnite on the linked account. The offer is reported to run until **22 February 2027**. It is **not** sold for V-Bucks.
+
+### Coming next
+
+- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
+- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
+- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — launches the same day after Out of Time
+- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
+
 ## Update — 29 November
 
 ### 29 November shop (00:00 UK)
@@ -2515,12 +2682,6 @@ Live Item Shop for the **29 November 2026** reset (**00:00 UK** / **7 PM ET on 2
 - **Catrin Glitch** returned
 
 Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
-
-### Coming next
-
-- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
-- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
-- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
 
 ## 28 November shop
 
@@ -2634,12 +2795,14 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **27 Nov (00:00 UK)** | **Puss in Boots** · Chapter 7 Highlights tabs · winter + original outfits | **Landed** · [Puss page](/leaks/puss-in-boots-fortnite-collab-leak) |
 | **28 Nov (00:00 UK)** | **DDLC** · Daft Punk · Clix & Chica · Solo Leveling: ARISE | **Landed** · [DDLC page](/leaks/doki-doki-literature-club-fortnite-leak) |
 | **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona · Kitsune Cuties · more WWE · ICON emotes · Catrin Glitch | **Landed** · [Scott page](/leaks/scott-pilgrim-fortnite-collab-leak) |
+| **30 Nov (00:00 UK)** | **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** | **Leaked shop** |
 | **1 Dec** | **Ember & Blade** collab outfit | EGS GWP or **1,500** V-Bucks |
-| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / Chapter 8 day | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
+| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
 
 ## Already shipped (recent)
 
+- **30 Nov (00:00 UK):** **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** (leaked shop) · **Yokai Kicks Pack** / **Trilogy** via PS Plus (free claim; reported through **22 Feb 2027**)
 - **29 Nov (00:00 UK):** **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & Ramona (**3,200** bundle) · **Kitsune Cuties** kicks · more **WWE** · **ICON Series emotes** refresh · **Catrin Glitch**
 - **28 Nov (00:00 UK):** **[DDLC](/leaks/doki-doki-literature-club-fortnite-leak)** (**1,800** bundle · Monika **1,200**) · **Daft Punk** · **Clix & Chica** · **Solo Leveling: ARISE**
 - **27 Nov (00:00 UK):** **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** (**2,400** V-Bucks bundle) · **10 Chapter 7 Highlights** shop tabs · winter-themed + original (default-era) outfits
