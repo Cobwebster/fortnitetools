@@ -77,6 +77,13 @@ export default function LeaksPage() {
               Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut.
               Fresh:{' '}
               <Link
+                href="/leaks/fortnite-drake-captain-x"
+                className="font-semibold text-primary hover:underline"
+              >
+                Drake / Captain X billboard
+              </Link>
+              {' '}(Toronto teaser — identity still unconfirmed),{' '}
+              <Link
                 href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                 className="font-semibold text-primary hover:underline"
               >
