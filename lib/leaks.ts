@@ -102,7 +102,7 @@ Full event times, free reward, and official story beats: **[Out of Time live eve
 | **1:20 PM EST** on the board | Matches Epic **doors open** (**1:20 PM ET** / **6:20 PM UK**) |
 | Event start | Still **2:00 PM ET** / **7:00 PM UK** (Epic) — not the billboard’s 1:20 stamp |
 | Watch = Drake’s Iceman Daytona | **Community theory** — strong visual chatter, **not** Epic-confirmed |
-| Captain X **is** Drake | **Unconfirmed** — do not treat as confirmed |
+| Captain X **is** Drake | **Unconfirmed** — Epic has not confirmed this |
 | Drake Icon Series outfit in files | **No** as of public file trackers checked **30 Nov 2026** |
 
 ## What’s officially known about Out of Time (5 Dec)
@@ -118,27 +118,27 @@ From Epic’s **[Out of Time Chapter Finale](https://www.fortnite.com/news/out-o
 
 Captain X is the masked mystery captain of the **Treasure Hunters** mini-season. **Solid Gold Captain X** has been dropping from chests since **28 Nov** during **[Golden Week](/leaks/fortnite-golden-week-november-2026)**. Real musicians **A$AP Rocky** and **Lil Uzi Vert** already got captains, ships, and gold skins this mini-season — which is why many players expect Captain X to also be a real artist.
 
-Public teasers (not a name): Captain X appeared alongside **Lil Wayne**; on **28 Nov** Captain X appeared on **Kai Cenat’s** stream with **“December 5th — Don’t Be Late.”** Also reported at real-world appearances (Streamer Awards, Las Vegas Grand Prix) and leaving Electric Lady Studios. Treat those as teasers; the mask stays on until the show.
+Public teasers (not a name): Captain X appeared alongside **Lil Wayne**; on **28 Nov** Captain X appeared on **Kai Cenat’s** stream with **“December 5th — Don’t Be Late.”** Also reported at real-world appearances (Streamer Awards, Las Vegas Grand Prix) and leaving Electric Lady Studios. Those are teasers; the mask stays on until the show.
 
 Treasure Hours context before doors: **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
 
 ## Why people think it’s Drake (speculation only)
 
-**Label clearly:** everything in this section is a **fan / community theory**, **not** an Epic identity announcement and **not** a datamine that names Drake.
+Everything in this section is a **fan / community theory**, **not** an Epic identity announcement and **not** a datamine that names Drake.
 
-1. **The billboard watch** — community reports identify it with Drake’s **Iceman-era** custom Daytona. Strong hint energy; still a theory.
+1. **The billboard watch** — community reports identify it with Drake’s **Iceman-era** custom Daytona. It is a strong hint, but still a theory.
 2. **Lil Wayne pairing** — Captain X was teased alongside Lil Wayne. Wayne signed Drake to Young Money; players read that as a breadcrumb.
-3. **Jam Track chatter** — a Jam Track tied to Solid Gold Captain X / chests is **“I Follow Rivers”** by **Lykke Li**, a song Drake samples on **“Janice STFU.”** Keep this labelled speculation, same as on the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+3. **Jam Track chatter** — community speculation also points to a Jam Track tied to Solid Gold Captain X / chests, **“I Follow Rivers”** by **Lykke Li**, a song Drake samples on **“Janice STFU.”** Same theory is covered on the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
 4. **Musician captains this season** — A$AP Rocky and Lil Uzi Vert already got the captain treatment; a musical unmask on **5 Dec** fits another artist.
 5. **Musical performance reveal** — Epic confirmed the identity drop is a **one-time-only musical performance**, which strengthens the musician theory without naming who.
 
-Other names have been floated (including **Travis Scott**). Travis already has a Fortnite skin and has done a concert event. The mask is still **unconfirmed** either way — this page is not a gossip list.
+Other names have been suggested (including **Travis Scott**). Travis already has a Fortnite skin and has done a concert event. None of those identities are confirmed; the mask is still **unconfirmed**.
 
 ## Drake’s actual Fortnite history
 
 - **2018:** Drake played Fortnite on stream with **Ninja** — a huge mainstream moment for the game. He does **not** currently have a playable Drake Icon Series outfit.
-- **May 2020:** **Toosie Slide** became an **Icon Series emote** (the song/dance). That is the **only** official Drake Icon Series item. It has rotated in the Item Shop since; check the [Item Shop tracker](/tools/item-shop) for live availability — we are not inventing a last-seen date here.
-- **2026:** Drake’s **Iceman** era/album. The Toronto billboard watch is being compared to his Iceman **1-of-1 Daytona**. Do not upgrade that comparison into a confirmation.
+- **May 2020:** **Toosie Slide** became an **Icon Series emote** (the song/dance). That is the **only** official Drake Icon Series item. Toosie Slide has returned to the Item Shop over the years; check the [Item Shop tracker](/tools/item-shop) for whether it is in the shop now.
+- **2026:** Drake’s **Iceman** era/album. The Toronto billboard watch is being compared to his Iceman **1-of-1 Daytona**. That comparison is still **unconfirmed**.
 
 ### Don’t get confused by name-alikes
 
@@ -150,17 +150,17 @@ Neither is a Drake Icon Series skin.
 ## What is NOT confirmed
 
 - **Captain X’s identity** — still unknown until the **5 Dec** musical unmask
-- **Any Drake Icon Series outfit** — there is **no** Drake Icon Series outfit in the game files as of the latest public file trackers checked **30 Nov 2026** (latest listed file additions on **28 Nov** included Solid Gold Captain X and others, **not** Drake). **Do not** say a Drake skin leaked
-- **Shop date, price, styles, or bundle** for a hypothetical Drake outfit — **unknown**; inventing them is false
-- **Fan / concept “Drake Icon Series Skin x Fortnite” 3D renders** circulating around **29 Nov** — these look like **fan/concept art** (artist watermark), **not** a datamine. Fan art is **not** a file leak. We are not hosting those images
+- **Any Drake Icon Series outfit** — there is **no** Drake Icon Series outfit in the game files as of the latest public file trackers checked **30 Nov 2026** (latest listed file additions on **28 Nov** included Solid Gold Captain X and others, **not** Drake). No Drake Icon Series outfit has been found in the files
+- **Shop date, price, styles, or bundle** for a hypothetical Drake outfit — none have been announced or found in files
+- **Fan / concept “Drake Icon Series Skin x Fortnite” 3D renders** circulating around **29 Nov** — these look like **fan/concept art** (artist watermark), **not** a datamine. Fan art is **not** a file leak
 
-**If** Captain X is Drake, an Icon Series Drake outfit would be the obvious follow-up — that sentence is **speculation only**. No name, price, styles, or release date exists in official materials or public files for such a skin.
+**If** Captain X is Drake, an Icon Series Drake outfit would be the obvious follow-up — that is **speculation**. No name, price, styles, or release date exists in official materials or public files for such a skin.
 
 ## What to watch on 5 December
 
-1. The **one-time musical performance** — that is when Epic says Captain X unmasks. Until then, treat every identity claim as theory.
+1. The **one-time musical performance** — that is when Epic says Captain X unmasks. Until then, every identity claim is still theory.
 2. **Free attendance reward** — one random unowned Gold Captain from this season’s pool (which **can** include **Solid Gold Captain X** if you do not already own it) plus the Out of Time Loading Screen. Details: [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
-3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and the Chapter 8 flip window — keep those separate from the identity reveal.
+3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and the Chapter 8 flip window — those are separate from the identity reveal.
 
 ## Quick FAQ
 
