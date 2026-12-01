@@ -77,19 +77,26 @@ export default function LeaksPage() {
               Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut.
               Fresh:{' '}
               <Link
+                href="/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom"
+                className="font-semibold text-primary hover:underline"
+              >
+                Avengers: Doomsday in LEGO Fortnite
+              </Link>
+              {' '}(LEGO Odyssey: DOOMED — Doctor Doom, Thor, Cyclops & Loki from 5 Dec),{' '}
+              <Link
+                href="/leaks/fortnite-first-person-mode-battle-royale-leak"
+                className="font-semibold text-primary hover:underline"
+              >
+                first-person teased for Infinite
+              </Link>
+              {' '}(portal code 1ST-P3R-50N),{' '}
+              <Link
                 href="/leaks/fortnite-infinite-season-1"
                 className="font-semibold text-primary hover:underline"
               >
                 Fortnite Infinite: Season 1
               </Link>
-              {' '}(official — 5 Dec after Out of Time; Chapters ending),{' '}
-              <Link
-                href="/leaks/fortnite-drake-captain-x"
-                className="font-semibold text-primary hover:underline"
-              >
-                Drake / Captain X
-              </Link>
-              {' '}(identity still unconfirmed),{' '}
+              {' '}(official — 5 Dec after Out of Time; daily teaser codes),{' '}
               <Link
                 href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                 className="font-semibold text-primary hover:underline"
@@ -101,9 +108,9 @@ export default function LeaksPage() {
                 href="/leaks/upcoming-item-shop-leaks"
                 className="font-semibold text-primary hover:underline"
               >
-                30 Nov shop
+                1 Dec shop
               </Link>
-              {' '}(Black Clover / Lexa / Lady Gaga leak). Scott Pilgrim live, DDLC shipped, Golden Week live, Crew + N.E.K.O. + Community Day on 5 Dec. Still watching: Winterfest.
+              {' '}(Ironmouse / Ninja / Ali-A). N.E.K.O. out now; Crew overhaul + Community Day still 5 Dec. Still watching: Winterfest.
               Each page links out to live tools once something ships.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">

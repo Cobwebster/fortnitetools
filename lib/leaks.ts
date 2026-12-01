@@ -59,10 +59,82 @@ export const LEAK_STATUS_LABEL: Record<LeakStatus, string> = {
 
 export const leaks: LeakPost[] = [
   {
-    slug: 'fortnite-infinite-season-1',
-    title: 'Fortnite Infinite Season 1: Release Date (Dec 5), Map, Skins & Teasers',
+    slug: 'avengers-doomsday-lego-fortnite-odyssey-doctor-doom',
+    title:
+      'Avengers: Doomsday x LEGO Fortnite Odyssey (Dec 5): Doctor Doom, Thor, Cyclops & Loki',
     excerpt:
-      'Epic officially announced Fortnite Infinite: Season 1 on 30 Nov 2026 — what was expected as Chapter 8. Launches Saturday 5 Dec after Out of Time. Map key art, Marvel credit, teaser codes, IRL anomalies, and Brite Bomber / Peely loading art covered.',
+      'Epic’s in-game news (30 Nov evening, US) revealed LEGO Odyssey: DOOMED — Doctor Doom targets LEGO Odyssey from 5 Dec with new tools, vehicles, allies and quests. Key art teases Doom’s fortress, Doombots, Thor, Cyclops, Loki and LEGO Brite Bomber. BR locker path unconfirmed.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-01',
+    readTime: 3,
+    featured: true,
+    tags: [
+      'fortnite avengers doomsday',
+      'lego fortnite doctor doom',
+      'lego odyssey doomed',
+      'lego fortnite odyssey doomsday',
+      'fortnite doctor doom lego',
+      'lego fortnite thor cyclops loki',
+      'avengers doomsday fortnite',
+      'lego odyssey doctor doom',
+      'fortnite lego pass soaring skies',
+      'fortnite absolute doom',
+    ],
+    content: `
+## What was announced
+
+On the evening of **30 November 2026** (US time), Epic’s in-game news feed revealed a new LEGO Fortnite update titled **LEGO Odyssey: DOOMED**. Epic’s description says Doctor Doom has set his sights on the world of LEGO Odyssey, and that starting **5 December** players can gear up with new tools, vehicles, allies and quests to defend their world.
+
+The reveal sits alongside Epic’s wider Marvel / *Avengers: Doomsday* teasers around **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. The film arrives in cinemas on **18 December 2026**. Treat DOOMED as a confirmed news-feed drop — not a Battle Royale shop announcement.
+
+## Release date
+
+**LEGO Odyssey: DOOMED** launches on **Friday 5 December 2026** — the same day as the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** Chapter 7 finale and the start of **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. Plan around that stack if you want both the live event and the LEGO drop on day one.
+
+## What’s included (as shown / teased)
+
+Key art shows a **hooded Doctor Doom** over a green-lit fortress — reported as his **Latveria fortress / Doom’s island** — with **Doombots / henchmen**, a giant **Doombot mech / golem**, and **Thor**, **Cyclops** and **Loki** fighting his forces, plus a **LEGO Brite Bomber**. Cyclops is also reported with a **Cyclops-themed LEGO vehicle**.
+
+On **1 December**, Epic released a short **Doctor Doom’s arrival** LEGO teaser. Full quest lists, vehicle names and reward tracks are **not** spelled out yet — stick to the art and description until Epic adds more.
+
+The LEGO minifigure looks do **not** match existing Fortnite outfits: **Thor** has **short hair**; **Cyclops** has a **standalone red visor** (no cowl) in a blue/yellow comic suit; **Loki** wears his **horned Asgardian** look; **Doctor Doom** matches his ***Avengers: Doomsday*** design. That points to **new cosmetics**, but Epic has **not** confirmed a **LEGO Pass**, **Item Shop** or **event** path — nor whether any of them will work in **Battle Royale**.
+
+## Will the skins come to Battle Royale?
+
+**Unconfirmed.** New LEGO looks often stay on the LEGO side first. Nothing in Epic’s DOOMED news post locks BR locker access for Doom, Thor, Cyclops or Loki. Until Epic posts a BR shop tile, pass row or locker note, treat BR availability as **unknown**.
+
+## Past Doctor Doom in Fortnite
+
+Doctor Doom was already central to Fortnite in **Chapter 5 Season 4 — Absolute Doom (2024)**. DOOMED is a **new LEGO Odyssey** beat for the character, timed with *Avengers: Doomsday* — not a re-run of Absolute Doom’s Battle Royale season.
+
+## Soaring Skies LEGO Pass timing
+
+The current LEGO Pass, **Soaring Skies**, started in **April 2026**, was meant to end in **September**, was extended several times, and now ends on **5 December**. It is a **Fortnite Crew** perk. DOOMED landing on the same day the pass ends is notable — whether DOOMED *is* the next LEGO Pass remains **unconfirmed**.
+
+## Quick FAQ
+
+**When does LEGO Odyssey: DOOMED release?**
+**5 December 2026**, the same day as Out of Time and Fortnite Infinite Season 1.
+
+**Is this an Avengers: Doomsday collab?**
+The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key art shows Thor, Cyclops and Loki. *Avengers: Doomsday* hits cinemas on **18 December 2026**. Exact BR / shop packaging is still open.
+
+**Will Doctor Doom / Thor / Cyclops / Loki be in Battle Royale?**
+**Not confirmed.** The minifig designs look new versus existing Fortnite outfits, but Epic has not said they unlock in BR.
+
+**Is DOOMED the next LEGO Pass?**
+**Unknown.** Soaring Skies ends **5 December** (Crew perk); DOOMED launches the same day. Treat any “next pass” claim as **unconfirmed**.
+
+**Filed:** 1 December 2026. Status: **Watching**.
+`,
+  },
+  {
+    slug: 'fortnite-infinite-season-1',
+    title:
+      'Fortnite Infinite Season 1 (Dec 5): Daily Teaser Codes, Map, First-Person & Marvel',
+    excerpt:
+      'Official Fortnite Infinite: Season 1 launches Saturday 5 Dec after Out of Time. Daily portal codes at 14:00 UK (30 Nov–5 Dec), map wall / Barrier Bay teasers, first-person code 1ST-P3R-50N, Sprites as Strongbox Back Bling, and LEGO Odyssey: DOOMED / Avengers: Doomsday the same day.',
     category: 'chapter',
     status: 'watching',
     date: '2026-11-30',
@@ -82,6 +154,9 @@ export const leaks: LeakPost[] = [
       'fortnite infinite season 1 date',
       'loop island fortnite',
       'fortnite out of time infinite',
+      'fortnite infinite first person',
+      'barrier bay fortnite',
+      '1st-p3r-50n fortnite',
     ],
     content: `
 ## What Epic announced (30 November 2026)
@@ -100,7 +175,22 @@ On **30 November 2026**, Epic officially announced **Fortnite Infinite: Season 1
 
 Out of Time is the Chapter 7 wrap show — Captain X’s identity reveal sits there. Full event detail: **[Out of Time / Captain X](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Identity speculation: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
 
-Same day also stacks **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** (including **N.E.K.O.** as the final Crew Pack outfit) and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+Same day also stacks **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** (including **N.E.K.O.** as the final Crew Pack outfit), **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, and **[LEGO Odyssey: DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**.
+
+## Daily teaser codes (30 Nov – 5 Dec)
+
+Epic’s Infinite portal page unlocks a **new teaser code daily at 14:00 UK** (**6:00 AM PT**) from **30 November through 5 December**. Enter each code on the portal site when it goes live.
+
+| Date | Code | What it unlocked (as of filing) |
+| --- | --- | --- |
+| **30 Nov** | **1NC0M1NG!** | **Brite Landing** loading screen (Brite Bomber + Peely) |
+| **1 Dec** | **1ST-P3R-50N** | First-person loading-screen tease — dual SMGs, vehicle-window reflection, tagline **“POV: Walls were made to be broken”** (also shows a new Peely variant and a new Brite Bomber). Full write-up: **[First-person Infinite tease](/leaks/fortnite-first-person-mode-battle-royale-leak)** |
+
+More daily codes are expected through **5 December** — check the portal at **14:00 UK** each day.
+
+## Official Infinite teasers (30 Nov – 1 Dec)
+
+Multiple official **Infinite Season 1** teaser videos and closer looks at the map posted across **30 November–1 December**. The map appears **bordered by a huge wall** on one side. A POI named **Barrier Bay** has been **teased / reported** (treat the label as reported until it is confirmed in-game). On **1 December**, a **walls-and-beam** teaser and a map teaser showing a player **shooting interactive bells** also appeared.
 
 ## First teaser video
 
@@ -124,13 +214,17 @@ Fan theories — for example that the map might grow over time instead of a full
 
 The key art and a new loading screen show a new **superhero-style Brite Bomber** (pink hair and llama emblem, black hood, blue-and-purple armour, glowing blade, superhero landing), an **evil / armoured Peely**, and two more **unrevealed** characters in the background. The Battle Pass lineup and unlock paths have **not** been revealed.
 
-## Marvel credit
+## Treasure Hunters Sprites → Strongbox Back Bling
 
-**Marvel** is credited in the Fortnite Infinite: Season 1 teasers, and at least one cinematic teaser clip is reported to feature Marvel. *Avengers: Doomsday* arrives in theatres in December; theories naming characters such as Doctor Doom are **unconfirmed**.
+Senior design director **Ted Timmins** confirmed that **all Treasure Hunters Sprites** can be equipped as **Strongbox Back Bling** in Infinite’s **launch-day** update.
 
-## Teaser campaign and codes
+## Marvel / Avengers: Doomsday
 
-About **20 teasers** are scheduled across the **five days** before launch — **6 images** and **14 video clips**. Video clips unlock automatically on a timer on the teaser website (**no code required**), roughly **2–3 per day** from **30 November through 4 December**. Some teasers unlock with **codes** entered on the website. The first in-real-life code, **1NC-0M1-NG!**, unlocked a new loading screen showing Brite Bomber and Peely.
+**Marvel** is credited in the Fortnite Infinite: Season 1 teasers, and at least one cinematic teaser clip is reported to feature Marvel. Separately, Epic’s in-game news revealed **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** — Doctor Doom, Thor, Cyclops and Loki in LEGO Fortnite from **5 December**, timed with *Avengers: Doomsday* (cinemas **18 December 2026**). Whether those LEGO looks (or other Marvel outfits) unlock in Battle Royale is **still unconfirmed**.
+
+## Teaser campaign and codes (overview)
+
+About **20 teasers** are scheduled across the **five days** before launch — **6 images** and **14 video clips**. Video clips unlock automatically on a timer on the teaser website (**no code required**), roughly **2–3 per day** from **30 November through 4 December**. Some teasers unlock with **codes** entered on the website — including the **daily 14:00 UK** portal codes above. The first code wave, **1NC0M1NG!** / **1NC-0M1-NG!**, unlocked a Brite Bomber and Peely loading screen.
 
 ## Real-world “anomaly” teasers
 
@@ -150,9 +244,9 @@ A previously leaked **Season 2** start of **4 March 2027** still appears on the 
 
 ## What is confirmed vs not
 
-**Confirmed (Epic / official teasers, 30 Nov 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; map key art features above; Marvel credited in teasers; teaser cadence (~20 pieces; timed clips + some codes).
+**Confirmed (Epic / official teasers, 30 Nov–1 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; map key art features above; Marvel credited in teasers; daily portal codes at **14:00 UK**; **1ST-P3R-50N** first-person tease; all Treasure Hunters Sprites → Strongbox Back Bling on launch day; teaser cadence (~20 pieces; timed clips + some codes).
 
-**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; any specific Marvel character; whether the leaked **4 Mar 2027** Season 2 date still holds.
+**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; whether first-person is a BR camera toggle or a separate playlist; whether the leaked **4 Mar 2027** Season 2 date still holds.
 
 ## Quick FAQ
 
@@ -169,15 +263,18 @@ Out of Time starts **11:00 AM PT / 2:00 PM ET / 7:00 PM UK** (doors **40 minutes
 **No.** Epic is ending **numbered Chapters** and launching **Fortnite Infinite**, with seasons continuing (**S1** on the logo).
 
 **Is Marvel in Fortnite Infinite?**
-Marvel is **credited** in the Season 1 teasers, and at least one cinematic clip is **reported** to feature Marvel. Specific characters are **unconfirmed**.
+Marvel is **credited** in the Season 1 teasers. LEGO Fortnite’s **[DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** update also lands **5 December**. Specific BR Marvel locker rows are still **unconfirmed**.
 
 **What skins are in Fortnite Infinite Season 1?**
-Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and two unrevealed background characters. The Battle Pass lineup is **not** out yet.
+Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and two unrevealed background characters. The Battle Pass lineup is **not** out yet. All Treasure Hunters Sprites become **Strongbox Back Bling** on launch day (Ted Timmins).
 
 **How do Fortnite Infinite codes and teasers work?**
-Most video clips unlock on a **timer** on the teaser site (no code). Some teasers need **codes**. The first IRL code, **1NC-0M1-NG!**, unlocked a Brite Bomber + Peely loading screen. The site also posts GPS coordinates for real-world anomaly teasers.
+Most video clips unlock on a **timer** on the teaser site (no code). Daily portal codes unlock at **14:00 UK** (**6:00 AM PT**) from **30 Nov–5 Dec**. **30 Nov:** **1NC0M1NG!** (Brite Landing). **1 Dec:** **1ST-P3R-50N** (first-person tease). The site also posts GPS coordinates for real-world anomaly teasers.
 
-**Filed:** 30 November 2026. Status: **Watching**.
+**Is first-person coming to Infinite?**
+**Officially teased** via the **1ST-P3R-50N** portal code and a short Epic gameplay clip on **1 December** — still **not** shipped, and the BR toggle vs separate playlist question is open. Details: **[First-person page](/leaks/fortnite-first-person-mode-battle-royale-leak)**.
+
+**Filed:** 30 November 2026. **Updated:** 1 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -351,6 +448,10 @@ Attendees get **one random** unowned Gold Captain from Epic’s season pool (whi
       'the foundation fortnite event',
     ],
     content: `
+## Update — 1 December: Official “set sail” teaser
+
+Epic’s official Out of Time event teaser (with sound) on **1 December 2026** says **“Get ready to set sail”** with the date **12.5.26**. No extra event script, ship details or identity reveal were attached to that line — treat it as a short official mood teaser ahead of the **5 December** show.
+
 ## Update — 30 November: Toronto billboard watch teaser
 
 A Fortnite **Out of Time** digital billboard was spotted in **Toronto** overnight **29/30 November**, promoting **LIVE IN FORTNITE** with a large chronograph watch face and **DEC 05 / 1:20PM EST** (Epic’s **doors-open** clock, not the **2:00 PM ET** start). Community reports are reading the watch as Drake’s Iceman-era custom Daytona — a strong visual hint, **not** a name confirmation. Epic still has **not** said who Captain X is. Full Drake / billboard write-up: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
@@ -480,17 +581,17 @@ Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before i
 **Is this the end of Chapter 7?**
 Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. The newsfeed line about the **“epic conclusion of all Fortnite Chapters”** is quoted as-is — do not treat it as a full lore manifesto beyond Epic’s words. Exact downtime for the chapter flip is **not announced**.
 
-**Filed:** 28 November 2026. **Updated:** 30 November 2026. Status: **Watching**.
+**Filed:** 28 November 2026. **Updated:** 1 December 2026. Status: **Watching**.
 `,
   },
   {
     slug: 'fortnite-first-person-mode-battle-royale-leak',
     title:
-      'Fortnite First-Person Battle Royale Mode Leak: Playlists, Codename & What We Know',
+      'Fortnite First-Person Officially Teased for Infinite Season 1 (Dec 5)',
     excerpt:
-      'Dataminer reports on 27 Nov 2026 point to a first-person mode, possibly for Battle Royale, under the internal codename BrotherBouquet. Leaked playlist rows list Zero Build Solo/Duo/Squad and Build Solo/Squad. Chapter 8 timing chatter is speculation only — no Epic announcement or release date.',
+      'Official Infinite portal code 1ST-P3R-50N (1 Dec, 14:00 UK) unlocks a first-person loading screen — dual SMGs, vehicle-window reflection, “POV: Walls were made to be broken,” plus new Peely and Brite Bomber looks. Epic later circulated a short FP gameplay clip. Still watching: BR camera toggle vs separate playlist.',
     category: 'gameplay',
-    status: 'active',
+    status: 'watching',
     date: '2026-11-27',
     readTime: 7,
     featured: true,
@@ -504,17 +605,28 @@ Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead
       'fortnite ballistic vs first person br',
       'fortnite first person leak november 2026',
       'fortnite esrb pegi first person',
+      '1st-p3r-50n fortnite',
+      'fortnite infinite first person',
+      'fortnite first person teaser',
     ],
     content: `
+## Update — 1 December 2026: Official Infinite tease
+
+Epic’s Fortnite Infinite portal code **1ST-P3R-50N** (daily unlock **1 December · 14:00 UK** / **6:00 AM PT**) opens a **loading screen** showing a player holding **dual SMGs in first person**, with a reflection in a **vehicle window**, and the tagline **“POV: Walls were made to be broken.”** The same screen also shows a **new Peely** variant and a **new Brite Bomber**.
+
+Later on **1 December**, a short **first-person gameplay teaser clip** circulated from Epic. That is an **official tease** for the **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** window (**5 December**) — it is **not** a shipped mode yet.
+
+Still **unconfirmed**: whether first-person is a **camera toggle** inside normal Battle Royale / Zero Build, or a **separate playlist**. Earlier file leaks pointed at work for a **separate mode** (see BrotherBouquet below). Keep status **Watching** until Epic names the product shape.
+
 ## What leaked (27 November 2026)
 
 Around **3 PM UK on 27 November 2026**, dataminer reports described Epic working on a **first-person** mode that is **possibly for Battle Royale**, under the internal codename **BrotherBouquet**.
 
-This is a **file / dataminer leak** — not a fortnite.com post, trailer, or MOTD. Playlist names, the BR framing, and the codename can change, or the project can be **cut**, before anything ships. Standard Battle Royale today remains **third-person**.
+That dump was a **file / dataminer leak** — not a fortnite.com post. Playlist names, the BR framing, and the codename can still change, or the project can be **cut** or reshaped before launch. Standard Battle Royale today remains **third-person**.
 
-Some follow-up posts framed the work as arriving **“very soon”** and speculated **Chapter 8**. That timing is **not** in the core playlist dump — treat “ships with Chapter 8” as **speculation**, not a dated leak. Confirmed chapter calendar (separate page): **[Chapter 8 Season 1 on 5 December 2026](/leaks/fortnite-chapter-8-season-2-release-date)**.
+Some follow-up posts framed the work as arriving **“very soon”** and speculated **Chapter 8** / Infinite timing. The **1 December** portal tease now ties first-person messaging to **Infinite Season 1**, but still does **not** confirm playlist vs toggle.
 
-## Playlist table (as reported)
+## Playlist table (as reported in the Nov dump)
 
 | Perspective | Build rules | Queues named in the dump |
 | --- | --- | --- |
@@ -524,11 +636,11 @@ Some follow-up posts framed the work as arriving **“very soon”** and specula
 
 Zero Build shows three party sizes; Build only shows Solo and Squad in the same dump (no Duo Build row was named). Incomplete leak grids are common — do **not** treat a missing row as a cancelled playlist.
 
-Still unknown from the same dump:
+Still unknown from the same dump (and still open after the official tease):
 
 - Ranked / Arena support
 - Map / POI set (current island vs a dedicated FP map)
-- Whether FP queues **replace** any third-person tabs or sit **beside** them
+- Whether FP queues **replace** any third-person tabs or sit **beside** them — or whether FP is instead a **camera option** in existing queues
 - Cross-play, input modes, or platform limits
 - Separate loot / FOV / ADS tuning for first-person
 
@@ -541,59 +653,64 @@ Fortnite already has first-person play — just **not** as standard Battle Royal
 | **Battle Royale (live)** | Third-person | 100-player island drop, Build / Zero Build | Live |
 | **[Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11)** | First-person | **5v5** round-based tactical (plant / defend Rift Point Device), **no builds** | Live (early access since **11 Dec 2024**) |
 | **[UEFN / Creative FP](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative)** | First-person | Creator islands using the First Person Camera Mode device | Live for published islands |
-| **BrotherBouquet (leak)** | First-person | Reported **BR** Build / Zero Build playlists | **Unconfirmed** |
+| **Infinite FP tease + BrotherBouquet (leak)** | First-person | Official Infinite loading-screen / clip tease; earlier dump reported **BR** Build / Zero Build playlists | **Teased / watching** |
 
-If BrotherBouquet is real, it is the first time Epic’s **core Battle Royale matchmaking** would offer a first-person viewpoint — a different product bucket from Ballistic’s short rounds or Creative’s island picker.
+If the separate-playlist reading is right, it would be Epic’s first **core Battle Royale matchmaking** first-person product — a different bucket from Ballistic’s short rounds or Creative’s island picker. If the toggle reading is right, third-person queues stay and FP is a camera option. Epic has **not** picked one in public copy yet.
 
 ## What first-person BR would change for players (context only)
 
-Nothing below is confirmed tuning — only why the leak matters if it ships:
+Nothing below is confirmed tuning — only why the tease matters if it ships:
 
 - **Awareness** — no over-the-shoulder peek the same way; corner fights and builds read differently
 - **Aim / tracking** — closer to traditional FPS feel; controller aim-assist behaviour would need its own pass (see recent [aim assist notes](/leaks/fortnite-aim-assist-update-november-2026) for how Epic already tweaks pad assist in third-person)
-- **Builds** — piece placement and cone peeks are built around third-person visibility today; a Build FP playlist implies Epic is willing to retune that feel, not just flip a camera flag
-- **Discovery** — a parallel FP tab keeps third-person mains intact; a replacement tab would be a much bigger product bet (leak does **not** say which)
+- **Builds** — piece placement and cone peeks are built around third-person visibility today; a Build FP playlist (or FP camera in Build) implies Epic is willing to retune that feel, not just flip a camera flag
+- **Discovery** — a parallel FP tab keeps third-person mains intact; a replacement tab would be a much bigger product bet (neither confirmed)
 
 ## Age-rating listing note (reported, not proof)
 
-Fortnite’s age-rating listings were **reportedly updated on 18 November 2026** to **ESRB Teen** / **PEGI 12**. That report circulated **alongside** this leak. A rating refresh can happen for many reasons (other modes, store copy, regional paperwork) and is **not** proof that a first-person Battle Royale mode is shipping.
+Fortnite’s age-rating listings were **reportedly updated on 18 November 2026** to **ESRB Teen** / **PEGI 12**. That report circulated **alongside** the original leak. A rating refresh can happen for many reasons (other modes, store copy, regional paperwork) and is **not** proof of a specific first-person Battle Royale ship shape.
 
 ## Confidence
 
 | Claim | Status |
 | --- | --- |
-| Internal work on a first-person mode (codename **BrotherBouquet**) | Leak |
-| Mode is **possibly** Battle Royale | Leak |
-| Zero Build Solo / Duo / Squad + Build Solo / Squad rows | Leak |
-| Ships with / in Chapter 8 | **Speculation only** |
+| Official Infinite portal code **1ST-P3R-50N** first-person loading screen + tagline | **Official tease (1 Dec)** |
+| Short first-person gameplay clip from Epic (1 Dec) | **Official tease** |
+| Internal work on a first-person mode (codename **BrotherBouquet**) | Earlier leak |
+| Mode is **possibly** Battle Royale / separate playlists | Earlier leak; still open |
+| Zero Build Solo / Duo / Squad + Build Solo / Squad rows | Earlier leak |
+| Camera toggle in normal BR / Zero Build | **Unconfirmed** |
+| Ships with Infinite Season 1 (**5 Dec**) | **Teased timing**, not a ship confirmation |
 | Replaces third-person BR | **Unknown** |
-| Epic announcement / release date | **None** |
 
 ## Quick FAQ
 
-**Is Fortnite getting a first-person Battle Royale mode?**
-**Possibly**, per **27 Nov 2026** dataminer reports (codename **BrotherBouquet**). Epic has **not** confirmed it — present as a **leak**.
+**Is Fortnite getting first-person for Infinite Season 1?**
+**Officially teased.** The Infinite portal code **1ST-P3R-50N** (**1 Dec**) and a short Epic gameplay clip show first-person framing tied to Infinite. It is **not** live in matchmaking yet.
+
+**Is it a camera toggle or a separate playlist?**
+**Unknown.** Earlier **BrotherBouquet** leaks listed separate Build / Zero Build playlist rows. The official tease does **not** settle the product shape.
 
 **When does it release?**
-**Unknown.** No ship day was attached to the core leak. “Chapter 8 / very soon” chatter is **speculation**.
+No ship day is confirmed. The tease sits in the **[Infinite Season 1](/leaks/fortnite-infinite-season-1)** campaign ahead of **5 December 2026**.
 
 **Will it have Build and Zero Build?**
-Leaked rows list **Zero Build** Solo / Duo / Squad and **Build** Solo / Squad. That can still change.
+Leaked rows listed **Zero Build** Solo / Duo / Squad and **Build** Solo / Squad. That can still change.
 
 **Is this just Ballistic again?**
-**No.** Ballistic is a **5v5 tactical** mode. This leak points at **Battle Royale** playlist rows.
+**No.** Ballistic is a **5v5 tactical** mode. The Infinite tease and earlier dump point at **Battle Royale**-scale first-person — exact queues TBD.
 
 **Can I play first-person Fortnite now?**
-**Yes, elsewhere:** [Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11) (first-person 5v5) and **Creative / UEFN** islands using the [First Person Camera Mode](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative). Standard Battle Royale remains **third-person**.
+**Yes, elsewhere:** [Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11) (first-person 5v5) and **Creative / UEFN** islands using the [First Person Camera Mode](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative). Standard Battle Royale remains **third-person** until Epic ships whatever **1ST-P3R-50N** is teasing.
 
 ## What to watch next
 
-1. Any **Epic** blog, trailer, or MOTD naming a first-person Battle Royale playlist
-2. Whether BrotherBouquet rows survive later dumps or vanish
-3. Chapter 8 reveal window around **[5 December](/leaks/fortnite-chapter-8-season-2-release-date)** — watch for official mode talk, but do not assume this leak is tied to it
+1. Any **Epic** blog, MOTD, or Infinite patch notes naming a first-person Battle Royale playlist **or** a camera toggle
+2. Whether BrotherBouquet-style rows appear in the Infinite launch build
+3. **[Infinite Season 1](/leaks/fortnite-infinite-season-1)** on **5 December** — watch day-one mode tabs
 4. [News](/news) · [Modes](/modes) once Epic publishes something real
 
-**Filed:** 27 November 2026. Status: **Unconfirmed**.
+**Filed:** 27 November 2026. **Updated:** 1 December 2026. Status: **Watching** (officially teased; not shipped).
 `,
   },
   {
@@ -675,13 +792,13 @@ If Access was removed because you cheated or partied with a cheater, Epic has **
   {
     slug: 'fortnite-crew-changes-december-2026-neko-final-crew-skin',
     title:
-      'Fortnite Crew Changes 5 December — N.E.K.O. Is the Final Crew Pack Skin',
+      'N.E.K.O. Out Now — Final Fortnite Crew Pack Skin (Crew Changes Still 5 Dec)',
     excerpt:
-      'Epic’s official Crew overhaul lands 5 December 2026: tiered monthly V-Bucks (1,000–1,600), OG Pass ends, XP boosts for you and your squad, and Crew Pack outfits end with December’s N.E.K.O. — the last Crew Pack outfit ever. N.E.K.O. became viewable in-game on 25 Nov.',
+      'N.E.K.O., the final Fortnite Crew Pack outfit, is out now — granted with the 1 Dec 2026 00:00 UK reset for Crew subscribers. Epic’s broader Crew overhaul (tiered V-Bucks, OG Pass ending, XP boosts, Legacy Styles) still lands 5 December.',
     category: 'cosmetics',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-25',
-    confirmedDate: '2026-11-25',
+    confirmedDate: '2026-12-01',
     readTime: 7,
     featured: true,
     image: '/images/guides/select-character.webp',
@@ -694,15 +811,18 @@ If Access was removed because you cheated or partied with a cheater, Epic has **
       'n.e.k.o. fortnite',
       'fortnite crew vbucks tiers',
       'fortnite crew legacy styles',
+      'neko fortnite out now',
     ],
     content: `
 ## What’s happening
 
-On **25 November 2026** around **6 PM UK**, the **N.E.K.O.** outfit became **viewable in-game**. It is the **December 2026 Fortnite Crew Pack** outfit — and, per Epic’s official announcement, the **last Crew Pack outfit** Fortnite will ship.
+**N.E.K.O.** — the **final Fortnite Crew Pack** outfit — is **out now**. It released with the **1 December 2026 · 00:00 UK** reset for Crew subscribers. It remains the **last Crew Pack outfit** Fortnite will ship, per Epic’s official announcement.
 
-The same day, Epic published **[Big Changes to Fortnite Crew Launching December 5](https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5)**. The overhaul starts **5 December 2026**. That date also lines up with **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+Earlier, on **25 November 2026** around **6 PM UK**, the outfit had become **viewable in-game** ahead of grant day.
 
-## N.E.K.O. — December 2026 Crew Pack (final outfit)
+Epic also published **[Big Changes to Fortnite Crew Launching December 5](https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5)**. The broader overhaul (V-Bucks tiers, OG Pass ending, XP boosts, Legacy Styles) still starts **5 December 2026**. That date also lines up with **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+
+## N.E.K.O. — December 2026 Crew Pack (final outfit) — out now
 
 **N.E.K.O.** is a **Crew Series** outfit in the **N.E.K.O.** set. In-game selectable styles include **N.E.K.O.**, **T.Y.G.R.**, **G.O.L.D.I.E.**, **P.E.A.R.L.**, **I.C.Y.**, and **O.R.I.O.N.**, plus a **Hood** on/off option. Epic’s post is clear: **Crew Pack outfits are ending**, and **December’s pack is the final one**.
 
@@ -749,23 +869,26 @@ Crew members earn **+20% Fortnite XP**. Party up, and members **without** Crew g
 
 Epic’s wording: **All Legacy Styles will be granted in December** for Crew Packs (**Outfits, Pickaxes, and Back Blings**) you own, **whether or not you’re currently subscribed**. You keep the Crew cosmetics you already unlocked; the December grant fills in remaining Legacy Styles for packs you own.
 
-## Same day: Chapter 8 & Community Day
+## Same day: Infinite Season 1 & Community Day
 
 **5 December 2026** is crowded:
 
-- **Crew changes** go live (official)
-- **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** is the reported chapter start
+- **Crew changes** go live (official) — N.E.K.O. itself is already **out now** (1 Dec)
+- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** launches after Out of Time
 - **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** — Golden Community ’Brella login reward, Golden Jonesy Twitch Drops, and the chapter wrap window
 
 Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 
 ## FAQ
 
+**Is N.E.K.O. out now?**
+**Yes.** The final Crew Pack outfit granted with the **1 December 2026 · 00:00 UK** reset for Crew subscribers.
+
 **Is N.E.K.O. the last Crew skin?**
 **Yes.** Epic states Crew Pack outfits are ending and **December’s pack is the final one**. N.E.K.O. is that December 2026 Crew Pack outfit.
 
 **When do Crew changes start?**
-**5 December 2026**, per Epic’s official post.
+**5 December 2026**, per Epic’s official post. That is the V-Bucks / OG Pass / XP / Legacy Styles overhaul — separate from the N.E.K.O. grant already live.
 
 **How many V-Bucks will Crew give?**
 **1,000** per month at Core (1–2 months), rising to **1,200** (Bronze), **1,400** (Silver), and **1,600** at Gold (**12+ months**).
@@ -776,7 +899,7 @@ Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 **Do I keep my old Crew skins / styles?**
 You keep what you own. Epic will **grant all remaining Legacy Styles in December** for Crew Pack Outfits, Pickaxes, and Back Blings you already own — even if you are not currently subscribed.
 
-**Filed / updated:** 25 November 2026. Status: **Watching** (official announcement; N.E.K.O. viewable, Crew changes go live 5 Dec).
+**Filed:** 25 November 2026. **Updated:** 1 December 2026. Status: **Shipped** (N.E.K.O. out now; Crew overhaul still 5 Dec).
 `,
   },
   {
@@ -2592,17 +2715,22 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — 30 Nov Black Clover, Ember 1 Dec, Finale 5 Dec',
+      'Upcoming Fortnite Item Shop Leaks — 1 Dec Ironmouse, Ninja & Ali-A, Finale 5 Dec',
     excerpt:
-      '30 Nov 00:00 UK shop leak: Black Clover collab return, Oathbound Lexa, Platinum Lady Gaga. PS Plus free Yokai Kicks Pack (Trilogy outfit, ~7 years) claimable through 22 Feb 2027. Coming: Ember & Blade 1 Dec; Out of Time finale 5 Dec.',
+      '1 Dec 00:00 UK shop: Ironmouse returns for the first time since her 19 Sep–2 Oct 2026 debut (listed through 5 Dec reset) — outfit + Blade of Love 1,800, Decora Ironmouse 1,500, bundle 3,400; Ninja and Ali-A Icon sets back; ICON Series emotes refresh. Finale / Infinite still 5 Dec.',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-30',
+    date: '2026-12-01',
     readTime: 6,
     featured: true,
     image: '/images/guides/kiriko-featured.webp',
     tags: [
       'fortnite item shop leaks',
+      'fortnite item shop december 1',
+      'ironmouse fortnite',
+      'ironmouse fortnite return',
+      'ninja fortnite shop',
+      'ali-a fortnite shop',
       'fortnite item shop november 30',
       'black clover fortnite return',
       'platinum lady gaga fortnite',
@@ -2644,11 +2772,33 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'mainframe break pack discount',
     ],
     content: `
+## Update — 1 December shop
+
+### 1 December shop (00:00 UK)
+
+Live Item Shop for the **1 December 2026** reset (**00:00 UK**):
+
+- **Ironmouse** returned for the first time since her **19 September–2 October 2026** debut, listed until the **5 December** reset:
+  - **Ironmouse** outfit with **Blade of Love** pickaxe — **1,800** V-Bucks
+  - **Decora Ironmouse** — **1,500** V-Bucks
+  - Full **Ironmouse Bundle** — **3,400** V-Bucks
+- **Ninja** and **Ali-A** (Icon Series) sets are back — confirm individual tile prices on the [Item Shop tracker](/tools/item-shop)
+- **ICON Series emotes** refresh
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+### Coming next
+
+- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
+- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — launches the same day after Out of Time
+- **[LEGO Odyssey: DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** — also **5 December** (LEGO Fortnite)
+- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
+
 ## Update — 30 November shop
 
 ### 30 November shop (00:00 UK)
 
-The Item Shop that reset at **00:00 UK on 30 November 2026** was leaked to bring back:
+The Item Shop that reset at **00:00 UK on 30 November 2026** brought back:
 
 - The **Black Clover** collab
 - **Oathbound Lexa**
@@ -2661,13 +2811,6 @@ Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
 Separately, the PlayStation Plus exclusive **Trilogy** outfit returned for the first time in about **7 years** as part of the free **Yokai Kicks Pack** for active **PS Plus** members on the PlayStation Store. The pack released **26 November 2026** and also includes **2 kicks**, a **Googly** glider, a contrail, and a pickaxe.
 
 **How to claim:** get **Fortnite – Yokai Kicks Pack** free on the PlayStation Store with an active PS Plus membership, then launch Fortnite on the linked account. The offer is reported to run until **22 February 2027**. It is **not** sold for V-Bucks.
-
-### Coming next
-
-- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
-- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
-- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — launches the same day after Out of Time
-- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
 
 ## Update — 29 November
 
@@ -2795,14 +2938,15 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **27 Nov (00:00 UK)** | **Puss in Boots** · Chapter 7 Highlights tabs · winter + original outfits | **Landed** · [Puss page](/leaks/puss-in-boots-fortnite-collab-leak) |
 | **28 Nov (00:00 UK)** | **DDLC** · Daft Punk · Clix & Chica · Solo Leveling: ARISE | **Landed** · [DDLC page](/leaks/doki-doki-literature-club-fortnite-leak) |
 | **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona · Kitsune Cuties · more WWE · ICON emotes · Catrin Glitch | **Landed** · [Scott page](/leaks/scott-pilgrim-fortnite-collab-leak) |
-| **30 Nov (00:00 UK)** | **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** | **Leaked shop** |
-| **1 Dec** | **Ember & Blade** collab outfit | EGS GWP or **1,500** V-Bucks |
-| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
+| **30 Nov (00:00 UK)** | **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** | **Landed** |
+| **1 Dec (00:00 UK)** | **Ironmouse** return (through **5 Dec** reset) · **Ninja** & **Ali-A** · ICON emotes | **Landed** |
+| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** · **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
 
 ## Already shipped (recent)
 
-- **30 Nov (00:00 UK):** **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** (leaked shop) · **Yokai Kicks Pack** / **Trilogy** via PS Plus (free claim; reported through **22 Feb 2027**)
+- **1 Dec (00:00 UK):** **Ironmouse** return (outfit + Blade of Love **1,800** · Decora Ironmouse **1,500** · bundle **3,400**; listed through **5 Dec** reset) · **Ninja** & **Ali-A** Icon sets · **ICON Series emotes** refresh
+- **30 Nov (00:00 UK):** **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** · **Yokai Kicks Pack** / **Trilogy** via PS Plus (free claim; reported through **22 Feb 2027**)
 - **29 Nov (00:00 UK):** **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & Ramona (**3,200** bundle) · **Kitsune Cuties** kicks · more **WWE** · **ICON Series emotes** refresh · **Catrin Glitch**
 - **28 Nov (00:00 UK):** **[DDLC](/leaks/doki-doki-literature-club-fortnite-leak)** (**1,800** bundle · Monika **1,200**) · **Daft Punk** · **Clix & Chica** · **Solo Leveling: ARISE**
 - **27 Nov (00:00 UK):** **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** (**2,400** V-Bucks bundle) · **10 Chapter 7 Highlights** shop tabs · winter-themed + original (default-era) outfits
@@ -2821,9 +2965,9 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 ## How to use this
 
-Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1).
 
-**Updated:** 29 November 2026.
+**Updated:** 1 December 2026.
 `,
   },
   {
