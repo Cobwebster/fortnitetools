@@ -77,40 +77,48 @@ export default function LeaksPage() {
               Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut.
               Fresh:{' '}
               <Link
-                href="/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom"
+                href="/leaks/fortnite-linux-proton-steam-deck"
                 className="font-semibold text-primary hover:underline"
               >
-                Avengers: Doomsday in LEGO Fortnite
+                Fortnite on Linux
               </Link>
-              {' '}(LEGO Odyssey: DOOMED — Doctor Doom, Thor, Cyclops & Loki from 5 Dec),{' '}
+              {' '}(beta via Proton / EAC Linux v2 —{' '}
+              <span className="text-foreground">not</span> Steam Deck),{' '}
               <Link
-                href="/leaks/fortnite-first-person-mode-battle-royale-leak"
+                href="/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick"
                 className="font-semibold text-primary hover:underline"
               >
-                first-person teased for Infinite
+                Elf on the Shelf Scout Elf
               </Link>
-              {' '}(portal code 1ST-P3R-50N),{' '}
+              {' '}Sidekick on 5 Dec,{' '}
+              <Link
+                href="/leaks/pirate-shop-power-hours"
+                className="font-semibold text-primary hover:underline"
+              >
+                5 Dec 20× gold boost
+              </Link>
+              {' '}(11:20 AM ET / 16:20 UK, 2 hours only),{' '}
               <Link
                 href="/leaks/fortnite-infinite-season-1"
                 className="font-semibold text-primary hover:underline"
               >
                 Fortnite Infinite: Season 1
               </Link>
-              {' '}(official — 5 Dec after Out of Time; daily teaser codes),{' '}
+              {' '}(locker carries over; free Hope Pickaxe through 4 Dec 11:59 PM ET),{' '}
               <Link
-                href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
+                href="/leaks/hololive-fubuki-pekora-fortnite-collab"
                 className="font-semibold text-primary hover:underline"
               >
-                Out of Time finale
+                Hololive Fubuki & Pekora
               </Link>
-              {' '}on 5 Dec (free Gold Captain for attendees),{' '}
+              {' '}teased,{' '}
               <Link
-                href="/leaks/upcoming-item-shop-leaks"
+                href="/leaks/santa-peter-griffin-fortnite-skin-family-guy"
                 className="font-semibold text-primary hover:underline"
               >
-                1 Dec shop
+                Santa Peter Griffin
               </Link>
-              {' '}(Ironmouse / Ninja / Ali-A). N.E.K.O. out now; Crew overhaul + Community Day still 5 Dec. Still watching: Winterfest.
+              {' '}tease ahead of Winterfest. N.E.K.O. out now; Crew overhaul + Community Day still 5 Dec.
               Each page links out to live tools once something ships.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">
