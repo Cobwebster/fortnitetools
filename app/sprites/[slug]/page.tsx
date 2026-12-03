@@ -63,6 +63,9 @@ export default async function SpriteDetailPage({ params }: Props) {
     faqs,
     liveOverride,
     poolLabel,
+    about,
+    bestFor,
+    tips,
   } = model
 
   return (
@@ -153,6 +156,9 @@ export default async function SpriteDetailPage({ params }: Props) {
                   {ability}
                   {abilityScale ? ` ${abilityScale}` : ''}
                 </p>
+                <p className="mt-2 max-w-2xl text-sm font-medium text-foreground">
+                  Best for: <span className="text-muted-foreground font-normal">{bestFor}</span>
+                </p>
                 <p className="mt-3 text-sm text-muted-foreground">
                   <Link href="/sprites" className="text-primary hover:underline">
                     All Sprites
@@ -179,6 +185,32 @@ export default async function SpriteDetailPage({ params }: Props) {
         </section>
 
         <div className="mx-auto max-w-6xl space-y-10 px-4 py-10 sm:px-6">
+          <section>
+            <h2 className="font-display text-2xl font-bold uppercase tracking-wide text-foreground">
+              About {sprite.shortName}
+            </h2>
+            <div className="mt-4 max-w-3xl space-y-3">
+              {about.map((para, i) => (
+                <p key={i} className="text-sm leading-relaxed text-muted-foreground">
+                  {para}
+                </p>
+              ))}
+            </div>
+          </section>
+
+          <section>
+            <h2 className="font-display text-2xl font-bold uppercase tracking-wide text-foreground">
+              When to equip {sprite.shortName}
+            </h2>
+            <ul className="mt-4 max-w-3xl list-disc space-y-2 pl-5">
+              {tips.map((tip, i) => (
+                <li key={i} className="text-sm leading-relaxed text-muted-foreground">
+                  {tip}
+                </li>
+              ))}
+            </ul>
+          </section>
+
           <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <article className="rounded-xl border border-border bg-card p-4 sm:col-span-2 lg:col-span-1">
               <h2 className="text-xs font-bold uppercase tracking-wider text-muted-foreground">

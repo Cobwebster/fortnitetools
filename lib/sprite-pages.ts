@@ -1,4 +1,4 @@
-import { CURRENT_SEASON } from '@/lib/season'
+import { composeSpritePageCopy } from '@/lib/sprite-copy'
 import {
   SPRITE_VARIANT_ORDER,
   SPRITES,
@@ -39,6 +39,10 @@ export type SpritePageModel = {
   description: string
   liveOverride: boolean
   poolLabel: string
+  /** Unique multi-paragraph about copy (anti-thin-content). */
+  about: string[]
+  bestFor: string
+  tips: string[]
 }
 
 const TREASURE_HUNTER_FAMILIES = new Set([
@@ -364,6 +368,127 @@ const FAMILY_ABILITY: Record<
     live: true,
     pool: 'Treasure Hunters',
   },
+  // Catalogued families (may be vaulted) — still get real pages instead of the thin fallback stub.
+  Air: {
+    ability: 'Elemental Air Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued Override-era family; chest / Cheat Code odds only when Epic re-enables it.',
+    live: false,
+  },
+  Aura: {
+    ability: 'Aura Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; not a guaranteed Treasure Hunters poster drop.',
+    live: false,
+  },
+  Batman: {
+    ability: 'Batman collab Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Collab catalog entry; event / chest return windows vary.',
+    live: false,
+  },
+  Boss: {
+    ability: 'Boss Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued prestige family; verify the Sprite menu before farming.',
+    live: false,
+  },
+  'Burnt Peanut': {
+    ability: 'Burnt Peanut Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Meme catalog family; drop table only when enabled.',
+    live: false,
+  },
+  Demon: {
+    ability: 'Demon Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; confirm live pool before poster nights.',
+    live: false,
+  },
+  Dream: {
+    ability: 'Dream Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; may be vaulted outside event windows.',
+    live: false,
+  },
+  Duck: {
+    ability: 'Duck Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; Quack finishes on live families are the XP-share tool.',
+    live: false,
+  },
+  Earth: {
+    ability: 'Elemental Earth Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Elemental catalog set; chest odds only when elemental Sprites return.',
+    live: false,
+  },
+  Fire: {
+    ability: 'Elemental Fire Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Elemental catalog set; confirm enablement before farming.',
+    live: false,
+  },
+  Fishy: {
+    ability: 'Fishy Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued coastal-flavoured family; live water power is Barry / Kelper in Treasure Hunters.',
+    live: false,
+  },
+  Ghost: {
+    ability: 'Ghost Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Spooky catalog family (separate from Blinky’s Pac-Man Ghost farm).',
+    live: false,
+  },
+  Grim: {
+    ability: 'Grim Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; verify Sprite menu before farming.',
+    live: false,
+  },
+  'John Wick': {
+    ability: 'John Wick collab Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Collab catalog entry; returns are event-tied when they happen.',
+    live: false,
+  },
+  King: {
+    ability: 'King Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued prestige family — not the same loop as Crown’s Victory Royale mastery.',
+    live: false,
+  },
+  Llama: {
+    ability: 'Llama Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Classic Fortnite humour catalog family; enablement varies.',
+    live: false,
+  },
+  'Peeky Peely': {
+    ability: 'Peeky Peely Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Peely catalog family; confirm live pool before farming.',
+    live: false,
+  },
+  Pollo: {
+    ability: 'Pollo Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; verify Sprite menu before farming.',
+    live: false,
+  },
+  Punk: {
+    ability: 'Punk Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; verify live enablement for ranked use.',
+    live: false,
+  },
+  Seven: {
+    ability: 'Seven Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Lore catalog family; story / event returns vary.',
+    live: false,
+  },
+  Striker: {
+    ability: 'Striker Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Catalogued family; prefer live Treasure Hunters combat Sprites for ranked.',
+    live: false,
+  },
+  'Vini Jr.': {
+    ability: 'Vini Jr. Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Sports collab catalog entry; time-boxed when live.',
+    live: false,
+  },
+  Water: {
+    ability: 'Elemental Water Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Elemental catalog set; live Crossbones swim power is Barry O’Fish / Kelper.',
+    live: false,
+  },
+  'Zero Point': {
+    ability: 'Zero Point Sprite — confirm the live in-game tooltip when this family is enabled.',
+    location: 'Lore catalog family — for live dash rarity see Zee in Treasure Hunters.',
+    live: false,
+  },
 }
 
 const VARIANT_BONUS: Record<string, string> = {
@@ -550,6 +675,25 @@ export function buildSpritePage(slug: string): SpritePageModel | null {
     (s) => s.variant === sprite.variant && s.family !== sprite.family
   ).slice(0, 8)
 
+  const poolLabel = fam?.upcoming
+    ? 'Later this season'
+    : fam?.pool === 'Treasure Hunters'
+      ? 'Treasure Hunters'
+      : fam?.live
+        ? 'Override live'
+        : 'Catalog / may be vaulted'
+
+  const composed = composeSpritePageCopy({
+    sprite,
+    ability,
+    abilityScale,
+    variantBonus,
+    location,
+    poolLabel,
+    familyVariantCount: familyVariants.length,
+    familyVariantNames: familyVariants.map((v) => v.shortName),
+  })
+
   const faqs = [
     {
       question: `How do I get the ${sprite.name}?`,
@@ -559,23 +703,20 @@ export function buildSpritePage(slug: string): SpritePageModel | null {
       question: `What does the ${sprite.family} Sprite do?`,
       answer: abilityScale ? `${ability} ${abilityScale}` : ability,
     },
+    ...composed.faqs,
     ...(variantBonus
       ? [
           {
-            question: `What does the ${sprite.variant} finish add?`,
+            question: `What does the ${sprite.variant} finish add on ${sprite.shortName}?`,
             answer: variantBonus,
           },
         ]
       : []),
     {
-      question: 'Do I keep Sprites after the match?',
-      answer:
-        'Only if you extract (Extraction Site, Portable Extractor) or win. Unextracted Sprites stay match-only.',
+      question: `Do I keep ${sprite.shortName} after the match?`,
+      answer: `Only if you extract (Extraction Site, Portable Extractor) or win. An unextracted ${sprite.shortName} stays match-only and will not bank into your ${sprite.family} collection.`,
     },
   ]
-
-  const bonusBit = variantBonus ? ` ${sprite.variant} bonus: ${variantBonus}` : ''
-  const description = `${sprite.name} in Fortnite ${CURRENT_SEASON.shortLabel}: ${ability}${bonusBit} How to get it, where it shows up, and every ${sprite.family} variant.`
 
   return {
     sprite,
@@ -588,15 +729,12 @@ export function buildSpritePage(slug: string): SpritePageModel | null {
     familyVariants,
     related,
     faqs,
-    description: description.slice(0, 160),
+    description: composed.description,
     liveOverride: Boolean(fam?.live),
-    poolLabel: fam?.upcoming
-      ? 'Later this season'
-      : fam?.pool === 'Treasure Hunters'
-        ? 'Treasure Hunters'
-        : fam?.live
-          ? 'Override live'
-          : 'Catalog / may be vaulted',
+    poolLabel,
+    about: composed.about,
+    bestFor: composed.bestFor,
+    tips: composed.tips,
   }
 }
 
