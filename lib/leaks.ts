@@ -59,13 +59,1241 @@ export const LEAK_STATUS_LABEL: Record<LeakStatus, string> = {
 
 export const leaks: LeakPost[] = [
   {
+    slug: 'angry-birds-fortnite-egg-wars',
+    title:
+      'Angry Birds x Fortnite (Dec 16): Egg Wars UEFN Map & Cosmetics — What We Know',
+    excerpt:
+      'Official (3 Dec): Angry Birds: Egg Wars — Rovio’s first UEFN game, with Team Unite — launches in Fortnite on 16 Dec 2026 (4 teams of 3). Cosmetics teased/leaked for ~16 Dec; prices not announced. Timed ahead of The Angry Birds Movie 3 (23 Dec).',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-03',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'angry birds fortnite',
+      'angry birds egg wars fortnite',
+      'angry birds fortnite collab',
+      'angry birds fortnite release date',
+      'angry birds fortnite skins',
+      'uefn angry birds',
+      'angry birds fortnite december 2026',
+      'egg wars fortnite',
+      'rovio fortnite',
+    ],
+    content: `
+## What Rovio announced
+
+On **3 December 2026**, **Rovio** officially announced that **Angry Birds: Egg Wars** — the franchise’s first game built with **UEFN** (Unreal Editor for Fortnite) — launches inside Fortnite on **16 December 2026**. Coverage from [PocketGamer.biz](https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/) and Angry Birds’ official social posts confirm the date. Development is with **Team Unite**.
+
+That island date is **confirmed**. Separately, a **leaked / teased** trailer also points to **Angry Birds cosmetics** in the Item Shop around **16 December**. Specific outfits, items, and prices are **not announced** — frame shop cosmetics as **expected / leaked**, not as an Epic shop post.
+
+## Release date and price
+
+| Piece | Status |
+| --- | --- |
+| **Angry Birds: Egg Wars** (UEFN island) | **Official** — **16 December 2026** |
+| Angry Birds Item Shop cosmetics | **Leaked / teased** around **16 Dec** — tiles **not announced** |
+| Prices | Cosmetics: **not announced**. UEFN islands are free to play |
+
+## How Egg Wars plays
+
+Official framing: **12 players** in **four teams of three**. Teams protect their eggs, attack rival bases, and defend against **pig** attacks, using **birds with unique abilities**. Full ability names and loadouts are **not detailed** beyond that until the island ships or Rovio / Epic publish a kit list.
+
+## Cosmetics (leaked / expected)
+
+A trailer tied to the announcement window **teases Angry Birds cosmetics** for around **16 December**. Still **not** public: outfit names or styles, back blings / pickaxes / wraps / emotes, bundle composition, or V-Buck prices. Islands are free to enter; cosmetics would cost **V-Bucks** if they appear. Watch **[upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the [Item Shop tracker](/tools/item-shop).
+
+## Why now — movie and multi-platform push
+
+Egg Wars is part of Rovio’s wider push ahead of ***The Angry Birds Movie 3*** (theatres **23 December 2026**). The same window includes **Angry Birds Tower Defense** on Roblox (the franchise’s first tower-defence game), **Angry Birds: Once Upon a Slingshot** on **Nex Playground**, an **Imagine Island** event (**3 December 2026 – 4 January 2027**), and new mobile titles **Angry Birds Match** and **Angry Birds Smash** (Smash by **Cypher Games** under licence).
+
+Rovio frames the franchise as **17 years** old, with **5 billion+** mobile downloads and roughly **13.8 billion** hours played. Fortnite’s Egg Wars drop sits days before the film and near the leaked **[Winterfest 2026](/leaks/fortnite-winterfest-2026-dates)** start (**17 December**) — a crowded holiday calendar, not Winterfest itself.
+
+## Confirmed vs leaked
+
+**Confirmed (Rovio / PocketGamer, 3 Dec 2026):** Egg Wars on **16 December 2026**; UEFN; Team Unite; four teams of three; egg defence / rival bases / pig attacks; birds with unique abilities.
+
+**Leaked / teased:** Angry Birds Item Shop cosmetics around **16 Dec**.
+
+**Not announced:** Cosmetic names, prices, bundles, or leave dates.
+
+## Quick FAQ
+
+**When does Angry Birds come to Fortnite?**
+**Egg Wars** launches **16 December 2026** (official). Cosmetics are **leaked / teased** for around the same date.
+
+**Is Egg Wars free?**
+**Yes for the island.** Cosmetics would cost V-Bucks if they ship — prices **not announced**.
+
+**Are there Angry Birds skins?**
+**Teased / leaked** for around **16 Dec**, not officially named or priced.
+
+**How many players?**
+**12** — **four teams of three**.
+
+**Filed:** 3 December 2026. Status: **Watching** (island date official; shop cosmetics leaked / expected).
+`,
+  },
+  {
+    slug: 'uefn-custom-player-outfits-engagement-payouts',
+    title:
+      'UEFN Custom Skins (Dec 5): Custom Player Outfits & the Engagement Payout Change Explained',
+    excerpt:
+      'Official: from 5 Dec 2026 (v44.00), UEFN creators can publish custom player outfits via Unreal Canvas / imports. New islands that permanently replace outfits (published on/after 2 Dec) lose Engagement Payouts; pre–2 Dec islands get grace until 31 Mar 2027. Prop-hunt-style temporary swaps stay eligible. Design Mode also lands 5 Dec.',
+    category: 'gameplay',
+    status: 'watching',
+    date: '2026-12-03',
+    confirmedDate: '2026-12-05',
+    readTime: 6,
+    featured: true,
+    tags: [
+      'uefn custom skins',
+      'uefn custom player outfits',
+      'fortnite uefn engagement payouts',
+      'custom outfits uefn december 2026',
+      'uefn canvas custom character',
+      'fortnite creative design mode',
+      'uefn developer rule 1.23',
+      'fortnite custom skins island payouts',
+      'uefn prop hunt custom outfits',
+    ],
+    content: `
+## What Epic announced
+
+Epic’s post **[Custom player character outfits are coming to UEFN](https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn)** confirms that from **5 December 2026** with **v44.00**, UEFN creators can replace the player character’s outfit with a **custom outfit** that is **production-ready and publishable**. This is **official** creator tooling on the same day as **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — not a Battle Royale shop drop.
+
+## What creators can do
+
+Creators can **replace** the player outfit with a custom one; **create** outfits in **Unreal Canvas** from a **text prompt** or **reference images** (generates a mesh fitted to the Fortnite skeleton — **no modelling or rigging**); use included models such as **Nano Banana 2** (images) and **Tripo3D** (3D meshes) with a **monthly generation allowance**, or bring **your own API keys**; generate **environment assets** in Canvas; **import** a skeletal mesh skinned to the Fortnite skeleton and set it up with **Verse**; and tune **walking, sprinting, jumping, gliding**, and related movement via **Verse** or the **character prefab**.
+
+## Engagement Payouts — the change
+
+**Engagement Payouts** share Item Shop revenue with island developers. Islands that keep using players’ **equipped cosmetics** still earn.
+
+- **New islands published on or after 2 December 2026** that **permanently replace** the player’s Outfit with a custom one are **not eligible**
+- Islands **published before 2 December** that already do this get a **grace period until 31 March 2027**
+- **Increasing** custom outfit use or availability voids the grace period
+- Those islands can still monetise via **in-island transactions**
+
+**Exception:** a **temporary** replacement applied by a **defined rule** to every player in the **same role** (for example **prop hunt** or **infection**) needs **no disclosure** and **stays eligible**.
+
+## Developer Rule 1.23
+
+On **5 December**, Epic adds **Developer Rule 1.23 Custom Outfits**: you may replace equipped Outfits with custom ones if you do **not** re-create existing Fortnite Outfits and do **not** sell them as in-island transactions (rule **4.4.6**). You **must disclose** custom Outfit use before publishing.
+
+Epic calls this a **first step**. Future payouts may factor which Fortnite cosmetics an island supports (**Cars**, **Emotes**, **Jam Tracks**, and more).
+
+## Same-day creator tools and Design Mode
+
+Also around this update: ready-made **store** and **pass** templates on **Fab** (**5 Dec**); **Monetization Benchmarks** (conversion rate, ARPDAU, ARPPU) added to the Creator Portal last month; **2027** plans for multi-module IIT support across a creator’s islands and **A/B testing**; livestream **“Jumpstarting IIT with Shop and Pass Templates in UEFN”** on **@FortniteCreate** YouTube — **7 December**, **2:00 PM ET** (**19:00 UK**).
+
+Some creators have publicly complained that the payout change hurts games built around custom characters — note that neutrally; this page does not quote individuals.
+
+The same **5 December / v44.00** update also brings **Design Mode**, a new in-game editing interface for **Fortnite Creative** on **PC, console, and mobile**. Epic: **“a new way to build your island.”** Detailed controls are **not yet** published.
+
+## Price
+
+No player-facing V-Buck “custom skin” shop product. This is creator tooling — generation allowances, API keys, Fab templates, and in-island monetisation are the cost surfaces.
+
+## Quick FAQ
+
+**When do custom skins come to UEFN?**
+**5 December 2026** with **v44.00** (official).
+
+**Do custom skin maps get Engagement Payouts?**
+Permanent custom outfits on islands published **on or after 2 Dec 2026**: **no**. Pre–2 Dec islands: grace period until **31 March 2027** (voided if custom use increases). Temporary role-based replacements stay eligible.
+
+**What about prop hunt?**
+Temporary same-role replacements need **no disclosure** and **remain eligible**.
+
+**Can players buy custom skins in islands?**
+Creators **may not** sell custom outfits as in-island transactions. Disclose custom Outfit use before publishing; do not recreate existing Fortnite Outfits.
+
+**Filed:** 3 December 2026. Status: **Watching** (official; ships with v44.00 on 5 Dec).
+`,
+  },
+  {
+    slug: 'game-of-thrones-fortnite-skins-return',
+    title:
+      'Game of Thrones Fortnite Skins Return Dec 8: Daenerys, Jon Snow & Night King Prices',
+    excerpt:
+      'Leaked weekly shop schedule: Game of Thrones returns 8 Dec 2026 (00:00 UTC Tuesday shop). Not officially confirmed. Original Ice and Fire launch prices (Mar 2026): Daenerys/Jon 1,800, Night King 1,500, full bundle 4,000. Same leak week: Elf 5 Dec, Fubuki & Pekora 6 Dec, Chill Vibez 7 Dec.',
+    category: 'shop',
+    status: 'active',
+    date: '2026-12-03',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'game of thrones fortnite',
+      'game of thrones fortnite return',
+      'daenerys fortnite',
+      'jon snow fortnite',
+      'night king fortnite',
+      'ice and fire fortnite bundle',
+      'claim the throne fortnite',
+      'game of thrones fortnite shop december',
+      'fortnite item shop december 8',
+    ],
+    content: `
+## What the leaked shop schedule says
+
+A **leaked weekly Item Shop schedule** lists **Game of Thrones** returning on **8 December 2026**. That is the **Tuesday** shop — resets at **00:00 UTC** (midnight UK), so the “Dec 8” shop goes live at **00:00 UTC on 8 December**.
+
+The return is **not officially confirmed**. Exact returning items are also **not confirmed** from the schedule alone — verify tiles on the [Item Shop tracker](/tools/item-shop) after reset. Full calendar: **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)**.
+
+## Original Ice and Fire release
+
+The first **Game of Thrones × Fortnite** collab arrived on **20 March 2026** in **Chapter 7 Season 2** as the **Ice and Fire** set, and stayed until **30 March 2026**.
+
+### Launch prices (were)
+
+These were the **launch** prices. Returns usually keep the same price, but that is **not guaranteed**:
+
+| Item | Launch price |
+| --- | --- |
+| **Daenerys Targaryen** (with **Dragon’s Eggs** back bling, **Dragonglass Blade** pickaxe) | **1,800** |
+| **Jon Snow** (with **House Stark Shield** back bling, **Longclaw** pickaxe) | **1,800** |
+| **Night King** outfit | **1,500** |
+| **Dragon’s Eggs** back bling | **300** |
+| **Dragonglass Blade** pickaxe | **500** |
+| **House Stark Shield** back bling | **300** |
+| **Night King’s Falx** back bling (with **Night King’s Falx** pickaxe) | **800** |
+| **Drogon** glider | **1,200** |
+| **Mother of Dragons** emote | **400** |
+| **Claim the Throne** emote (Game of Thrones theme by **Ramin Djawadi**) | **500** |
+| **Ice and Fire Bundle** (all **12** items) | **4,000** (vs **7,200** separately) |
+
+## Same leaked week (5–8 Dec)
+
+| Shop day (00:00 UTC) | What’s listed |
+| --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** — sold as **Sidekicks** |
+| **6 Dec** | **[Hololive — Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** |
+| **7 Dec** | **Chill Vibez Pack** after ~**1,000** days |
+| **8 Dec** | **Game of Thrones** return |
+
+**Chill Vibez Pack** was a **Chapter 5 Season 1** starter pack with **Reverie**, **Dreamzy Handbag**, **Reverie’s Dreamstaff**, **Rave Wrap**, and **600** V-Bucks; last sold until **19 March 2024**. Return price: **not announced**.
+
+## Confirmed vs not
+
+**Leaked:** Game of Thrones slot on **8 December 2026** (00:00 UTC).
+
+**Historical:** Ice and Fire launched **20 March 2026**, left **30 March 2026**, at the prices above.
+
+**Not confirmed:** Exact returning SKUs, whether the full 12-item set returns together, return prices, or leave date.
+
+## Claim the Throne
+
+**Claim the Throne** plays the **Game of Thrones** theme by **Ramin Djawadi**. It was part of the original **12**-item set and the **4,000** V-Buck bundle. Whether it returns on **8 Dec** stays **unconfirmed** until tiles appear.
+
+## Quick FAQ
+
+**When is Game of Thrones back in the Fortnite shop?**
+A **leaked** schedule puts it on **8 December 2026** (**00:00 UTC**). **Not** officially confirmed.
+
+**How much is Daenerys?**
+At launch: **1,800** V-Bucks (with Dragon’s Eggs and Dragonglass Blade). Return price usually matches but is **not guaranteed**.
+
+**Is there a bundle?**
+Original **Ice and Fire Bundle**: **4,000** V-Bucks for **12** items. Whether it returns on **8 Dec** is **unconfirmed**.
+
+**Is the Claim the Throne emote coming back?**
+It was in the original set. The leak does not name tiles — likely **if** the full set returns, not locked.
+
+**Filed:** 3 December 2026. Status: **Unconfirmed** (leaked shop date; verify after reset).
+`,
+  },
+  {
+    slug: 'fortnite-linux-proton-steam-deck',
+    title:
+      'Fortnite on Linux Is Out (Beta via Proton) — But Not on Steam Deck: What Epic Said',
+    excerpt:
+      'Official (2 Dec 2026): Fortnite installs on Linux in beta via the Epic Games Launcher + Proton with EAC Linux v2. Secure Boot required; Bazzite, CachyOS, Fedora, Omarchy, Ubuntu tested. Steam Deck / Steam Machine not supported — Epic: “The ball is in Valve’s court.” No tournaments yet.',
+    category: 'gameplay',
+    status: 'shipped',
+    date: '2026-12-02',
+    confirmedDate: '2026-12-02',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'fortnite on linux',
+      'fortnite linux proton',
+      'fortnite steam deck',
+      'fortnite eac linux v2',
+      'fortnite linux beta',
+      'easy anti-cheat linux fortnite',
+      'fortnite bazzite fedora ubuntu',
+      'can you play fortnite on steam deck',
+      'fortnite linux secure boot',
+    ],
+    content: `
+## What Epic announced
+
+On **2 December 2026**, Epic Online Services published **EAC Linux v2 Brings Fortnite to Linux in Beta**. Fortnite can now be **installed and launched on Linux in beta** through the **Epic Games Launcher** (running via **Proton**) on distributions that meet Epic’s security requirements.
+
+This is an **official** beta path — not a community port. Epic’s post is the source of truth for what works today and what does not.
+
+## How it works
+
+Players install Fortnite through the **Epic Games Launcher** on a supported Linux setup. The launcher itself runs via **Proton**. Anti-cheat is **Easy Anti-Cheat Linux v2**.
+
+Epic is clear that **EAC Linux v2 does not install or load a kernel module**. It uses security features already built into the **mainline Linux kernel**, plus Epic’s own **eBPF** logic and an anti-cheat **service that runs only while Fortnite is running**.
+
+## Security requirements (Epic / reports)
+
+Epic says your distribution must meet its security requirements, including **Secure Boot enabled with a key Epic recognises**, and that you must configure the system per Epic’s **player guide**.
+
+Requirements listed by Epic and by reports covering the same launch also include **TPM 2.0 / measured boot**, a **signed kernel and modules**, **IOMMU**, **kernel lockdown**, and **BPF LSM**. Treat that list as the bar Epic is enforcing for this beta — follow the official player guide for your distro rather than guessing.
+
+## Distros tested so far
+
+Epic says it has successfully tested Fortnite with EAC Linux v2 on **Bazzite**, **CachyOS**, **Fedora**, **Omarchy**, and **Ubuntu**.
+
+Any distro that meets the requirements (Secure Boot with a recognised key, plus Epic’s configuration steps) should be compatible in principle. Distro maintainers who want to work with Epic can contact **linux-gaming@epicgames.com**.
+
+## Steam Deck and Steam Machine are not supported
+
+**Steam Deck** and **Steam Machine** are **not** supported. Epic’s FAQ states they do not currently support the **Secure Boot** features EAC v2 relies on.
+
+Epic says Fortnite will support Steam’s devices **if Valve supports Secure Boot in their BIOS settings and signs SteamOS**, or helps deliver an **alternate Linux anti-cheat solution**. Epic’s short line: **“The ball is in Valve’s court.”**
+
+So: Linux desktop / laptop installs that clear Epic’s security bar — yes (beta). Deck / Steam Machine — **not yet**.
+
+## Tournaments
+
+**Tournaments are not supported on Linux yet.** Epic says tournaments have special integrity requirements that this beta path does not meet.
+
+## What’s next for other games
+
+After battle-testing EAC Linux v2 with Fortnite, Epic plans to **open it to other developers**. That is a future step — Fortnite is the first public EAC Linux v2 title called out in this post.
+
+## Price and install path
+
+Fortnite itself remains free-to-play. There is **no** separate “Linux edition” price announced. You need a working Epic Games account, the Epic Games Launcher on a qualifying Linux setup, and a system that passes the security checks in Epic’s guide.
+
+## Quick FAQ
+
+**Can I play Fortnite on Steam Deck?**
+**Not with this beta.** Steam Deck and Steam Machine lack the Secure Boot features EAC v2 needs. Epic says support depends on Valve enabling Secure Boot / signing SteamOS or helping with an alternate anti-cheat path.
+
+**Does Easy Anti-Cheat install a kernel driver on Linux?**
+**No.** EAC Linux v2 does not install or load a kernel module. It uses mainline kernel security features, Epic’s eBPF logic, and a service that runs only while Fortnite is running.
+
+**Which Linux distros work?**
+Epic has tested **Bazzite**, **CachyOS**, **Fedora**, **Omarchy**, and **Ubuntu**. Other distros that meet Epic’s Secure Boot / configuration requirements should be compatible — check the player guide.
+
+**Can I play tournaments on Linux?**
+**Not yet.** Tournament integrity requirements are not supported on this Linux beta path.
+
+## Source
+
+- Epic Online Services: [EAC Linux v2 Brings Fortnite to Linux in Beta](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta)
+
+**Filed:** 2 December 2026. **Confirmed:** 2 December 2026. Status: **Shipped** (Linux beta via Epic / Proton; Steam Deck **not** supported).
+`,
+  },
+  {
+    slug: 'elf-on-the-shelf-fortnite-scout-elf-sidekick',
+    title:
+      'Elf on the Shelf x Fortnite (Dec 5): Scout Elf Sidekick, Pickaxe & Emote',
+    excerpt:
+      'Official: Scout Elf Sidekick on 5 Dec 2026 (variants, pickaxe, emote). Leaked shop schedule confirms it in the 5 Dec shop sold as Sidekicks. Price still not announced. Same day as Out of Time / Infinite Season 1.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-02',
+    readTime: 4,
+    featured: true,
+    tags: [
+      'elf on the shelf fortnite',
+      'scout elf fortnite',
+      'fortnite scout elf sidekick',
+      'elf on the shelf fortnite collab',
+      'fortnite sidekick december 2026',
+      'elf on the shelf fortnite release date',
+      'fortnite christmas sidekick',
+      'lumistella fortnite',
+    ],
+    content: `
+## Update — 3 December: leaked shop slot
+
+A **leaked weekly Item Shop schedule** confirms **Elf on the Shelf** in the **5 December 2026** shop, sold under **Sidekicks**. That lines up with Lumistella’s official Sidekick framing. Price and exact bundle SKU remain **not announced**. Same leak week also lists Hololive on **6 Dec** and **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** on **8 Dec** — see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)**.
+
+## What was announced
+
+On **2 December 2026**, **The Lumistella Company** (owner of **The Elf on the Shelf**) announced it is working with **Epic Games** to bring the **Scout Elf** into Fortnite. Coverage from **License Global** and Lumistella’s own Santaverse **“25 days”** blog confirm the crossover is **official**.
+
+The **Scout Elf** joins Fortnite as a new **Sidekick** on **5 December 2026**, with **“Elf-approved” variants** players can choose from, plus a **pickaxe** and an **emote**. In-game framing: the Scout Elf **visits from the North Pole** to tag along as a sidekick.
+
+Earlier file finds had already spotted a **Scout Elf Sidekick** — those leaks line up with the official date.
+
+## Release date
+
+**5 December 2026** — the same packed day as the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** Chapter 7 finale and the launch of **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. Winterfest itself is still a separate leak window (**17 December** onward on the **[Winterfest 2026 dates](/leaks/fortnite-winterfest-2026-dates)** page).
+
+## What’s included
+
+Confirmed from Lumistella / Epic’s collab framing:
+
+- **Scout Elf Sidekick** — companion cosmetic, not a wearable outfit
+- **Elf-approved variants** you can choose from
+- A **pickaxe**
+- An **emote**
+
+Exact style names, bundle composition, and shop tile layout are **not announced**.
+
+## Price
+
+**Not announced.** There is no public V-Buck price or confirmed Item Shop bundle SKU yet. Wait for live tiles on the [Item Shop tracker](/tools/item-shop) rather than assuming a bundle total.
+
+## What is a Sidekick in Fortnite?
+
+On this site’s earlier Sidekick write-ups (for example **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)**), a **Sidekick** is a **companion cosmetic that follows your character**. It is **not** an outfit and does **not** replace your skin. Licensed critters and small characters often land in the Sidekick slot while a humanoid lead (when there is one) takes the outfit row. Scout Elf fits that pattern: the elf tags along; it is not a playable skin.
+
+## How the deal came together
+
+Lumistella co-CEO **Christa Pitts** said **Fortnite approached them** to join its seasonal activation — Fortnite reached out to Elf on the Shelf, not the other way around. The Elf on the Shelf blog also notes Fortnite is **recommended for ages 13+**.
+
+## Same-day context (5 December)
+
+5 December is already stacked:
+
+| Beat | Page |
+| --- | --- |
+| Out of Time live event / Captain X reveal | [Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) |
+| Fortnite Infinite: Season 1 launch | [Infinite Season 1](/leaks/fortnite-infinite-season-1) |
+| Scout Elf Sidekick + pickaxe + emote | This page |
+| Winterfest (leaked later) | [Winterfest 2026 dates](/leaks/fortnite-winterfest-2026-dates) — leaked **17 Dec** start |
+
+Treat Scout Elf as a **seasonal collab drop on finale / Infinite day**, not as the start of Winterfest itself.
+
+## Confirmed vs not
+
+**Confirmed (Lumistella / Epic collab announce):** Scout Elf Sidekick on **5 Dec 2026**; Elf-approved variants; pickaxe; emote; North Pole visit framing; ages **13+** recommendation on the Elf blog.
+
+**Not announced:** V-Buck price, exact bundle SKU, individual style names, leave date, or whether Access / free paths apply.
+
+## Quick FAQ
+
+**When does the Elf on the Shelf Fortnite collab release?**
+**5 December 2026**, as a **Scout Elf Sidekick** with variants, a pickaxe, and an emote.
+
+**Is Scout Elf a skin?**
+**No** — it is a **Sidekick** (companion that follows you), not a wearable outfit.
+
+**How much does it cost?**
+**Not announced.** Wait for Item Shop tiles.
+
+**Is this part of Winterfest?**
+It lands on **5 Dec**, the same day as Out of Time / Infinite. Winterfest is separately leaked for **[17 December](/leaks/fortnite-winterfest-2026-dates)**. Do not conflate the two until Epic ties them together.
+
+**Filed:** 2 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
+`,
+  },
+  {
+    slug: 'hololive-fubuki-pekora-fortnite-collab',
+    title:
+      'Hololive x Fortnite (Dec 6): Shirakami Fubuki & Usada Pekora Skins — What We Know',
+    excerpt:
+      'Leaked shop schedule: Shirakami Fubuki & Usada Pekora in the Item Shop on 6 Dec 2026 (Sunday shop, 00:00 UTC). Matching 2 Dec #Fortnite #PR silhouette teasers still stand. Prices not announced; would be the 4th and 5th VTubers after Kizuna AI, Suisei and Ironmouse.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-02',
+    readTime: 4,
+    featured: true,
+    tags: [
+      'hololive fortnite',
+      'shirakami fubuki fortnite',
+      'usada pekora fortnite',
+      'fubuki pekora fortnite collab',
+      'hololive fortnite 2026',
+      'fortnite vtuber collab',
+      'say fanfare fortnite',
+      'fortnite hololive fubuki pekora',
+    ],
+    content: `
+## Update — 3 December: leaked shop date
+
+A **leaked weekly Item Shop schedule** now puts **Shirakami Fubuki** and **Usada Pekora** in the Item Shop on **6 December 2026** — the **Sunday** shop that goes live at **00:00 UTC**. Prices are still **not announced**. Treat the date as a **leak** until tiles appear; see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the same-week **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** (**8 Dec**).
+
+## What was teased
+
+On **2 December 2026**, Hololive VTubers **Shirakami Fubuki** and **Usada Pekora** both posted matching **#Fortnite** **#PR** teasers. The posts show **two silhouettes** with a Fortnite logo featuring **rabbit ears** and a **fox tail**, and tell fans to **stay tuned**.
+
+That was a **tease**, not a shop launch. Skins, bundles, and prices remain **not announced** — only a **leaked** **6 December** shop slot has been added since.
+
+## Who are Fubuki and Pekora?
+
+**Shirakami Fubuki** is the white-haired fox VTuber who debuted in **2018** as part of Hololive’s **first generation**.
+
+**Usada Pekora** is the rabbit-eared VTuber who debuted in **2019** in Hololive’s **third generation**. She was the **third-most-watched VTuber of 2025** with **47.5 million hours watched** (per Dexerto).
+
+Together, the silhouettes + logo flourishes (fox tail / rabbit ears) line up cleanly with those two characters — still treat any specific outfit styles as **unannounced** until Epic or Hololive show them.
+
+## Fortnite’s 2026 VTuber track record
+
+If Fubuki and Pekora ship, they would be the **4th and 5th** VTubers in Fortnite’s 2026 wave:
+
+| Order | Talent | Rough 2026 window | Notes |
+| --- | --- | --- | --- |
+| 1 | **Kizuna AI** | January | Earlier Icon-style VTuber drop |
+| 2 | **Hoshimachi Suisei** (Hololive) | March | Icon Series skin; Jam Tracks **“BIBBIDIBA”** and **“Stellar Stellar”** |
+| 3 | **Ironmouse** | September | Returned in the **[1 Dec shop](/leaks/upcoming-item-shop-leaks)** |
+| 4–5 | **Fubuki & Pekora** (teased) | **Leaked 6 Dec 2026** shop | Matching 2 Dec teasers; prices **not announced** |
+
+Suisei’s Hololive crossover is the closest precedent for another Hololive drop: Icon Series packaging plus Festival / Jam Track extras. Nothing in the Fubuki / Pekora teasers confirms the same bundle shape.
+
+## Unconfirmed Festival mix report
+
+A day before the teasers, a dataminer posted what was said to be a **Fortnite Festival mix** of Fubuki’s song **“Say! Fanfare!”**. Whether that mix is still in development is **unclear** — treat it as **unconfirmed** until Epic or Hololive show Festival tiles.
+
+## Release date, skins, and price
+
+| Detail | Status |
+| --- | --- |
+| Teaser date | **2 December 2026** (official Hololive / talent posts) |
+| Shop day (leaked) | **6 December 2026** (Sunday shop, live **00:00 UTC**) — **not** officially confirmed |
+| Outfit names / styles | **Not announced** |
+| Bundle composition | **Not announced** |
+| V-Buck prices | **Not announced** |
+| Festival track confirmation | **Unconfirmed** |
+
+Do not buy V-Bucks solely on silhouette art. Watch Hololive channels and the [Item Shop tracker](/tools/item-shop) for a real drop window.
+
+## What to watch next
+
+- Live shop calendar: **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** (Ironmouse’s return is already logged there)
+- Other seasonal cosmetics landing soon: **[Elf on the Shelf Scout Elf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** on **5 Dec**; Winterfest leaked for **[17 Dec](/leaks/fortnite-winterfest-2026-dates)**
+
+## Quick FAQ
+
+**Is Hololive coming to Fortnite again?**
+**Teased.** Fubuki and Pekora posted matching Fortnite PR silhouettes on **2 Dec 2026**. No shop day yet.
+
+**Which Hololive talents are in the teaser?**
+**Shirakami Fubuki** and **Usada Pekora**, based on the fox-tail / rabbit-ear logo flourishes and the accounts that posted.
+
+**When do the skins release?**
+A **leaked** shop schedule says **6 December 2026** (**00:00 UTC**). **Not** officially confirmed.
+
+**How much will they cost?**
+**Not announced.** Prior VTuber rows (for example Ironmouse’s return) have been paid Item Shop sets — that does not lock a price here.
+
+**Filed:** 2 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
+`,
+  },
+  {
+    slug: 'santa-peter-griffin-fortnite-skin-family-guy',
+    title: 'Santa Peter Griffin Fortnite Skin: Family Guy Christmas Outfit Teased',
+    excerpt:
+      'Family Guy and Fortnite teased a Santa-themed Family Guy outfit on Instagram (~1–2 Dec 2026). Widely expected to be Santa Peter Griffin and a first Winterfest 2026 skin. Release date and price not announced; Winterfest leaked for 17 Dec.',
+    category: 'cosmetics',
+    status: 'active',
+    date: '2026-12-02',
+    readTime: 4,
+    featured: true,
+    tags: [
+      'santa peter griffin fortnite',
+      'peter griffin fortnite santa',
+      'family guy fortnite christmas',
+      'fortnite winterfest 2026 skin',
+      'peter griffin fortnite skin',
+      'family guy fortnite collab',
+      'santa peter fortnite',
+    ],
+    content: `
+## What was teased
+
+Around **1–2 December 2026**, **Family Guy** and **Fortnite** teased a **Santa-themed Family Guy outfit** on Instagram. Community coverage and leakers are widely reading it as a **Santa Peter Griffin** skin — the first cosmetic many are tagging to **Winterfest 2026**.
+
+That reading fits Peter’s existing Fortnite history, but Epic has **not** published an official skin name, shop tile, or Winterfest present list that locks “Santa Peter” in print. Treat the identity as a **strong expectation from the teaser**, and the Winterfest link as **leak / community timing**, not a confirmed Epic shop post.
+
+## Release date
+
+**Not announced.** Winterfest 2026 is leaked to start on **[17 December 2026](/leaks/fortnite-winterfest-2026-dates)** (through **7 January 2027**). If this outfit is a Winterfest skin, that window is the calendar most players are watching — still **unconfirmed** until tiles or an Epic holiday post land.
+
+## Price
+
+**Not announced.** No V-Buck price, bundle SKU, or Crew / free-claim path has been posted for this teaser.
+
+## What’s included (as teased)
+
+Public teaser framing so far:
+
+- A **Santa-themed Family Guy outfit**
+- Widely expected to be **Santa Peter Griffin**
+- Called out by leakers as a likely **first Winterfest 2026 skin**
+
+Styles, back bling, pickaxe, wrap, or emote companions are **not** listed in the facts we have — do not invent a full set from the Instagram tease alone.
+
+## Peter Griffin in Fortnite (context)
+
+Peter Griffin first arrived in Fortnite as a **Chapter 5 Season 1 Battle Pass outfit** in **December 2023**. That original drop was a Battle Pass reward, not a holiday Item Shop row. A Santa restyle — if that is what ships — would be a **new seasonal presentation** of an already-known collab character, timed to the winter calendar rather than a Battle Pass debut.
+
+## How Winterfest skins have typically sold (general)
+
+Past Winterfest seasons have mixed **free cabin / present cosmetics** with **paid Item Shop** holiday outfits. Which bucket a given skin lands in changes year to year. For this teaser:
+
+- We do **not** know if Santa Peter (if that is the final name) is a **Winterfest present**, a **shop purchase**, or something else
+- We do **not** know whether it needs Winterfest to be active to appear
+- Leaked Winterfest present counts on the **[dates page](/leaks/fortnite-winterfest-2026-dates)** do **not** name Family Guy or Peter
+
+Until Epic posts tiles or a Winterfest blog, assume **nothing about price or unlock path**.
+
+## Confirmed vs expected
+
+| Claim | Status |
+| --- | --- |
+| Family Guy × Fortnite Santa-themed outfit tease (Instagram, ~1–2 Dec) | **Teased** |
+| Identity = Santa Peter Griffin | **Widely expected** / leaker call — not an Epic skin-name post |
+| First Winterfest 2026 skin | **Leaker / community expectation** |
+| Winterfest starts **17 Dec 2026** | **Leaked** — [Winterfest dates](/leaks/fortnite-winterfest-2026-dates) |
+| Shop price / date / full set | **Not announced** |
+
+## What to watch next
+
+- **[Winterfest 2026 dates](/leaks/fortnite-winterfest-2026-dates)** for the leaked **17 Dec** window
+- **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** for any holiday shop tiles
+- Other December cosmetics already dated: **[Elf on the Shelf Scout Elf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** on **5 Dec**
+
+## Quick FAQ
+
+**Is there a Santa Peter Griffin Fortnite skin?**
+Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1–2 Dec 2026**. It is **widely expected** to be Santa Peter; Epic has not posted a final skin name or shop tile in the materials covered here.
+
+**When does it release?**
+**Not announced.** Watch the leaked **[Winterfest](/leaks/fortnite-winterfest-2026-dates)** start on **17 December** as the likely holiday window — still unconfirmed for this outfit.
+
+**How much will it cost?**
+**Not announced.**
+
+**Was Peter Griffin already in Fortnite?**
+**Yes** — he first arrived as a **Chapter 5 Season 1 Battle Pass** outfit in **December 2023**.
+
+**Filed:** 2 December 2026. Status: **Unconfirmed** (teased; Winterfest timing expected, not locked).
+`,
+  },
+  {
+    slug: 'avengers-doomsday-lego-fortnite-odyssey-doctor-doom',
+    title:
+      'Avengers: Doomsday x Fortnite: Doctor Doom, Thor, Cyclops, Gambit Cards & LEGO Odyssey',
+    excerpt:
+      'Avengers: Doomsday x Fortnite: Doctor Doom, leaked/teased Thor & Cyclops, Gambit’s Playing Cards for Infinite (Gambit skin unconfirmed), LEGO Odyssey: DOOMED from 5 Dec. Fresh: Cyclops officially teased as a Mythic for Fortnite Infinite (“Seeing Red - Careful where you look”); mechanics not revealed.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-02',
+    readTime: 4,
+    featured: true,
+    tags: [
+      'fortnite avengers doomsday',
+      'lego fortnite doctor doom',
+      'lego odyssey doomed',
+      'lego fortnite odyssey doomsday',
+      'fortnite doctor doom lego',
+      'lego fortnite thor cyclops loki',
+      'avengers doomsday fortnite',
+      'lego odyssey doctor doom',
+      'fortnite lego pass soaring skies',
+      'fortnite absolute doom',
+      'fortnite gambit playing cards',
+      'avengers doomsday fortnite thor cyclops',
+    ],
+    content: `
+## Update — 3 December: Cyclops Mythic tease
+
+Cyclops is now **officially teased** as a **Mythic** item for **[Fortnite Infinite](/leaks/fortnite-infinite-season-1)** with the line **“Seeing Red - Careful where you look.”** Exact Mythic **mechanics are not revealed**. Treat this as an Infinite-season Marvel tease, separate from the LEGO Odyssey key-art Cyclops until Epic posts kit details.
+
+## Update — 2 December: BR / Infinite Marvel track
+
+**Avengers: Doomsday × Fortnite** coverage so far spans more than LEGO:
+
+- A **new Doctor Doom** skin path (LEGO Odyssey key art / Doomsday design; BR locker still **unconfirmed** — see below)
+- **New Thor** and **Cyclops** skins **leaked / teased** alongside the DOOMED art
+- Epic teased **Gambit’s Playing Cards** item for **[Fortnite Infinite](/leaks/fortnite-infinite-season-1)** — a **Gambit outfit** on top of that is **unconfirmed**
+- **Doctor Doom & Avengers** presence in **LEGO Fortnite** via **LEGO Odyssey: DOOMED** (this page’s original 30 Nov news drop)
+
+Keep LEGO and Battle Royale tracks separate until Epic posts BR tiles or pass rows.
+
+## What was announced
+
+On the evening of **30 November 2026** (US time), Epic’s in-game news feed revealed a new LEGO Fortnite update titled **LEGO Odyssey: DOOMED**. Epic’s description says Doctor Doom has set his sights on the world of LEGO Odyssey, and that starting **5 December** players can gear up with new tools, vehicles, allies and quests to defend their world.
+
+The reveal sits alongside Epic’s wider Marvel / *Avengers: Doomsday* teasers around **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. The film arrives in cinemas on **18 December 2026**. Treat DOOMED as a confirmed news-feed drop — not a Battle Royale shop announcement.
+
+## Release date
+
+**LEGO Odyssey: DOOMED** launches on **Friday 5 December 2026** — the same day as the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** Chapter 7 finale and the start of **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. Plan around that stack if you want both the live event and the LEGO drop on day one.
+
+## What’s included (as shown / teased)
+
+Key art shows a **hooded Doctor Doom** over a green-lit fortress — reported as his **Latveria fortress / Doom’s island** — with **Doombots / henchmen**, a giant **Doombot mech / golem**, and **Thor**, **Cyclops** and **Loki** fighting his forces, plus a **LEGO Brite Bomber**. Cyclops is also reported with a **Cyclops-themed LEGO vehicle**.
+
+On **1 December**, Epic released a short **Doctor Doom’s arrival** LEGO teaser. Full quest lists, vehicle names and reward tracks are **not** spelled out yet — stick to the art and description until Epic adds more.
+
+The LEGO minifigure looks do **not** match existing Fortnite outfits: **Thor** has **short hair**; **Cyclops** has a **standalone red visor** (no cowl) in a blue/yellow comic suit; **Loki** wears his **horned Asgardian** look; **Doctor Doom** matches his ***Avengers: Doomsday*** design. That points to **new cosmetics**, but Epic has **not** confirmed a **LEGO Pass**, **Item Shop** or **event** path — nor whether any of them will work in **Battle Royale**.
+
+## Will the skins come to Battle Royale?
+
+**Unconfirmed.** New LEGO looks often stay on the LEGO side first. Nothing in Epic’s DOOMED news post locks BR locker access for Doom, Thor, Cyclops or Loki. Until Epic posts a BR shop tile, pass row or locker note, treat BR availability as **unknown**.
+
+## Past Doctor Doom in Fortnite
+
+Doctor Doom was already central to Fortnite in **Chapter 5 Season 4 — Absolute Doom (2024)**. DOOMED is a **new LEGO Odyssey** beat for the character, timed with *Avengers: Doomsday* — not a re-run of Absolute Doom’s Battle Royale season.
+
+## Soaring Skies LEGO Pass timing
+
+The current LEGO Pass, **Soaring Skies**, started in **April 2026**, was meant to end in **September**, was extended several times, and now ends on **5 December**. It is a **Fortnite Crew** perk. DOOMED landing on the same day the pass ends is notable — whether DOOMED *is* the next LEGO Pass remains **unconfirmed**.
+
+## Quick FAQ
+
+**When does LEGO Odyssey: DOOMED release?**
+**5 December 2026**, the same day as Out of Time and Fortnite Infinite Season 1.
+
+**Is this an Avengers: Doomsday collab?**
+The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key art shows Thor, Cyclops and Loki. *Avengers: Doomsday* hits cinemas on **18 December 2026**. Exact BR / shop packaging is still open.
+
+**Will Doctor Doom / Thor / Cyclops / Loki be in Battle Royale?**
+**Not confirmed.** The minifig designs look new versus existing Fortnite outfits, but Epic has not said they unlock in BR.
+
+**Is DOOMED the next LEGO Pass?**
+**Unknown.** Soaring Skies ends **5 December** (Crew perk); DOOMED launches the same day. Treat any “next pass” claim as **unconfirmed**.
+
+**Filed:** 1 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
+`,
+  },
+  {
+    slug: 'fortnite-infinite-season-1',
+    title:
+      'Fortnite Infinite Season 1 (Dec 5): Locker Carryover, Teasers, Hope Pickaxe & Marvel',
+    excerpt:
+      'Official: Fortnite Infinite Season 1 launches 5 Dec after Out of Time — Locker carries over. Fresh 2–3 Dec teasers: Octo-Arms (“The Upper Hand”), more map looks + Jonesy statue, code 0PT-CBL-457 “NaNa Fight,” Cyclops Mythic “Seeing Red,” leaked login screen. Same day: Design Mode + UEFN custom outfits (v44.00). Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
+    category: 'chapter',
+    status: 'watching',
+    date: '2026-11-30',
+    confirmedDate: '2026-11-30',
+    readTime: 9,
+    featured: true,
+    tags: [
+      'fortnite infinite',
+      'fortnite infinite season 1',
+      'fortnite infinite release date',
+      'fortnite infinite map',
+      'fortnite chapter 8',
+      'fortnite infinite skins',
+      'fortnite marvel infinite',
+      'fortnite infinite teasers',
+      'fortnite infinite codes',
+      'fortnite infinite season 1 date',
+      'loop island fortnite',
+      'fortnite out of time infinite',
+      'fortnite infinite first person',
+      'barrier bay fortnite',
+      '1st-p3r-50n fortnite',
+      'fortnite locker carryover infinite',
+      'fortnite hope pickaxe free',
+      'warden ambush fortnite',
+      '4c3-0f5-p4d fortnite',
+      'octo-arms fortnite',
+      'cyclops mythic fortnite',
+      '0pt-cbl-457 fortnite',
+      'uefn custom outfits infinite',
+    ],
+    content: `
+## Update — 2–3 December 2026
+
+New teasers across **2–3 December**:
+
+- **Octo-Arms** item teaser — **“The Upper Hand - Make that two”** — shown climbing the map’s walls
+- More **close looks** at the **Infinite map** (several new map teasers on **3 December**)
+- A **Jonesy statue** spotted on the Infinite map
+- Teaser with code **0PT-CBL-457** and the line **“NaNa Fight - Why does this place have a banana man in tactical gear?”** — suggests a tactical **Peely-style** banana character (**teased / speculation**, not a named Battle Pass row)
+- Marvel **Cyclops Mythic** teaser — **“Seeing Red - Careful where you look”** — with an HD look (exact mechanics **not revealed**; also noted on the **[Avengers: Doomsday page](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**)
+- An **unreleased login screen** leaked in HD
+
+**Same 5 December / v44.00 stack:** **Creative Design Mode** and **[UEFN custom player outfits + Engagement Payout changes](/leaks/uefn-custom-player-outfits-engagement-payouts)** arrive with Infinite launch day. Custom outfits are creator tooling, not BR shop skins.
+
+## Update — 1–2 December 2026
+
+**Locker carryover (official):** Epic confirmed that **your entire Locker** — **all outfits, emotes, and everything you already own** — **carries over** into **Fortnite Infinite** on **5 December**. Nothing you already unlocked is wiped for the Infinite launch.
+
+**New teasers (1–2 December):**
+
+- More **close / HD looks** at the Infinite map
+- Tagline **“Light the way — The Wall has a few secrets”**
+- Skins tease with code **4C3-0F5-P4D** and the line **“Warden Ambush — No wall can contain her”**
+- A **wall-climbing** item / vehicle teaser
+- An **event gameplay** teaser
+- A **closer look at Brite Bomber**
+- Marvel’s **Gambit (Playing Cards)** item teased for Infinite — see **[Avengers: Doomsday / LEGO page](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** (a full Gambit skin is **unconfirmed**)
+- **HD first-person mode** gameplay (context: **[first-person tease](/leaks/fortnite-first-person-mode-battle-royale-leak)**)
+
+**Free Hope Pickaxe:** everyone who **logs in** receives a free **Hope Pickaxe** until **4 December 2026 at 11:59 PM ET** (**04:59 UK on 5 December**). That login window closes before Out of Time / Infinite day — claim it early.
+
+## What Epic announced (30 November 2026)
+
+On **30 November 2026**, Epic officially announced **Fortnite Infinite: Season 1** — the next era after Chapter 7. What players widely expected as **Chapter 8** is instead branded **Fortnite Infinite**. Epic’s social channels said numbered Chapters are ending. The new logo reads **Fortnite Infinite** with an infinity symbol beside **S1**, which points to seasons continuing without chapter numbers. How updates are numbered beyond Season 1 has not been explained yet.
+
+**Fortnite Infinite: Season 1** launches on **Saturday 5 December 2026**, immediately after the Chapter 7 finale live event **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Official teaser taglines include **“The future has a beginning”**, **“Become an Infinite ♾ 12.5.26”**, and **“Battle Royale is evolving! Prepare for Infinite, coming December 5.”**
+
+## When does Fortnite Infinite Season 1 start?
+
+| Beat | Time |
+| --- | --- |
+| **Out of Time** doors / lobby | **5 Dec · 10:20 AM PT** / **1:20 PM ET** / **6:20 PM UK** |
+| **Out of Time** event start | **5 Dec · 11:00 AM PT** / **2:00 PM ET** / **7:00 PM UK** |
+| **Fortnite Infinite: Season 1** | **Saturday 5 December 2026**, right after Out of Time |
+
+Out of Time is the Chapter 7 wrap show — Captain X’s identity reveal sits there. Full event detail: **[Out of Time / Captain X](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Identity speculation: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+
+Same day also stacks **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** (including **N.E.K.O.** as the final Crew Pack outfit), **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, and **[LEGO Odyssey: DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**.
+
+## Daily teaser codes (30 Nov – 5 Dec)
+
+Epic’s Infinite portal page unlocks a **new teaser code daily at 14:00 UK** (**6:00 AM PT**) from **30 November through 5 December**. Enter each code on the portal site when it goes live.
+
+| Date | Code | What it unlocked (as of filing) |
+| --- | --- | --- |
+| **30 Nov** | **1NC0M1NG!** | **Brite Landing** loading screen (Brite Bomber + Peely) |
+| **1 Dec** | **1ST-P3R-50N** | First-person loading-screen tease — dual SMGs, vehicle-window reflection, tagline **“POV: Walls were made to be broken”** (also shows a new Peely variant and a new Brite Bomber). Full write-up: **[First-person Infinite tease](/leaks/fortnite-first-person-mode-battle-royale-leak)** |
+
+More daily codes are expected through **5 December** — check the portal at **14:00 UK** each day.
+
+## Official Infinite teasers (30 Nov – 1 Dec)
+
+Multiple official **Infinite Season 1** teaser videos and closer looks at the map posted across **30 November–1 December**. The map appears **bordered by a huge wall** on one side. A POI named **Barrier Bay** has been **teased / reported** (treat the label as reported until it is confirmed in-game). On **1 December**, a **walls-and-beam** teaser and a map teaser showing a player **shooting interactive bells** also appeared.
+
+## First teaser video
+
+The first teaser video on Epic’s new Fortnite Infinite / Portals teaser website shows an object streaking through space and crash-landing on a new island. Some coverage speculates that object is the Zero Point / sliver from the Treasure Hunters story — that reading is **unconfirmed**.
+
+## Official map key art
+
+Epic posted map key art with the line **“Something big is on the horizon…”**, followed by a clean map image. Visible features include:
+
+- Turquoise coastline and sea / water, with rivers running through forests
+- A red-tree biome, beaches, and snowy mountains
+- A huge wall stretching between the mountains; the northern side beyond the wall sits under cloud / mist and is walled off
+- A thin pink beam in the distance
+- A glowing infinity symbol hanging over the island
+
+Some outlets report the island as **“Loop Island”** and the wall area as **“Barrier Bay”** — treat those as **reported labels**, not confirmed in-game POI names. Earlier leaks had already pointed at **water** returning as a major map feature, and an Epic staffer previously teased a **snow biome** for the next map — context: **[Chapter 8 / Infinite dates](/leaks/fortnite-chapter-8-season-2-release-date)**.
+
+Fan theories — for example that the map might grow over time instead of a full reset, or that the wall hints at an Attack on Titan collab — are **speculation only**.
+
+## Skins in the key art / loading screen
+
+The key art and a new loading screen show a new **superhero-style Brite Bomber** (pink hair and llama emblem, black hood, blue-and-purple armour, glowing blade, superhero landing), an **evil / armoured Peely**, and two more **unrevealed** characters in the background. The Battle Pass lineup and unlock paths have **not** been revealed.
+
+## Treasure Hunters Sprites → Strongbox Back Bling
+
+Senior design director **Ted Timmins** confirmed that **all Treasure Hunters Sprites** can be equipped as **Strongbox Back Bling** in Infinite’s **launch-day** update.
+
+## Marvel / Avengers: Doomsday
+
+**Marvel** is credited in the Fortnite Infinite: Season 1 teasers, and at least one cinematic teaser clip is reported to feature Marvel. Separately, Epic’s in-game news revealed **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** — Doctor Doom, Thor, Cyclops and Loki in LEGO Fortnite from **5 December**, timed with *Avengers: Doomsday* (cinemas **18 December 2026**). Whether those LEGO looks (or other Marvel outfits) unlock in Battle Royale is **still unconfirmed**.
+
+## Teaser campaign and codes (overview)
+
+About **20 teasers** are scheduled across the **five days** before launch — **6 images** and **14 video clips**. Video clips unlock automatically on a timer on the teaser website (**no code required**), roughly **2–3 per day** from **30 November through 4 December**. Some teasers unlock with **codes** entered on the website — including the **daily 14:00 UK** portal codes above. The first code wave, **1NC0M1NG!** / **1NC-0M1-NG!**, unlocked a Brite Bomber and Peely loading screen.
+
+## Real-world “anomaly” teasers
+
+The teaser website posts **GPS coordinates** for IRL anomalies. The first puzzle listed three points:
+
+| Coordinates | Reported location |
+| --- | --- |
+| **23°34′14.6″S 46°38′38.9″W** | São Paulo, Brazil |
+| **51°30′19.2″N 0°05′09.2″W** | Central London, UK |
+| **40°42′42.5″N 74°00′52.0″W** | Lower Manhattan, New York |
+
+In London, an infinity-shaped **“Loop Bubble”** hologram / installation appeared, showing a teaser of the new island along with letters forming part of a code. More map teasers followed later on **30 November**.
+
+## Season 2 under the new name
+
+A previously leaked **Season 2** start of **4 March 2027** still appears on the older scheduling write-up — **[dates page](/leaks/fortnite-chapter-8-season-2-release-date)**. Whether that date still applies under **Fortnite Infinite** naming is **unknown**.
+
+## What is confirmed vs not
+
+**Confirmed / official teasers (30 Nov–3 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; **entire Locker carries over**; map key art + newer HD / wall teasers; Marvel credited (including Gambit Playing Cards tease); daily portal codes at **14:00 UK**; **1ST-P3R-50N** / HD first-person teasers; **4C3-0F5-P4D** Warden Ambush skins tease; all Treasure Hunters Sprites → Strongbox Back Bling on launch day; free **Hope Pickaxe** login reward through **4 Dec 11:59 PM ET**; teaser cadence (~20 pieces; timed clips + some codes).
+
+**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; whether first-person is a BR camera toggle or a separate playlist; whether the leaked **4 Mar 2027** Season 2 date still holds.
+
+## Quick FAQ
+
+**Is there a Fortnite Chapter 8?**
+Epic’s reveal brands the next era **Fortnite Infinite: Season 1**. Numbered Chapters are ending. The date players associated with Chapter 8 Season 1 — **5 December 2026** — is now the Infinite Season 1 launch day.
+
+**When does Fortnite Infinite come out?**
+**Saturday 5 December 2026**, immediately after the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale.
+
+**What time does it start?**
+Out of Time starts **11:00 AM PT / 2:00 PM ET / 7:00 PM UK** (doors **40 minutes** earlier). Infinite Season 1 follows that event the same day.
+
+**Is Fortnite ending?**
+**No.** Epic is ending **numbered Chapters** and launching **Fortnite Infinite**, with seasons continuing (**S1** on the logo).
+
+**Is Marvel in Fortnite Infinite?**
+Marvel is **credited** in the Season 1 teasers. LEGO Fortnite’s **[DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** update also lands **5 December**. Specific BR Marvel locker rows are still **unconfirmed**.
+
+**What skins are in Fortnite Infinite Season 1?**
+Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and two unrevealed background characters. The Battle Pass lineup is **not** out yet. All Treasure Hunters Sprites become **Strongbox Back Bling** on launch day (Ted Timmins).
+
+**How do Fortnite Infinite codes and teasers work?**
+Most video clips unlock on a **timer** on the teaser site (no code). Daily portal codes unlock at **14:00 UK** (**6:00 AM PT**) from **30 Nov–5 Dec**. **30 Nov:** **1NC0M1NG!** (Brite Landing). **1 Dec:** **1ST-P3R-50N** (first-person tease). The site also posts GPS coordinates for real-world anomaly teasers.
+
+**Is first-person coming to Infinite?**
+**Officially teased** via the **1ST-P3R-50N** portal code and a short Epic gameplay clip on **1 December** — still **not** shipped, and the BR toggle vs separate playlist question is open. Details: **[First-person page](/leaks/fortnite-first-person-mode-battle-royale-leak)**.
+
+**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching**.
+`,
+  },
+  {
+    slug: 'fortnite-drake-captain-x',
+    title: 'Is Drake Captain X in Fortnite? Toronto Billboard & What We Know',
+    excerpt:
+      'Toronto Out of Time billboard watch still the leading Drake theory. Fresh: on 2 Dec Captain X gave Lacy (and StableRonaldo) Drake’s red Hotline Bling Moncler puffer on stream — read as a Hotline Bling-style skin tease. Epic has not named Captain X. Reveal 5 Dec · 2:00 PM ET.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-11-30',
+    readTime: 8,
+    featured: true,
+    image: '/images/leaks/fortnite-drake-captain-x.webp',
+    tags: [
+      'drake fortnite',
+      'drake captain x',
+      'drake icon series skin',
+      'who is captain x',
+      'out of time billboard',
+      'drake fortnite skin',
+      'is drake captain x fortnite',
+      'captain x fortnite identity',
+      'toronto fortnite billboard',
+      'drake toosie slide fortnite',
+      'fortnite out of time drake',
+      'solid gold captain x',
+    ],
+    content: `
+## Update — 2–3 December: Hotline Bling jacket tease
+
+On **2 December 2026**, Captain X appeared on streamer **Lacy’s** stream and gave **Lacy** (and **StableRonaldo**) the **red Moncler puffer jacket** Drake wore in the **“Hotline Bling”** music video. Community coverage is reading that as a tease that a **Hotline Bling-style Drake skin** may also be coming. That is still a **tease / theory** — **Epic has not officially confirmed** Captain X is Drake, and there is still **no** Drake Icon Series outfit named in official materials.
+
+## Update — 2 December: more city billboards + London bus
+
+More **Captain X** billboards have been reported in cities that match Drake’s timestamp-song titles:
+
+- **Toronto** — tied to **“5AM in Toronto”** (alongside the earlier Out of Time watch board)
+- **Charlotte** — **“8AM in Charlotte”**
+- **Dallas** — **“9AM in Dallas”**
+- **Calabasas** — **“4PM in Calabasas”**
+- **New York** — **“6PM in New York”**
+
+Separately, Captain X was spotted on a **London bus**, a placement community reports link to Drake’s **2018 “Nonstop”** music video. Those are **real-world teaser sightings** and song-geography breadcrumbs — **Epic still has not officially confirmed** Captain X is Drake.
+
+## Update — 30 November
+
+Captain X has made appearances in **Houston**, **Atlanta**, and **Las Vegas**, which fans link to Drake’s song **“Houstatlantavegas.”** He was also seen in **Beverly Hills** (where Drake owns a home) and around **Lil Wayne**, **Kai Cenat**, and NBA player **Jared McCain**, all of whom have ties to Drake. McCain was filmed saying he would see **“my guy”** on **December 5th**.
+
+The person appearing in costume at these sightings is **very unlikely** to be the actual artist. Captain X’s identity remains **unconfirmed** until the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** reveal on **5 December**.
+
+Out of Time leads directly into **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**.
+
+## The Toronto billboard (30 November)
+
+Overnight **29/30 November 2026** (community posts circulating from about **02:00 UK on 30 Nov**), a Fortnite **Out of Time** live-event billboard was spotted in **Toronto** (Citytv / Yonge–Dundas area). The digital board reads roughly **“OUT OF TIME / LIVE IN FORTNITE”**, shows a large round **chronograph / sports-watch face**, then **“DEC 05 / 1:20PM EST”**, with a QR code and rating bug.
+
+That **1:20 PM EST** stamp matches Epic’s already-announced **doors-open** time — **not** the **2:00 PM ET** event start. Epic’s own Out of Time page had flagged **more event teasers around 30 November**; this board fits that window. It is still **not** a name confirmation.
+
+Community reports are treating the watch as a strong visual match for **Drake’s one-of-one custom iced white-gold Rolex Daytona** from his **Iceman** era. That reading is **speculation** until the **5 December** unmask. **Epic has not named Drake** as Captain X.
+
+Full event times, free reward, and official story beats: **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
+
+## What the billboard confirms vs what it does not
+
+| Detail | Status |
+| --- | --- |
+| Out of Time is live in Fortnite on **5 Dec** | **Already official** (Epic) — billboard repeats the date |
+| **1:20 PM EST** on the board | Matches Epic **doors open** (**1:20 PM ET** / **6:20 PM UK**) |
+| Event start | Still **2:00 PM ET** / **7:00 PM UK** (Epic) — not the billboard’s 1:20 stamp |
+| Watch = Drake’s Iceman Daytona | **Community theory** — strong visual chatter, **not** Epic-confirmed |
+| Captain X **is** Drake | **Unconfirmed** — Epic has not confirmed this |
+| Drake Icon Series outfit in files | **No** as of public file trackers checked **30 Nov 2026** |
+
+## What’s officially known about Out of Time (5 Dec)
+
+From Epic’s **[Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)** post and our event page:
+
+- Playlist: **Chapter Finale — Out Of Time**, **Saturday 5 December 2026**
+- **Doors 1:20 PM ET** (**6:20 PM UK**); event **2:00 PM ET** (**7:00 PM UK**)
+- Captain X’s identity is revealed in a **one-time-only musical performance**. Trailer framing: Captain X removes the mask ahead of the performance. Official tagline asks who’s Captain X, what’s inside the Mega Chest, and what happens to the Seven
+- Epic: **the end of Chapter 7 and the beginning of something new**
+- **The Foundation** returns
+- Attendees get **one random unowned Gold Captain outfit** from this season plus the **Out of Time Loading Screen**. Epic’s listed pool includes **Solid Gold Miku**, **Solid Gold Kasane Teto**, **Solid Gold A$AP Rocky**, **Solid Gold Lil Uzi Vert**, and **Solid Gold Captain X**
+
+Captain X is the masked mystery captain of the **Treasure Hunters** mini-season. **Solid Gold Captain X** has been dropping from chests since **28 Nov** during **[Golden Week](/leaks/fortnite-golden-week-november-2026)**. Real musicians **A$AP Rocky** and **Lil Uzi Vert** already got captains, ships, and gold skins this mini-season — which is why many players expect Captain X to also be a real artist.
+
+Public teasers (not a name): Captain X appeared alongside **Lil Wayne**; on **28 Nov** Captain X appeared on **Kai Cenat’s** stream with **“December 5th — Don’t Be Late.”** Also reported at real-world appearances (Streamer Awards, Las Vegas Grand Prix) and leaving Electric Lady Studios. Those are teasers; the mask stays on until the show.
+
+Treasure Hours context before doors: **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
+
+## Why people think it’s Drake (speculation only)
+
+Everything in this section is a **fan / community theory**, **not** an Epic identity announcement and **not** a datamine that names Drake.
+
+1. **The billboard watch** — community reports identify it with Drake’s **Iceman-era** custom Daytona. It is a strong hint, but still a theory.
+2. **Lil Wayne pairing** — Captain X was teased alongside Lil Wayne. Wayne signed Drake to Young Money; players read that as a breadcrumb.
+3. **Jam Track chatter** — community speculation also points to a Jam Track tied to Solid Gold Captain X / chests, **“I Follow Rivers”** by **Lykke Li**, a song Drake samples on **“Janice STFU.”** Same theory is covered on the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+4. **Musician captains this season** — A$AP Rocky and Lil Uzi Vert already got the captain treatment; a musical unmask on **5 Dec** fits another artist.
+5. **Musical performance reveal** — Epic confirmed the identity drop is a **one-time-only musical performance**, which strengthens the musician theory without naming who.
+
+Other names have been suggested (including **Travis Scott**). Travis already has a Fortnite skin and has done a concert event. None of those identities are confirmed; the mask is still **unconfirmed**.
+
+## Drake’s actual Fortnite history
+
+- **2018:** Drake played Fortnite on stream with **Ninja** — a huge mainstream moment for the game. He does **not** currently have a playable Drake Icon Series outfit.
+- **May 2020:** **Toosie Slide** became an **Icon Series emote** (the song/dance). That is the **only** official Drake Icon Series item. Toosie Slide has returned to the Item Shop over the years; check the [Item Shop tracker](/tools/item-shop) for whether it is in the shop now.
+- **2026:** Drake’s **Iceman** era/album. The Toronto billboard watch is being compared to his Iceman **1-of-1 Daytona**. That comparison is still **unconfirmed**.
+
+### Don’t get confused by name-alikes
+
+- **Champion Drake** — FNCS / competitive-themed outfit. **Not** the musician.
+- **Sgt. Drake** — a duck/bird outfit in a recent shop section. **Not** the musician.
+
+Neither is a Drake Icon Series skin.
+
+## What is NOT confirmed
+
+- **Captain X’s identity** — still unknown until the **5 Dec** musical unmask
+- **Any Drake Icon Series outfit** — there is **no** Drake Icon Series outfit in the game files as of the latest public file trackers checked **30 Nov 2026** (latest listed file additions on **28 Nov** included Solid Gold Captain X and others, **not** Drake). No Drake Icon Series outfit has been found in the files
+- **Shop date, price, styles, or bundle** for a hypothetical Drake outfit — none have been announced or found in files
+- **Fan / concept “Drake Icon Series Skin x Fortnite” 3D renders** circulating around **29 Nov** — these look like **fan/concept art** (artist watermark), **not** a datamine. Fan art is **not** a file leak
+
+**If** Captain X is Drake, an Icon Series Drake outfit would be the obvious follow-up — that is **speculation**. No name, price, styles, or release date exists in official materials or public files for such a skin.
+
+## What to watch on 5 December
+
+1. The **one-time musical performance** — that is when Epic says Captain X unmasks. Until then, every identity claim is still theory.
+2. **Free attendance reward** — one random unowned Gold Captain from this season’s pool (which **can** include **Solid Gold Captain X** if you do not already own it) plus the Out of Time Loading Screen. Details: [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — those are separate from the identity reveal.
+
+## Quick FAQ
+
+**Is Drake Captain X in Fortnite?**
+**Unknown.** Community reports (Toronto billboard watch, Lil Wayne teaser, Jam Track chatter) make Drake a leading theory. **Epic has not confirmed** the identity. The reveal is the **5 Dec** musical performance.
+
+**Did Drake get an Icon Series skin?**
+**No playable Drake Icon Series outfit** exists in files or the shop as of **30 Nov 2026**. The only official Drake Icon Series item is the **Toosie Slide** emote (**May 2020**). Fan 3D renders are **not** leaks.
+
+**When is the Captain X reveal?**
+**Saturday 5 December 2026**, during the **Out of Time** Chapter Finale — a **one-time-only musical performance**.
+
+**What time is it in the UK?**
+Doors **6:20 PM GMT**; event **7:00 PM GMT**. (ET: doors **1:20 PM**, event **2:00 PM**.)
+
+**Is the Toronto billboard official?**
+It is a **real-world Fortnite Out of Time promo board** spotted in Toronto, timed to Epic’s teaser window and matching the **doors-open** clock. It does **not** print Drake’s name. Treating the watch as Drake’s Daytona is **community speculation**.
+
+**What is Toosie Slide vs a Drake skin?**
+**Toosie Slide** is an Icon Series **emote**. A Drake **outfit** would be a separate cosmetic — and **no** such outfit is in public files right now.
+
+**Will I get Solid Gold Captain X for free?**
+Attendees get **one random** unowned Gold Captain from Epic’s season pool (which includes Solid Gold Captain X among others). You do **not** pick which one. See the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+
+## Sources
+
+- Epic Games: [Out of Time Chapter Finale Event](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)
+- Community reports of the Toronto Out of Time billboard (described in our own words; overnight **29/30 Nov 2026**)
+- Cross-links: [Out of Time / Captain X event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
+
+**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching** (billboard + Hotline Bling jacket tease; identity **unconfirmed**).
+`,
+  },
+  {
+    slug: 'fortnite-out-of-time-live-event-captain-x-reveal',
+    title:
+      'Fortnite Out of Time Live Event (Dec 5): Times, Free Gold Captain Skin & Captain X Reveal',
+    excerpt:
+      'Official: Out Of Time is 5 Dec 2026 — doors 1:20 PM ET / event 2:00 PM ET. Final Treasure Hours 11:20 AM ET (16:20 UK) for 2 hours only: Gold Outfits 20×, Pirate Shop Access 10×, Gold Vehicles 10× (will not repeat). Free Hope Pickaxe login until 4 Dec 11:59 PM ET. Captain X musical reveal + free Gold Captain for attendees.',
+    category: 'season',
+    status: 'watching',
+    date: '2026-11-28',
+    readTime: 10,
+    featured: true,
+    image: '/images/guides/treasure-hunters.jpg',
+    tags: [
+      'fortnite live event december 5',
+      'fortnite out of time event',
+      'who is captain x fortnite',
+      'fortnite chapter 7 finale event time',
+      'fortnite out of time time uk',
+      'captain x reveal fortnite',
+      'fortnite special treasure hour december 5',
+      'fortnite finale 2 pm et',
+      'fortnite chapter 8 live event',
+      'fortnite free gold captain outfit',
+      'out of time doors open',
+      'the foundation fortnite event',
+    ],
+    content: `
+## Update — 2 December: final Treasure Hours multipliers + Hope Pickaxe
+
+Epic has now locked the **final boost** window on **5 December**:
+
+| Region | Final boost window |
+| --- | --- |
+| **ET** | **11:20 AM** for **2 hours only** |
+| **UK** | **16:20** (**4:20 PM UTC**) for **2 hours only** |
+
+Multipliers for that **one-time** window (**will not repeat**):
+
+- **Gold Outfits: 20×**
+- **Pirate Shop Access token: 10×**
+- **Gold Vehicles: 10×**
+
+Same calendar also carries the free **Hope Pickaxe** login reward through **4 December 11:59 PM ET** (**04:59 UK on 5 Dec**) — claim it before the finale day. Live Power Hours write-up: **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
+
+## Update — 1 December: Official “set sail” teaser
+
+Epic’s official Out of Time event teaser (with sound) on **1 December 2026** says **“Get ready to set sail”** with the date **12.5.26**. No extra event script, ship details or identity reveal were attached to that line — treat it as a short official mood teaser ahead of the **5 December** show.
+
+## Update — 30 November: Toronto billboard watch teaser
+
+A Fortnite **Out of Time** digital billboard was spotted in **Toronto** overnight **29/30 November**, promoting **LIVE IN FORTNITE** with a large chronograph watch face and **DEC 05 / 1:20PM EST** (Epic’s **doors-open** clock, not the **2:00 PM ET** start). Community reports are reading the watch as Drake’s Iceman-era custom Daytona — a strong visual hint, **not** a name confirmation. Epic still has **not** said who Captain X is. Full Drake / billboard write-up: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+
+## Update — 28 November: Epic reveals event details
+
+Epic’s official **[Out of Time Chapter Finale Event](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)** post (28 November 2026) locks in the show, the free attendance reward, doors-open time, and story beats. Key points:
+
+- The event playlist is named **Chapter Finale — Out Of Time**, dated **Saturday 5 December 2026**
+- Official trailer tagline: **“Who’s Captain X? What’s inside the Mega Chest? What happens to the Seven? Find out on 12.5.26”** — so the **Mega Chest** and **the Seven** are part of the story
+- Epic says **The Foundation** returns during the event
+- **Free reward:** everyone who attends gets **one random Gold Captain outfit from this season that they do not already own**, plus the **Out of Time Loading Screen**
+- Captain X’s identity is revealed in a **one-time-only musical performance**. Epic: **“It’s the end of Chapter 7 and the beginning of something new…”**
+- **Doors open 1:20 PM ET** (**18:20 UK**); the event **starts 2:00 PM ET** (**19:00 UK**)
+- **Final Treasure Hours** before the show carry the season’s highest boosts — now specified as **Gold Outfits 20×**, **Pirate Shop Access 10×**, **Gold Vehicles 10×** for **2 hours only** from **11:20 AM ET** / **16:20 UK** on **5 Dec** (**will not repeat**)
+- Epic newsfeed line: **“The epic conclusion of all Fortnite Chapters begins December 5”** — that wording has fuelled talk that the finale wraps the whole chapter era before Chapter 8; do **not** overclaim beyond the quote
+- An Epic staffer publicly teased that Chapter 8’s new map has a **snow biome** (“Every good new map has a snow biome”) — a **tease**, not a full map reveal. More event teasers were flagged to drop on **30 November**
+
+Earlier same-day promo still stands: **“We’re Almost Out of Time. Don’t be late!”** and the end of an era **“never sounded so good.”**
+
+## Free Gold Captain outfit (official attendance reward)
+
+Per Epic’s finale post, **everyone who attends** the **5 December** end event receives:
+
+1. **One random Gold Captain outfit from this season that you do not already own**
+2. The **Out of Time Loading Screen**
+
+In plain words: the grant is **random**, pulled only from **this season’s Gold Captain outfits you have not unlocked yet** — you do not pick which one. Epic’s listed pool: **Solid Gold Miku**, **Solid Gold Kasane Teto**, **Solid Gold A$AP Rocky**, **Solid Gold Lil Uzi Vert**, and **Solid Gold Captain X**. For how those gold skins sit in the live Treasure Hunters chest economy (Golden Week unvault, Treasure Hours multipliers), see **[Golden Week](/leaks/fortnite-golden-week-november-2026)** and **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
+
+This attendance grant is **separate** from Community Day login cosmetics and Twitch Drops on the same calendar day — those tracks are on the **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** page.
+
+## When is the Fortnite Out of Time event?
+
+| Region | Doors open | Event starts |
+| --- | --- | --- |
+| **US Eastern (ET, UTC−5)** | **5 Dec · 1:20 PM** | **5 Dec · 2:00 PM** |
+| **US Pacific (PT, UTC−8)** | **5 Dec · 10:20 AM** | **5 Dec · 11:00 AM** |
+| **UK (GMT, UTC+0)** | **5 Dec · 6:20 PM** | **5 Dec · 7:00 PM** |
+| **Central Europe (CET, UTC+1)** | **5 Dec · 7:20 PM** | **5 Dec · 8:00 PM** |
+| **Mexico City (UTC−6)** | **5 Dec · 12:20 PM** | **5 Dec · 1:00 PM** |
+| **Manila (PHT, UTC+8)** | **6 Dec · 2:20 AM** | **6 Dec · 3:00 AM** |
+
+Join via Discover → the **Out of Time** / **Chapter Finale — Out Of Time** playlist on console, PC, and mobile. Epic advises getting there early: while waiting you can **explore the map**, **duel squadmates**, and **find hidden secrets on unexplored islands**. Once the pre-show begins, **other By Epic playlists are unavailable** until the event wraps — finish BR matches before **1:20 PM ET**.
+
+Same-day special Treasure Hour (before doors):
+
+| Region | Special Treasure Hour |
+| --- | --- |
+| **ET** | **11:20 AM** for **2 hours only** |
+| **UK (GMT)** | **16:20** for **2 hours only** |
+
+Epic’s **final** window is now locked: **11:20 AM ET** / **16:20 UK** on **5 December** for **2 hours only** (**will not repeat**) with **Gold Outfits 20×**, **Pirate Shop Access 10×**, and **Gold Vehicles 10×**. Live schedule notes: [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours).
+
+## What’s confirmed vs rumoured
+
+**Confirmed (Epic):**
+- Playlist **Chapter Finale — Out Of Time** on **5 December 2026**
+- **Doors 1:20 PM ET** · event **2:00 PM ET**
+- **Captain X** unmasks in a **one-time-only musical performance**
+- Story beats include the **Mega Chest**, **the Seven**, and **The Foundation** returning
+- **Free** random unowned **Gold Captain** outfit + **Out of Time Loading Screen** for attendees ([Epic post](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5))
+- Final Treasure Hours: **11:20 AM ET** / **16:20 UK**, **2 hours only**, **Gold 20×** / **Access 10×** / **Gold Vehicles 10×** (**will not repeat**)
+- Free **Hope Pickaxe** login reward through **4 Dec 11:59 PM ET**
+- Same crowded day: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** login window from **9 AM ET**, Golden Jonesy Twitch Drops, **[Crew changes + N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)**
+- **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** still dated **5 December 2026** (scheduling leak) — treat Out of Time as ending Treasure Hunters / Chapter 7 **ahead of** Chapter 8; downtime minutes **not announced**
+
+**Tease / rumour (labelled):**
+- Epic newsfeed **“The epic conclusion of all Fortnite Chapters begins December 5”** — community talk that this wraps the whole chapter era; stick to the quote
+- Epic staffer **snow biome** hint for the Chapter 8 map — **tease only**
+- **30 Nov** Toronto Out of Time billboard (watch face → Drake chatter) — **not** a name confirmation; see **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**
+- Exact show length, full script, and post-event maintenance start — **not announced**
+
+## Captain X teasers (reported 27–28 Nov)
+
+Captain X teasers have been showing up on big streamer broadcasts. On **28 November**, Captain X appeared on **Kai Cenat’s** stream with the message **“December 5th — Don’t Be Late.”** Earlier, Captain X had been seen alongside **Lil Wayne**. Treat those as public teaser appearances, not as a name reveal — the mask stays on until the **5 Dec** musical performance.
+
+## Fan theory (speculation only — not a leak)
+
+**Label clearly:** the following is a **fan theory**, **not** a datamine confirmation and **not** an Epic identity announcement.
+
+Many players theorise Captain X is a **music artist**, with **Drake** often named, because of the **Lil Wayne** teaser pairing and because a Jam Track tied to Captain X is **“I Follow Rivers”** by **Lykke Li** — a song Drake samples on **“Janice STFU.”** Epic’s confirmation that the reveal is a **one-time-only musical performance**, plus **“the end of Chapter 7 and the beginning of something new…”**, **strengthens** that musician theory but **does not confirm** who is under the mask.
+
+**Additional speculation (30 Nov):** the Toronto Out of Time billboard’s chronograph is being identified by community reports as Drake’s Iceman-era custom Daytona. That is still **not** a name confirmation — see **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)** for the full billboard write-up. **Nothing is confirmed** about the identity until Epic shows it on **5 December**.
+
+## How to watch / tips
+
+1. Be **logged in early** on **5 December** — Community Day login rewards start at **9 AM ET** ([details](/leaks/fortnite-community-day-golden-umbrella)); the special Treasure Hour opens at **11 AM ET**.
+2. Finish any last BR matches **before 1:20 PM ET** — other By Epic playlists lock once the pre-show starts.
+3. Queue the **Out of Time** playlist when **doors open at 1:20 PM ET** (**6:20 PM UK**). Epic says get there early; explore, duel, and hunt island secrets while you wait for **2:00 PM ET**.
+4. Attend if you want the **free random Gold Captain outfit** — you must be in the event; login-only Community Day rewards are a separate track.
+5. Finish Treasure Hunters goals you care about before the wrap — Golden Week chest notes: [Golden Week](/leaks/fortnite-golden-week-november-2026).
+6. Watch in-client MOTD / [News](/news) and [Status](/status) on the day for last-minute playlist or downtime wording.
+
+## Same-day stack (5 December)
+
+| Beat | What we know | Page |
+| --- | --- | --- |
+| Special / final Treasure Hours | **11:20 AM ET** / **16:20 UK** · **2 hours only** · Gold **20×** · Access **10×** · Gold Vehicles **10×** (no repeat) | [Power Hours](/leaks/pirate-shop-power-hours) |
+| Out of Time live event | Doors **1:20 PM ET** · starts **2:00 PM ET** · Captain X musical reveal · free Gold Captain outfit | This page |
+| Community Day | Login from **9 AM ET**; Golden Jonesy Twitch Drops through **7 Dec 9 AM ET** | [Community Day](/leaks/fortnite-community-day-golden-umbrella) |
+| Crew overhaul | Official **5 Dec** start; **N.E.K.O.** final Crew Pack | [Crew / N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin) |
+| Chapter 8 Season 1 | Still dated **5 Dec** (scheduling leak); snow-biome **tease** only | [Chapter 8 dates](/leaks/fortnite-chapter-8-season-2-release-date) |
+
+## Quick FAQ
+
+**When is the Fortnite live event?**
+**Saturday 5 December 2026 at 2:00 PM ET** (**7:00 PM UK / 11:00 AM PT**). The playlist is **Chapter Finale — Out Of Time**.
+
+**What time do doors open?**
+**1:20 PM ET** on **5 December** (**6:20 PM UK / 10:20 AM PT**). Epic advises arriving early to explore, duel, and find secrets before the **2:00 PM ET** start.
+
+**What time is it in the UK?**
+Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before it is **16:00–18:20 UK**.
+
+**Do you get a free skin for watching the Fortnite live event?**
+**Yes (official).** Attend and you get **one random Gold Captain outfit from this season that you do not already own**, plus the **Out of Time Loading Screen**. It is random among unowned season Gold Captains — you do not choose. Context: [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Power Hours](/leaks/pirate-shop-power-hours).
+
+**Is The Foundation in the event?**
+**Yes** — Epic says **The Foundation** returns during Out of Time.
+
+**Who is Captain X?**
+**Unknown until 5 December.** Epic will reveal who’s behind the mask in a **one-time-only musical performance**. Streamer teasers do not name the person. Music-artist / Drake chatter is **fan speculation only** — the musical-performance framing strengthens that theory but does **not** confirm an identity. The **30 Nov** Toronto billboard watch teaser is more of the same: a strong community hint, **not** an Epic name drop — details on **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+
+**Is there a special Treasure Hour?**
+**Yes** — **11:20 AM ET** (**16:20 UK**) on **5 December** for **2 hours only** (**will not repeat**): **Gold Outfits 20×**, **Pirate Shop Access 10×**, **Gold Vehicles 10×**.
+
+**Is this the end of Chapter 7?**
+Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. The newsfeed line about the **“epic conclusion of all Fortnite Chapters”** is quoted as-is — do not treat it as a full lore manifesto beyond Epic’s words. Exact downtime for the chapter flip is **not announced**.
+
+**Filed:** 28 November 2026. **Updated:** 2 December 2026. Status: **Watching**.
+`,
+  },
+  {
     slug: 'fortnite-first-person-mode-battle-royale-leak',
     title:
-      'Fortnite First-Person Battle Royale Mode Leak: Playlists, Codename & What We Know',
+      'Fortnite First-Person Officially Teased for Infinite Season 1 (Dec 5)',
     excerpt:
-      'Dataminer reports on 27 Nov 2026 point to a first-person mode, possibly for Battle Royale, under the internal codename BrotherBouquet. Leaked playlist rows list Zero Build Solo/Duo/Squad and Build Solo/Squad. Chapter 8 timing chatter is speculation only — no Epic announcement or release date.',
+      'Official Infinite portal code 1ST-P3R-50N (1 Dec, 14:00 UK) unlocks a first-person loading screen — dual SMGs, vehicle-window reflection, “POV: Walls were made to be broken,” plus new Peely and Brite Bomber looks. Epic later circulated a short FP gameplay clip. Still watching: BR camera toggle vs separate playlist.',
     category: 'gameplay',
-    status: 'active',
+    status: 'watching',
     date: '2026-11-27',
     readTime: 7,
     featured: true,
@@ -79,17 +1307,28 @@ export const leaks: LeakPost[] = [
       'fortnite ballistic vs first person br',
       'fortnite first person leak november 2026',
       'fortnite esrb pegi first person',
+      '1st-p3r-50n fortnite',
+      'fortnite infinite first person',
+      'fortnite first person teaser',
     ],
     content: `
+## Update — 1 December 2026: Official Infinite tease
+
+Epic’s Fortnite Infinite portal code **1ST-P3R-50N** (daily unlock **1 December · 14:00 UK** / **6:00 AM PT**) opens a **loading screen** showing a player holding **dual SMGs in first person**, with a reflection in a **vehicle window**, and the tagline **“POV: Walls were made to be broken.”** The same screen also shows a **new Peely** variant and a **new Brite Bomber**.
+
+Later on **1 December**, a short **first-person gameplay teaser clip** circulated from Epic. That is an **official tease** for the **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** window (**5 December**) — it is **not** a shipped mode yet.
+
+Still **unconfirmed**: whether first-person is a **camera toggle** inside normal Battle Royale / Zero Build, or a **separate playlist**. Earlier file leaks pointed at work for a **separate mode** (see BrotherBouquet below). Keep status **Watching** until Epic names the product shape.
+
 ## What leaked (27 November 2026)
 
 Around **3 PM UK on 27 November 2026**, dataminer reports described Epic working on a **first-person** mode that is **possibly for Battle Royale**, under the internal codename **BrotherBouquet**.
 
-This is a **file / dataminer leak** — not a fortnite.com post, trailer, or MOTD. Playlist names, the BR framing, and the codename can change, or the project can be **cut**, before anything ships. Standard Battle Royale today remains **third-person**.
+That dump was a **file / dataminer leak** — not a fortnite.com post. Playlist names, the BR framing, and the codename can still change, or the project can be **cut** or reshaped before launch. Standard Battle Royale today remains **third-person**.
 
-Some follow-up posts framed the work as arriving **“very soon”** and speculated **Chapter 8**. That timing is **not** in the core playlist dump — treat “ships with Chapter 8” as **speculation**, not a dated leak. Confirmed chapter calendar (separate page): **[Chapter 8 Season 1 on 5 December 2026](/leaks/fortnite-chapter-8-season-2-release-date)**.
+Some follow-up posts framed the work as arriving **“very soon”** and speculated **Chapter 8** / Infinite timing. The **1 December** portal tease now ties first-person messaging to **Infinite Season 1**, but still does **not** confirm playlist vs toggle.
 
-## Playlist table (as reported)
+## Playlist table (as reported in the Nov dump)
 
 | Perspective | Build rules | Queues named in the dump |
 | --- | --- | --- |
@@ -99,11 +1338,11 @@ Some follow-up posts framed the work as arriving **“very soon”** and specula
 
 Zero Build shows three party sizes; Build only shows Solo and Squad in the same dump (no Duo Build row was named). Incomplete leak grids are common — do **not** treat a missing row as a cancelled playlist.
 
-Still unknown from the same dump:
+Still unknown from the same dump (and still open after the official tease):
 
 - Ranked / Arena support
 - Map / POI set (current island vs a dedicated FP map)
-- Whether FP queues **replace** any third-person tabs or sit **beside** them
+- Whether FP queues **replace** any third-person tabs or sit **beside** them — or whether FP is instead a **camera option** in existing queues
 - Cross-play, input modes, or platform limits
 - Separate loot / FOV / ADS tuning for first-person
 
@@ -116,59 +1355,64 @@ Fortnite already has first-person play — just **not** as standard Battle Royal
 | **Battle Royale (live)** | Third-person | 100-player island drop, Build / Zero Build | Live |
 | **[Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11)** | First-person | **5v5** round-based tactical (plant / defend Rift Point Device), **no builds** | Live (early access since **11 Dec 2024**) |
 | **[UEFN / Creative FP](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative)** | First-person | Creator islands using the First Person Camera Mode device | Live for published islands |
-| **BrotherBouquet (leak)** | First-person | Reported **BR** Build / Zero Build playlists | **Unconfirmed** |
+| **Infinite FP tease + BrotherBouquet (leak)** | First-person | Official Infinite loading-screen / clip tease; earlier dump reported **BR** Build / Zero Build playlists | **Teased / watching** |
 
-If BrotherBouquet is real, it is the first time Epic’s **core Battle Royale matchmaking** would offer a first-person viewpoint — a different product bucket from Ballistic’s short rounds or Creative’s island picker.
+If the separate-playlist reading is right, it would be Epic’s first **core Battle Royale matchmaking** first-person product — a different bucket from Ballistic’s short rounds or Creative’s island picker. If the toggle reading is right, third-person queues stay and FP is a camera option. Epic has **not** picked one in public copy yet.
 
 ## What first-person BR would change for players (context only)
 
-Nothing below is confirmed tuning — only why the leak matters if it ships:
+Nothing below is confirmed tuning — only why the tease matters if it ships:
 
 - **Awareness** — no over-the-shoulder peek the same way; corner fights and builds read differently
 - **Aim / tracking** — closer to traditional FPS feel; controller aim-assist behaviour would need its own pass (see recent [aim assist notes](/leaks/fortnite-aim-assist-update-november-2026) for how Epic already tweaks pad assist in third-person)
-- **Builds** — piece placement and cone peeks are built around third-person visibility today; a Build FP playlist implies Epic is willing to retune that feel, not just flip a camera flag
-- **Discovery** — a parallel FP tab keeps third-person mains intact; a replacement tab would be a much bigger product bet (leak does **not** say which)
+- **Builds** — piece placement and cone peeks are built around third-person visibility today; a Build FP playlist (or FP camera in Build) implies Epic is willing to retune that feel, not just flip a camera flag
+- **Discovery** — a parallel FP tab keeps third-person mains intact; a replacement tab would be a much bigger product bet (neither confirmed)
 
 ## Age-rating listing note (reported, not proof)
 
-Fortnite’s age-rating listings were **reportedly updated on 18 November 2026** to **ESRB Teen** / **PEGI 12**. That report circulated **alongside** this leak. A rating refresh can happen for many reasons (other modes, store copy, regional paperwork) and is **not** proof that a first-person Battle Royale mode is shipping.
+Fortnite’s age-rating listings were **reportedly updated on 18 November 2026** to **ESRB Teen** / **PEGI 12**. That report circulated **alongside** the original leak. A rating refresh can happen for many reasons (other modes, store copy, regional paperwork) and is **not** proof of a specific first-person Battle Royale ship shape.
 
 ## Confidence
 
 | Claim | Status |
 | --- | --- |
-| Internal work on a first-person mode (codename **BrotherBouquet**) | Leak |
-| Mode is **possibly** Battle Royale | Leak |
-| Zero Build Solo / Duo / Squad + Build Solo / Squad rows | Leak |
-| Ships with / in Chapter 8 | **Speculation only** |
+| Official Infinite portal code **1ST-P3R-50N** first-person loading screen + tagline | **Official tease (1 Dec)** |
+| Short first-person gameplay clip from Epic (1 Dec) | **Official tease** |
+| Internal work on a first-person mode (codename **BrotherBouquet**) | Earlier leak |
+| Mode is **possibly** Battle Royale / separate playlists | Earlier leak; still open |
+| Zero Build Solo / Duo / Squad + Build Solo / Squad rows | Earlier leak |
+| Camera toggle in normal BR / Zero Build | **Unconfirmed** |
+| Ships with Infinite Season 1 (**5 Dec**) | **Teased timing**, not a ship confirmation |
 | Replaces third-person BR | **Unknown** |
-| Epic announcement / release date | **None** |
 
 ## Quick FAQ
 
-**Is Fortnite getting a first-person Battle Royale mode?**
-**Possibly**, per **27 Nov 2026** dataminer reports (codename **BrotherBouquet**). Epic has **not** confirmed it — present as a **leak**.
+**Is Fortnite getting first-person for Infinite Season 1?**
+**Officially teased.** The Infinite portal code **1ST-P3R-50N** (**1 Dec**) and a short Epic gameplay clip show first-person framing tied to Infinite. It is **not** live in matchmaking yet.
+
+**Is it a camera toggle or a separate playlist?**
+**Unknown.** Earlier **BrotherBouquet** leaks listed separate Build / Zero Build playlist rows. The official tease does **not** settle the product shape.
 
 **When does it release?**
-**Unknown.** No ship day was attached to the core leak. “Chapter 8 / very soon” chatter is **speculation**.
+No ship day is confirmed. The tease sits in the **[Infinite Season 1](/leaks/fortnite-infinite-season-1)** campaign ahead of **5 December 2026**.
 
 **Will it have Build and Zero Build?**
-Leaked rows list **Zero Build** Solo / Duo / Squad and **Build** Solo / Squad. That can still change.
+Leaked rows listed **Zero Build** Solo / Duo / Squad and **Build** Solo / Squad. That can still change.
 
 **Is this just Ballistic again?**
-**No.** Ballistic is a **5v5 tactical** mode. This leak points at **Battle Royale** playlist rows.
+**No.** Ballistic is a **5v5 tactical** mode. The Infinite tease and earlier dump point at **Battle Royale**-scale first-person — exact queues TBD.
 
 **Can I play first-person Fortnite now?**
-**Yes, elsewhere:** [Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11) (first-person 5v5) and **Creative / UEFN** islands using the [First Person Camera Mode](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative). Standard Battle Royale remains **third-person**.
+**Yes, elsewhere:** [Ballistic](https://www.fortnite.com/news/fortnite-goes-first-person-with-ballistic-a-tactical-5v5-shooter-launching-in-early-access-dec-11) (first-person 5v5) and **Creative / UEFN** islands using the [First Person Camera Mode](https://www.fortnite.com/news/fortnite-first-person-now-available-as-an-experimental-feature-in-uefn-and-creative). Standard Battle Royale remains **third-person** until Epic ships whatever **1ST-P3R-50N** is teasing.
 
 ## What to watch next
 
-1. Any **Epic** blog, trailer, or MOTD naming a first-person Battle Royale playlist
-2. Whether BrotherBouquet rows survive later dumps or vanish
-3. Chapter 8 reveal window around **[5 December](/leaks/fortnite-chapter-8-season-2-release-date)** — watch for official mode talk, but do not assume this leak is tied to it
+1. Any **Epic** blog, MOTD, or Infinite patch notes naming a first-person Battle Royale playlist **or** a camera toggle
+2. Whether BrotherBouquet-style rows appear in the Infinite launch build
+3. **[Infinite Season 1](/leaks/fortnite-infinite-season-1)** on **5 December** — watch day-one mode tabs
 4. [News](/news) · [Modes](/modes) once Epic publishes something real
 
-**Filed:** 27 November 2026. Status: **Unconfirmed**.
+**Filed:** 27 November 2026. **Updated:** 1 December 2026. Status: **Watching** (officially teased; not shipped).
 `,
   },
   {
@@ -250,13 +1494,13 @@ If Access was removed because you cheated or partied with a cheater, Epic has **
   {
     slug: 'fortnite-crew-changes-december-2026-neko-final-crew-skin',
     title:
-      'Fortnite Crew Changes 5 December — N.E.K.O. Is the Final Crew Pack Skin',
+      'N.E.K.O. Out Now — Final Fortnite Crew Pack Skin (Crew Changes Still 5 Dec)',
     excerpt:
-      'Epic’s official Crew overhaul lands 5 December 2026: tiered monthly V-Bucks (1,000–1,600), OG Pass ends, XP boosts for you and your squad, and Crew Pack outfits end with December’s N.E.K.O. — the last Crew Pack outfit ever. N.E.K.O. became viewable in-game on 25 Nov.',
+      'N.E.K.O., the final Fortnite Crew Pack outfit, is out now — granted with the 1 Dec 2026 00:00 UK reset for Crew subscribers. Epic’s broader Crew overhaul (tiered V-Bucks, OG Pass ending, XP boosts, Legacy Styles) still lands 5 December.',
     category: 'cosmetics',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-25',
-    confirmedDate: '2026-11-25',
+    confirmedDate: '2026-12-01',
     readTime: 7,
     featured: true,
     image: '/images/guides/select-character.webp',
@@ -269,15 +1513,18 @@ If Access was removed because you cheated or partied with a cheater, Epic has **
       'n.e.k.o. fortnite',
       'fortnite crew vbucks tiers',
       'fortnite crew legacy styles',
+      'neko fortnite out now',
     ],
     content: `
 ## What’s happening
 
-On **25 November 2026** around **6 PM UK**, the **N.E.K.O.** outfit became **viewable in-game**. It is the **December 2026 Fortnite Crew Pack** outfit — and, per Epic’s official announcement, the **last Crew Pack outfit** Fortnite will ship.
+**N.E.K.O.** — the **final Fortnite Crew Pack** outfit — is **out now**. It released with the **1 December 2026 · 00:00 UK** reset for Crew subscribers. It remains the **last Crew Pack outfit** Fortnite will ship, per Epic’s official announcement.
 
-The same day, Epic published **[Big Changes to Fortnite Crew Launching December 5](https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5)**. The overhaul starts **5 December 2026**. That date also lines up with **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+Earlier, on **25 November 2026** around **6 PM UK**, the outfit had become **viewable in-game** ahead of grant day.
 
-## N.E.K.O. — December 2026 Crew Pack (final outfit)
+Epic also published **[Big Changes to Fortnite Crew Launching December 5](https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5)**. The broader overhaul (V-Bucks tiers, OG Pass ending, XP boosts, Legacy Styles) still starts **5 December 2026**. That date also lines up with **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** and **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**.
+
+## N.E.K.O. — December 2026 Crew Pack (final outfit) — out now
 
 **N.E.K.O.** is a **Crew Series** outfit in the **N.E.K.O.** set. In-game selectable styles include **N.E.K.O.**, **T.Y.G.R.**, **G.O.L.D.I.E.**, **P.E.A.R.L.**, **I.C.Y.**, and **O.R.I.O.N.**, plus a **Hood** on/off option. Epic’s post is clear: **Crew Pack outfits are ending**, and **December’s pack is the final one**.
 
@@ -324,23 +1571,26 @@ Crew members earn **+20% Fortnite XP**. Party up, and members **without** Crew g
 
 Epic’s wording: **All Legacy Styles will be granted in December** for Crew Packs (**Outfits, Pickaxes, and Back Blings**) you own, **whether or not you’re currently subscribed**. You keep the Crew cosmetics you already unlocked; the December grant fills in remaining Legacy Styles for packs you own.
 
-## Same day: Chapter 8 & Community Day
+## Same day: Infinite Season 1 & Community Day
 
 **5 December 2026** is crowded:
 
-- **Crew changes** go live (official)
-- **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** is the reported chapter start
+- **Crew changes** go live (official) — N.E.K.O. itself is already **out now** (1 Dec)
+- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** launches after Out of Time
 - **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** — Golden Community ’Brella login reward, Golden Jonesy Twitch Drops, and the chapter wrap window
 
 Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 
 ## FAQ
 
+**Is N.E.K.O. out now?**
+**Yes.** The final Crew Pack outfit granted with the **1 December 2026 · 00:00 UK** reset for Crew subscribers.
+
 **Is N.E.K.O. the last Crew skin?**
 **Yes.** Epic states Crew Pack outfits are ending and **December’s pack is the final one**. N.E.K.O. is that December 2026 Crew Pack outfit.
 
 **When do Crew changes start?**
-**5 December 2026**, per Epic’s official post.
+**5 December 2026**, per Epic’s official post. That is the V-Bucks / OG Pass / XP / Legacy Styles overhaul — separate from the N.E.K.O. grant already live.
 
 **How many V-Bucks will Crew give?**
 **1,000** per month at Core (1–2 months), rising to **1,200** (Bronze), **1,400** (Silver), and **1,600** at Gold (**12+ months**).
@@ -351,7 +1601,7 @@ Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 **Do I keep my old Crew skins / styles?**
 You keep what you own. Epic will **grant all remaining Legacy Styles in December** for Crew Pack Outfits, Pickaxes, and Back Blings you already own — even if you are not currently subscribed.
 
-**Filed / updated:** 25 November 2026. Status: **Watching** (official announcement; N.E.K.O. viewable, Crew changes go live 5 Dec).
+**Filed:** 25 November 2026. **Updated:** 1 December 2026. Status: **Shipped** (N.E.K.O. out now; Crew overhaul still 5 Dec).
 `,
   },
   {
@@ -882,7 +2132,7 @@ Coverage of the same-day tease points at two possible routes (details still inco
 1. **Epic Games Store gift‑with‑purchase** — buy / claim a Hello Neighbor title (or related offer) on EGS → Fortnite reward  
 2. **Item Shop** — a paid V‑Buck row if Epic also sells the set normally  
 
-Neither path has a published start date, qualifying SKU list, or reward name from Epic’s Fortnite news blog yet. Similar recent GWP-style collabs on this site: **[Ember & Blade](/leaks/upcoming-item-shop-leaks)** (flagged for **1 Dec** as EGS GWP **or** **1,500** V‑Bucks).
+Neither path has a published start date, qualifying SKU list, or reward name from Epic’s Fortnite news blog yet. Similar recent GWP-style collabs on this site: **[Ember & Blade / Shadow of Ariella](/leaks/upcoming-item-shop-leaks)** (EGS pre-order bonus; pre-order by **7 Jan 2027**; Item Shop when EA launches **8 Jan 2027**).
 
 ## Who is Theodore?
 
@@ -1122,41 +2372,43 @@ Wave 2 first showed in **13 Nov** files. Pre-launch dumps listed glowing Kiriko 
   {
     slug: 'scott-pilgrim-fortnite-collab-leak',
     title:
-      'Scott Pilgrim x Fortnite: Official Shop Date 29 Nov UK (Scott & Ramona)',
+      'Scott Pilgrim x Fortnite — Out Now: Scott & Ramona Bundle Price (3,200 VB)',
     excerpt:
-      'Official: Epic’s weekly Item Shop preview dates Scott Pilgrim & Ramona Flowers for “November 28” US — that is 7 PM ET on 28 Nov / 00:00 UK on 29 Nov 2026. Graphic-novel looks confirmed in the 24 Nov trailer. Named file cosmetics include Power of Love, Scott’s Bass, Large Hammer, Titanium Baseball Bat, Love’s Level Up. Prices still unannounced. Scott Pilgrim Cup (25 Nov) could unlock Scott early.',
+      'Shipped: Scott Pilgrim and Ramona Flowers hit the Item Shop at 00:00 UK on 29 Nov 2026 (7 PM ET 28 Nov), as Epic’s preview said. Scott Pilgrim & Ramona Flowers bundle is 3,200 V-Bucks. Individual item prices not reported here. Graphic-novel looks; named file cosmetics listed below.',
     category: 'cosmetics',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-25',
-    confirmedDate: '2026-11-24',
+    confirmedDate: '2026-11-29',
     readTime: 7,
     featured: true,
     image: '/images/guides/block-party.webp',
     tags: [
       'scott pilgrim fortnite',
-      'scott pilgrim fortnite leak',
+      'scott pilgrim fortnite out now',
       'scott pilgrim fortnite trailer',
       'ramona flowers fortnite',
       'ramona flowers fortnite skin',
-      'scott pilgrim fortnite release date',
+      'scott pilgrim fortnite price',
+      'scott pilgrim ramona bundle 3200',
       'fortnite scott pilgrim skins',
       'scott pilgrim cup fortnite',
       'fortnite lego style collab',
       'power of love sword fortnite emote',
     ],
     content: `
-## Update — 27 November: official shop date (29 Nov UK)
+## Update — 29 November: shipped
 
-**Scott Pilgrim** and **Ramona Flowers** are **officially** dated by Epic’s **weekly Item Shop preview** (posted **26 November 2026**) for **“November 28”** on Epic’s **US** shop card:
+**Scott Pilgrim** and **Ramona Flowers** are **live** in the Item Shop. They arrived at **00:00 UK on 29 November 2026** (**7 PM ET on 28 November**), matching Epic’s weekly Item Shop preview. The **Scott Pilgrim & Ramona Flowers** bundle is **3,200 V-Bucks**. Individual item prices were **not reported** in the sources we track — confirm singles on the [Item Shop tracker](/tools/item-shop).
 
-- **7 PM ET on 28 November 2026**
-- = **00:00 UK on 29 November 2026**
+Shop calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks).
 
-Earlier outlet posts that said **8 PM ET on 29 Nov** (**1 AM UK on 30 Nov**) are **superseded** by Epic’s preview dating — confirm the in-game countdown when the tab appears. The set is **not** in the live **27 Nov 00:00 UK** shop yet (that window shipped **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** instead). **V-Bucks prices** are still **unannounced**.
+## Path to ship
 
-On **25 November 2026**, Fortnite Competitive ran a **Scott Pilgrim Cup**. Top finishers can earn the **Scott Pilgrim** outfit, **Scott’s 1-UP** Back Bling, and a **Scott!** emoticon **early**, before the shop drop. Formats reported: Solo / Duos across Reload (Mobile) and Battle Royale / Zero Build. Eligibility notes from outlet coverage of the Compete tab: age **13+**, account level **50+**, and **2FA** enabled. Exact session times and reward thresholds vary by region — check the **Compete** tab in-game.
+Epic’s **weekly Item Shop preview** (posted **26 November 2026**) dated the set for **“November 28”** on the **US** shop card — **7 PM ET on 28 Nov** = **00:00 UK on 29 Nov**. That preview dating held. Earlier outlet posts that said **8 PM ET on 29 Nov** were wrong.
 
-A **full in-game showcase** of Scott and Ramona also circulated on the evening of **24 November**, after Epic’s trailer.
+On **25 November 2026**, Fortnite Competitive ran a **Scott Pilgrim Cup**. Top finishers could earn the **Scott Pilgrim** outfit, **Scott’s 1-UP** Back Bling, and a **Scott!** emoticon **early**, before the shop drop. Formats reported: Solo / Duos across Reload (Mobile) and Battle Royale / Zero Build. Eligibility notes from outlet coverage of the Compete tab: age **13+**, account level **50+**, and **2FA** enabled.
+
+A **full in-game showcase** of Scott and Ramona circulated on the evening of **24 November**, after Epic’s trailer.
 
 ## Creator background (24 Nov)
 
@@ -1185,7 +2437,7 @@ Around **5:10 PM UK on 23 November 2026**, teaser artwork showed **Scott Pilgrim
 
 ## Named cosmetics (in new cosmetics / files)
 
-Outfits and matching gear already named in Fortnite’s cosmetics feed (added **24 November 2026**):
+Outfits and matching gear named in Fortnite’s cosmetics feed (added **24 November 2026**). The **Scott Pilgrim** and **Ramona Flowers** outfits are in the live shop as part of the **3,200** V-Bucks bundle. Whether every row below appeared as its own shop tile in the **29 Nov** rotation is **not fully itemised here** — confirm live offers on the [Item Shop tracker](/tools/item-shop).
 
 | Item | Type |
 | --- | --- |
@@ -1202,39 +2454,39 @@ Outfits and matching gear already named in Fortnite’s cosmetics feed (added **
 | **Love's Level Up** | Emote |
 | **Scott!** | Emoticon |
 
-Trailer / showcase still support **LEGO** styles, Ramona **Goggles Off** / colour styles, and comic-style shading. Exact shop bundling waits on live tiles. **Prices** are **not announced**.
+Trailer / showcase still support **LEGO** styles, Ramona **Goggles Off** / colour styles, and comic-style shading.
 
 ## Confidence table
 
 | Claim | Status |
 | --- | --- |
-| Official Scott Pilgrim & Ramona Flowers outfits | **Confirmed** (Epic trailer, 24 Nov) |
-| Shop: Epic “November 28” US = **00:00 UK 29 Nov** | **Official** dating (preview) |
-| Named pickaxes / blings / Love's Level Up in cosmetics feed | **In files** |
+| Official Scott Pilgrim & Ramona Flowers outfits | **Shipped** (29 Nov 00:00 UK) |
+| Shop timing matched Epic preview | **Confirmed** |
+| **Scott Pilgrim & Ramona Flowers** bundle **3,200** V-Bucks | **Live** |
+| Named pickaxes / blings / Love's Level Up in cosmetics feed | **In files** (shop tile coverage cautious) |
 | Scott Pilgrim Cup early unlocks | **Reported** (25 Nov Compete) |
-| Exact V‑Buck price / leave timer | **Not announced** |
+| Individual item V‑Buck prices | **Not reported** here |
 
 ## FAQ
 
-**When is Scott Pilgrim coming to Fortnite?**
-**00:00 UK on 29 November 2026** (**7 PM ET on 28 Nov**), per Epic’s Item Shop preview. Confirm the in-game timer. Competitive players may unlock **Scott** early via the **25 Nov** Cup.
+**Is Scott Pilgrim in Fortnite yet?**
+**Yes** — live since **00:00 UK on 29 November 2026** (**7 PM ET on 28 Nov**).
 
-**Is the 8 PM ET on 29 Nov time still right?**
-Treat that as an **older outlet clock**. Prefer Epic’s **“November 28”** US preview card → **29 Nov 00:00 UK**.
+**How much does the bundle cost?**
+The **Scott Pilgrim & Ramona Flowers** bundle is **3,200 V-Bucks**. Individual prices were not reported in the sources we track — check the [Item Shop tracker](/tools/item-shop).
 
-**How much will it cost?**
-**Not announced.** Wait for the [Item Shop tracker](/tools/item-shop).
+**Could you unlock Scott early?**
+Competitive players may have unlocked **Scott** early via the **25 Nov** Scott Pilgrim Cup (outfit, **Scott’s 1-UP**, **Scott!** emoticon reported).
 
 **Graphic novel or live-action?**
 **Graphic novel** looks — confirmed in Epic’s trailer.
 
-## What to watch next
+## Related
 
-- Live tiles at the **29 Nov 00:00 UK** reset: [Item Shop tracker](/tools/item-shop)
-- Calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)
-- Same‑week: [DDLC 28 Nov UK](/leaks/doki-doki-literature-club-fortnite-leak) · [Puss shipped](/leaks/puss-in-boots-fortnite-collab-leak)
+- Live tiles: [Item Shop tracker](/tools/item-shop) · calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)
+- Same‑week: [DDLC shipped](/leaks/doki-doki-literature-club-fortnite-leak) · [Puss shipped](/leaks/puss-in-boots-fortnite-collab-leak)
 
-**Filed:** 12 November 2026. **Updated:** 27 November 2026. Status: **Watching**.
+**Filed:** 12 November 2026. **Shipped:** 29 November 2026. Status: **Shipped**.
 `,
   },
   {
@@ -1263,6 +2515,10 @@ Treat that as an **older outlet clock**. Prefer Epic’s **“November 28”** U
       'death fortnite back bling',
     ],
     content: `
+## Update — 27 November: Death fur graphics note
+
+Epic acknowledged that **Death’s fur** looks worse on **low graphics** settings and called it **“a known issue that we are looking into.”** No fix date has been announced yet.
+
 ## Update — 27 November: shipped
 
 **Puss in Boots x Fortnite is live.** Epic posted a **release promo on 26 November 2026** saying the collab was available that night, and the set hit the Item Shop at **00:00 UK on 27 November 2026** (**7 PM ET on 26 Nov**). Live shop data lists the set under a **Puss In Boots** tab through **3 December 2026, 23:59 UTC** (**6:59 PM ET**). Confirm leave timers on the [Item Shop tracker](/tools/item-shop).
@@ -1354,13 +2610,13 @@ A companion cosmetic that follows your character. It is not an outfit and does n
   {
     slug: 'doki-doki-literature-club-fortnite-leak',
     title:
-      'Doki Doki Literature Club x Fortnite: Confirmed for 28 Nov (UK) Item Shop',
+      'Doki Doki Literature Club x Fortnite — Out Now: Price (1,800 VB) & How to Get Monika',
     excerpt:
-      'Official: Epic’s weekly Item Shop preview (26 Nov 2026) showed Monika, Sayori, Yuri and Natsuki releasing “November 27” (US date) — that is 7 PM ET on 27 Nov / 00:00 UK on 28 Nov 2026. Outfits segment only; V-Bucks pricing and extras unannounced. In-game Monika look (27 Nov): “A really, really convincing Club President.”',
+      'Shipped: DDLC hit the Item Shop at 00:00 UK on 28 Nov 2026 with an official trailer. Bundle 1,800 V-Bucks; Monika 1,200 separately (also granted by buying Doki Doki Literature Club Plus! on the Epic Games Store or Epic Games Mobile). Sayori, Natsuki, Yuri, Monika.',
     category: 'cosmetics',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-24',
-    confirmedDate: '2026-11-26',
+    confirmedDate: '2026-11-28',
     readTime: 6,
     featured: true,
     image: '/images/guides/select-character.webp',
@@ -1368,104 +2624,89 @@ A companion cosmetic that follows your character. It is not an outfit and does n
       'doki doki literature club fortnite',
       'doki doki fortnite',
       'ddlc fortnite',
-      'ddlc fortnite confirmed',
-      'anime skins fortnite',
-      'cel shaded fortnite skins',
-      'sayori natsuki yuri monika fortnite',
-      'ddlc fortnite release date',
+      'ddlc fortnite out now',
+      'ddlc fortnite price',
+      'ddlc fortnite 1800',
       'monika fortnite skin',
+      'monika fortnite free epic games store',
+      'sayori natsuki yuri monika fortnite',
       'ddlc fortnite 28 november',
     ],
     content: `
-## Update — 27 November: official shop date (28 Nov UK)
+## Update — 28 November: shipped
 
-**Doki Doki Literature Club x Fortnite is officially confirmed.** Epic’s **weekly Item Shop preview** video — posted on Fortnite’s official social channels on **26 November 2026** — showed the **Doki Doki Literature Club** outfits **Monika**, **Sayori**, **Yuri**, and **Natsuki** releasing on **“November 27”** (Epic’s **US** shop date).
+**Doki Doki Literature Club x Fortnite is live.** The set hit the Item Shop at **00:00 UK on 28 November 2026** (**7 PM ET on 27 Nov**), alongside an **official trailer** and shop renders for all four club members.
 
-Timezone read (same rule as other Epic preview cards): an item Epic dates **November 27** lands at **7 PM ET on 27 November** = **00:00 UK on 28 November 2026**. The collab was **not** in the **00:00 UK on 27 November** shop — that earlier leak clock was wrong.
-
-In the preview, the DDLC segment is labelled **“Outfits”**, while some other collabs in the same video were labelled **“Bundle”**. **V-Bucks pricing** and any **extra items** (back blings, pickaxes, emotes) are **not announced**.
-
-On **27 November 2026**, a new **in-game look** at **Monika** also surfaced, with her description line: **“A really, really convincing Club President.”**
-
-Status is **watching** (officially confirmed, awaiting the **28 Nov 00:00 UK** reset). Confirm on the [Item Shop tracker](/tools/item-shop).
-
-## What’s confirmed (roster)
-
-The preview names the four club members as outfits:
-
-| Outfit | Role in DDLC | Fortnite note |
+| Offer | V-Bucks | Notes |
 | --- | --- | --- |
-| **Monika** | Club president | Official preview + in-game description (27 Nov) |
-| **Sayori** | Club member | Official preview |
-| **Natsuki** | Club member | Official preview |
-| **Yuri** | Club member | Official preview |
+| **Doki Doki Literature Club! Bundle** | **1,800** | Epic lists original combined price **3,600** |
+| **Monika** (separate) | **1,200** | Also granted by buying **Doki Doki Literature Club Plus!** on the **Epic Games Store** or **Epic Games Mobile** |
 
-No Sidekick, jam track, or Festival kit was shown in the preview segment summarised here. Compare fuller kits like [Persona 5 Royal](/leaks/fortnite-crash-spyro-persona-5-royal-return-dates) or [Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak).
+Confirm live tiles, leave timers, and exact bundle contents on the [Item Shop tracker](/tools/item-shop) and Epic’s [bundle](https://www.fortnite.com/item-shop/offers/doki-doki-literature-club-bundle-34f958d4) / [Monika](https://www.fortnite.com/item-shop/outfits/monika-388342c8) pages. We are **not** inventing extra tools or emotes beyond the outfit roster Epic showed.
 
-## File history (how we got here)
+Shop calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks).
 
-Earlier leaks on **24 November 2026** first pinned the collab to **Sayori**, **Natsuki**, **Yuri**, and **Monika**. A **26 Nov** leak had pointed at the **27 Nov 00:00 UK** shop — that window **did not** include DDLC. Epic’s preview then locked the **US “November 27”** card, which maps to **00:00 UK on 28 Nov**.
+## Characters in the set
 
-Pre-name dataminer notes (12 Nov) described **4 anime / cel‑shaded** female skins with custom lobby poses, cloth / hair physics on some rows, and sell-through as a pack plus individuals. Those file notes are historical context; the **official** confirmation is the **26 Nov** shop preview.
+Official shop renders cover the full Literature Club:
 
-## Why this collab matters in Fortnite
+| Outfit | Role |
+| --- | --- |
+| **Sayori** | Club member |
+| **Natsuki** | Club member |
+| **Yuri** | Club member |
+| **Monika** | Club president — in-game line: **“A really, really convincing Club President.”** |
 
-**Doki Doki Literature Club** (Team Salvato) is a visual novel whose cast is almost entirely the four club members above. Shipping **all four leads as outfits** is the full main cast — unusual for anime/game crossovers that often drop one hero skin and a thin accessory pack.
+## How to get Monika without (or as well as) V-Bucks
 
-Treasure Hunters has already leaned hard into **anime / cel-shaded** locker rows (Hope bonus skins, Golden Charlotte, Persona returns, etc.). DDLC fits that lane.
+Buying **Doki Doki Literature Club Plus!** on the **Epic Games Store** or **Epic Games Mobile** grants the **Monika** outfit in Fortnite. That is why Monika is sold **separately** in the Item Shop at **1,200** V-Bucks rather than only as a bundle-only unlock. Use the **same Epic account** you play Fortnite on, and restart the client if the grant is slow to appear.
 
-## Pricing & extras — still open
+Monika’s Fortnite shop page: [fortnite.com/item-shop/outfits/monika](https://www.fortnite.com/item-shop/outfits/monika-388342c8).
 
-- The preview labels DDLC as **“Outfits”**, not **“Bundle”** — that may mean outfits-only sell-through, but Epic has not published a price card
-- **V-Bucks pricing** is **unannounced**
-- Extra cosmetics (back blings, pickaxes, emotes) are **not announced** — do not invent them
-- Wait for live tiles on the [Item Shop tracker](/tools/item-shop)
+## Path to ship (short history)
+
+- **24 Nov** — file / leak chatter first named Sayori, Natsuki, Yuri, and Monika
+- **26 Nov** — Epic’s weekly Item Shop preview dated the set **“November 27”** US (= **00:00 UK 28 Nov**)
+- **27 Nov** — in-game Monika look + description line; **not** in the **27 Nov 00:00 UK** shop (that reset shipped [Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak))
+- **28 Nov 00:00 UK** — **shipped** with trailer + live prices
 
 ## Timing against the chapter calendar
 
-DDLC lands **00:00 UK on 28 November 2026** — still **before** Treasure Hunters wraps on **[5 December](/leaks/fortnite-community-day-golden-umbrella)**, ahead of [Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date), [Crew changes / N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin), and Community Day login rewards.
+DDLC is live **before** Treasure Hunters wraps on **[5 December](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** (Out of Time finale / Captain X reveal), ahead of [Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date), [Crew changes / N.E.K.O.](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin), and [Community Day](/leaks/fortnite-community-day-golden-umbrella).
 
 Same-week collab pages:
 
-- [Scott Pilgrim / Ramona](/leaks/scott-pilgrim-fortnite-collab-leak) — **official trailer**; shop dated **29 Nov**
+- [Scott Pilgrim / Ramona](/leaks/scott-pilgrim-fortnite-collab-leak) — shop dated **00:00 UK 29 Nov**
 - [Puss in Boots / Death](/leaks/puss-in-boots-fortnite-collab-leak) — **shipped** **27 Nov 00:00 UK**
-- Shop calendar: [Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)
 
 ## Confidence
 
 | Claim | Status |
 | --- | --- |
-| Monika, Sayori, Yuri, Natsuki outfits | **Official** (Epic Item Shop preview, 26 Nov) |
-| Shop: Epic “November 27” US = **00:00 UK 28 Nov** | **Official** dating |
-| Not in **27 Nov 00:00 UK** shop | **Confirmed** (missed that reset) |
-| Preview segment labelled **“Outfits”** | **Official** preview |
-| V-Bucks price / extra cosmetics | **Not announced** |
-| Monika description line (27 Nov) | **In-game** look |
+| Sayori, Natsuki, Yuri, Monika in Item Shop | **Shipped** (28 Nov 00:00 UK) |
+| Bundle **1,800** V-Bucks | **Live** |
+| Monika **1,200** V-Bucks separately | **Live** |
+| Monika grant via DDLC Plus! on EGS / Epic Games Mobile | **Official** promo / store path |
+| Official trailer + shop renders | **Shipped** |
 
 ## Quick FAQ
 
-**Is Doki Doki Literature Club coming to Fortnite?**
-**Yes — officially.** Epic’s weekly Item Shop preview showed the four outfits.
+**Is Doki Doki Literature Club in Fortnite yet?**
+**Yes** — live since **00:00 UK on 28 November 2026**.
 
-**Which DDLC characters are in the set?**
-**Monika, Sayori, Yuri, and Natsuki.**
+**How much does the bundle cost?**
+**1,800 V-Bucks** for the **Doki Doki Literature Club! Bundle**.
 
-**When does it release?**
-Epic’s card says **“November 27”** (US) → **7 PM ET on 27 Nov** = **00:00 UK on 28 November 2026**. It was **not** in the **27 Nov 00:00 UK** shop.
+**How much is Monika?**
+**1,200 V-Bucks** in the Item Shop, or granted when you buy **Doki Doki Literature Club Plus!** on the **Epic Games Store** or **Epic Games Mobile**.
 
-**Will there be pickaxes or back blings?**
-**Not announced.** The preview labelled the segment **“Outfits”**; extras and V-Bucks prices are unknown until tiles appear.
+**Which characters are available?**
+**Sayori, Natsuki, Yuri, and Monika.**
 
-**Is the price known?**
-**No.** Wait for the [Item Shop tracker](/tools/item-shop).
+**Are pickaxes or back blings included?**
+Do not assume extras — confirm every row on the [Item Shop tracker](/tools/item-shop). This page only commits to the **outfit** roster and the **prices above**.
 
-## What to watch next
-
-1. Live shop tiles at the **28 Nov 00:00 UK** reset on the [Item Shop tracker](/tools/item-shop)
-2. Whether Epic adds late tools / emotes beyond the four outfits
-3. [News](/news) for any further official wording
-
-**Filed:** 12 November 2026. **Updated:** 27 November 2026. Status: **Watching** (confirmed, awaiting shop).
+**Filed:** 12 November 2026. **Shipped:** 28 November 2026. Status: **Shipped**.
 `,
   },
   {
@@ -1523,13 +2764,18 @@ Files also reference a **“Seasonal Locker Filter”** tagged **winterfest / ch
 | Seasonal Locker Filter tags | winterfest / christmas / winter |
 | Cabin / daily presents | **Not confirmed** |
 
+
+## Santa / Family Guy tease (2 Dec)
+
+Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1–2 December 2026** — widely expected to be **Santa Peter Griffin** and tagged by leakers as a likely first Winterfest 2026 skin. Full write-up: **[Santa Peter Griffin](/leaks/santa-peter-griffin-fortnite-skin-family-guy)**. Release date and price for that outfit are **not announced**; this page’s **17 Dec** Winterfest window remains the leaked holiday calendar to watch.
+
 ## What to watch next
 
 - [Season hub](/season) · [Chapter 8 calendar leak](/leaks/fortnite-chapter-8-season-2-release-date)
 - Live announce path: [News](/news)
 - Mid‑season cadence: [Captain’s Days](/leaks/captain-days-content-stack)
 
-**Filed:** 12 November 2026. **Updated:** 15 November 2026. Status: **Unconfirmed**.
+**Filed:** 12 November 2026. **Updated:** 2 December 2026. Status: **Unconfirmed**.
 `,
   },
   {
@@ -1705,13 +2951,14 @@ In **Battle Royale**, on **15 November 2026** Kasane Teto’s crew arrives on **
   },
   {
     slug: 'fortnite-chapter-8-season-2-release-date',
-    title: 'Fortnite Chapter 8 Season 1 & Season 2 Release Dates (Dec 5 & Mar 4)',
+    title: 'Fortnite Chapter 8 Is Fortnite Infinite: Season 1 Dec 5 & Season 2 Mar 4 Dates',
     excerpt:
-      'Chapter 8 Season 1 still dated 5 Dec 2026; Season 2 still 4 Mar 2027 (~89 days) per scheduling leaks. v43.11 (24 Nov) was the final Chapter 7 update for the end event / Community Day. Same crowded 5 Dec: Crew overhaul, N.E.K.O., Community Day rewards. Art-direction chatter points at a Chapter 4–like stylised look — unconfirmed.',
+      'Update 30 Nov: Chapter 8 is officially Fortnite Infinite: Season 1, launching 5 Dec 2026 after Out of Time — numbered Chapters are ending. Season 2 (4 Mar 2027) remains a scheduling leak only. Same crowded 5 Dec: Crew overhaul, N.E.K.O., Community Day.',
     category: 'chapter',
     status: 'watching',
-    date: '2026-11-25',
-    readTime: 5,
+    date: '2026-11-30',
+    confirmedDate: '2026-11-30',
+    readTime: 6,
     featured: true,
     image: '/images/guides/hit-by-chaos.webp',
     tags: [
@@ -1723,18 +2970,29 @@ In **Battle Royale**, on **15 November 2026** Kasane Teto’s crew arrives on **
       'fortnite chapter 8 graphics',
       'fortnite chapter 7 end date',
       'treasure hunters end date',
+      'fortnite infinite release date',
     ],
     content: `
+## Update — 30 November
+
+**Chapter 8** has been officially revealed as **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**. Epic announced the new era on **30 November 2026**: numbered Chapters are ending, and **Fortnite Infinite: Season 1** launches on **5 December 2026** immediately after the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale. Full map key art, teasers, Marvel credit, and FAQ live on the Infinite page.
+
+The previously leaked **Season 2** date of **4 March 2027** is still only a **scheduling leak** — whether it still applies under the Infinite naming is unknown.
+
 ## Date summary
 
 | Milestone | Date | Confidence |
 | --- | --- | --- |
-| **Chapter 8 Season 1** | **5 December 2026** | Scheduling leak (10 Nov) — still holding through late-Nov updates |
-| **Chapter 8 Season 2** | **4 March 2027** | Same scheduling leak (~**89 days** for C8S1) |
+| **Fortnite Infinite: Season 1** (was Chapter 8 S1) | **5 December 2026** | **Epic-confirmed** (30 Nov reveal) — after Out of Time |
+| **Season 2** | **4 March 2027** | Scheduling leak only (~**89 days**) — naming under Infinite unknown |
 | Final Chapter 7 patch (**v43.11**) | **24 November 2026**, **9 AM UTC** / **4 AM ET** | Shipped |
 | Treasure Hunters / Community Day wrap day | **5 December 2026** | Epic-confirmed Community Day date |
 
 These season start dates are described as coming from **Epic’s internal scheduling**, not a public fortnite.com blog timestamp. They can still move.
+
+## Update — 29 November: Chapter 8 map snow-biome tease
+
+An Epic staffer publicly teased that Chapter 8’s **new map** has a **snow biome** (“Every good new map has a snow biome”). Treat that as a **tease**, not a full map reveal — no POI list, art dump, or official map trailer is attached to the line. Context for the same **5 Dec** wrap day: **[Out of Time live event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
 
 ## Update — 25 November
 
@@ -1765,7 +3023,7 @@ Plan V-Bucks, logins, and Crew around the same week — these are **different sy
 | --- | --- | --- |
 | **28 Nov 9 AM ET** | **[Golden Week](/leaks/fortnite-golden-week-november-2026)** starts — all gold chest goods back, 2× Sprite Dust/XP, 15× Gold Outfits in Treasure Hours | Gameplay |
 | **5 Dec** | **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** — Golden Community ’Brella (login) + Golden Jonesy (Twitch Drops) | Cosmetics |
-| **5 Dec** | **Chapter 8 Season 1** (leaked start) + expected chapter transition / downtime | This page |
+| **5 Dec** | **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** (Epic-confirmed) after Out of Time | Infinite page |
 | **5 Dec** | **[Crew overhaul](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** + Battle Pass / LEGO Mini-Pass cadence Epic called out | Crew |
 
 Exact maintenance / live-event minutes for the chapter flip are **not** in the scheduling leak. Watch in-client timers and [News](/news) / [Status](/status) closer to the day.
@@ -1773,9 +3031,9 @@ Exact maintenance / live-event minutes for the chapter flip are **not** in the s
 ## What this means for players
 
 1. **Finish Treasure Hunters goals** (Pirate Shop Access, Hope bonus skins, gold chests) before the **5 Dec** Access / promo deadlines where they apply — see [Hope bonus skins](/leaks/fortnite-treasure-hunter-hope-gilded-hunter-hope-bonus-skins).
-2. **Log in on Community Day** even if you are mostly waiting for Chapter 8 cosmetics — the Golden ’Brella is a login reward, not a shop tile.
-3. **Do not assume** Chapter 8 Battle Pass contents from C7 themes. Theme, POIs, and pass rows are still unconfirmed.
-4. Season context hub: [/season](/season). Early Chapter 8 systems chatter: [finishing moves](/leaks/chapter-8-finishing-moves).
+2. **Log in on Community Day** even if you are mostly waiting for Infinite cosmetics — the Golden ’Brella is a login reward, not a shop tile.
+3. **Do not assume** Infinite Season 1 Battle Pass contents from C7 themes. Pass rows are still unconfirmed — map key art is on the [Infinite page](/leaks/fortnite-infinite-season-1).
+4. Season context hub: [/season](/season). Early systems chatter: [finishing moves](/leaks/chapter-8-finishing-moves).
 
 ## What will Chapter 8 look like?
 
@@ -1789,28 +3047,30 @@ Epic has **not** shown Chapter 8 concept art or a season trailer yet. Treat the 
 
 - Exact launch hour or downtime / queue window on 5 Dec
 - Live-event script or end-of-chapter show length
-- Chapter 8 theme, map, mythics, or Battle Pass contents
-- Official art direction / POI names
-- Whether the **5 Dec / 4 Mar** dates move
+- Full Infinite Season 1 Battle Pass contents, mythics, and official POI names (see [Infinite page](/leaks/fortnite-infinite-season-1) for key art)
+- Whether the leaked **4 Mar 2027** Season 2 date still holds under Infinite naming
 
 ## Quick FAQ
 
 **When does Fortnite Chapter 8 start?**
-**5 December 2026** for **Season 1**, according to the scheduling leak that has held through late November updates.
+Epic’s **30 Nov** reveal brands it **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** on **5 December 2026** (after Out of Time). Numbered Chapters are ending.
 
-**When is Chapter 8 Season 2?**
-**4 March 2027** in the same leak (~**89 days** after Season 1).
+**When is Season 2?**
+**4 March 2027** in the older scheduling leak (~**89 days** after Season 1). That date is **still unconfirmed** under Infinite naming.
 
-**Is v43.11 the Chapter 8 update?**
-**No** — **v43.11** is the **final Chapter 7** patch (24 Nov) for the end event / Community Day prep. Chapter 8 is the **5 Dec** transition.
+**Is v43.11 the Chapter 8 / Infinite update?**
+**No** — **v43.11** is the **final Chapter 7** patch (24 Nov) for the end event / Community Day prep. Infinite Season 1 is the **5 Dec** transition.
 
-**Is the Chapter 8 date official?**
-**Not via a public “Chapter 8 launches at…” blog line** in the sources we are tracking — it is a **scheduling leak**, while Community Day / Crew / Golden Week pieces on the same calendar **are** Epic-confirmed.
+**Is the 5 December date official?**
+**Yes for Infinite Season 1** — Epic confirmed the brand and launch day on **30 November 2026**. Community Day / Crew / Golden Week pieces on the same calendar remain Epic-confirmed as before.
 
 **Will Chapter 8 look like Chapter 4?**
 Only a **report** says a more stylised, Chapter 4–like direction. Wait for Epic art.
 
-**Filed:** 10 November 2026. **Updated:** 26 November 2026. Status: **Watching**.
+**Is there a snow biome on the Chapter 8 map?**
+An Epic staffer **teased** a snow biome — not a full reveal. See the **29 Nov** note above and the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** page.
+
+**Filed:** 10 November 2026. **Updated:** 30 November 2026. Status: **Watching**.
 `,
   },
   {
@@ -2162,22 +3422,41 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — 27 Nov Puss Live, DDLC 28 Nov, Scott 29 Nov',
+      'Upcoming Fortnite Item Shop Leaks — Dec 5–8 Schedule, Suisei Return & Angry Birds',
     excerpt:
-      '27 Nov 00:00 UK shop: Puss in Boots collab live (2,400 V-Bucks bundle), 10 Chapter 7 Highlights shop tabs, winter-themed and original (default-era) outfits returned. Coming: DDLC officially 28 Nov 00:00 UK, Scott Pilgrim 28 Nov US = 00:00 UK 29 Nov, Ember & Blade 1 Dec.',
+      'Leaked week: 5 Dec Elf on the Shelf (Sidekicks), 6 Dec Fubuki & Pekora, 7 Dec Chill Vibez Pack (~1,000 days), 8 Dec Game of Thrones. 2 Dec night shop: Suisei return, new ICON emote, ICON refresh, Agata. CORTIS “RED RED” emote 3 Dec. Angry Birds cosmetics leaked for 16 Dec. Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-27',
-    readTime: 5,
+    date: '2026-12-03',
+    readTime: 7,
     featured: true,
     image: '/images/guides/kiriko-featured.webp',
     tags: [
       'fortnite item shop leaks',
+      'fortnite item shop december 1',
+      'ironmouse fortnite',
+      'ironmouse fortnite return',
+      'ninja fortnite shop',
+      'ali-a fortnite shop',
+      'fortnite item shop november 30',
+      'black clover fortnite return',
+      'platinum lady gaga fortnite',
+      'trilogy skin fortnite ps plus',
+      'yokai kicks pack fortnite',
+      'fortnite item shop november 29',
+      'fortnite item shop november 28',
       'fortnite item shop november 27',
       'fortnite item shop november 26',
       'fortnite item shop november 25',
       'fortnite item shop november 22',
       'fortnite item shop november 23',
+      'scott pilgrim fortnite shop',
+      'kitsune cuties fortnite',
+      'catrin glitch fortnite',
+      'ddlc fortnite shop',
+      'daft punk fortnite',
+      'clix chica fortnite',
+      'solo leveling arise fortnite',
       'puss in boots fortnite shop',
       'chapter 7 highlights fortnite',
       'kizuna ai fortnite',
@@ -2198,9 +3477,151 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'privateer oscar fortnite bundle',
       'crash bandicoot fortnite',
       'mainframe break pack discount',
+      'olivia rodrigo fortnite',
+      'pac-man fortnite',
+      'messi fortnite',
+      'nickeh30 fortnite',
+      'ember and blade fortnite',
+      'shadow of ariella fortnite',
+      'hope pickaxe fortnite',
+      'elf on the shelf fortnite',
+      'hololive fortnite',
+      'santa peter griffin fortnite',
+      'game of thrones fortnite',
+      'angry birds fortnite',
+      'chill vibez pack fortnite',
+      'hoshimachi suisei fortnite',
+      'cortis red red fortnite',
+      'agata fortnite',
     ],
     content: `
-## Update — 27 November
+## Update — 3 December
+
+### 2 December night shop
+
+The **2 December 2026** night shop rotation included:
+
+- **Hoshimachi Suisei** returned
+- A **new ICON emote**
+- **ICON emotes** refresh
+- **Agata** returned
+
+Confirm tiles on the [Item Shop tracker](/tools/item-shop).
+
+### 3 December — CORTIS
+
+The **CORTIS “RED RED”** emote released on **3 December 2026**.
+
+### Leaked weekly schedule (5–8 Dec)
+
+| Shop day (00:00 UTC) | What’s listed | Page |
+| --- | --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** (Sidekicks) | Scout Elf |
+| **6 Dec** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | Hololive |
+| **7 Dec** | **Chill Vibez Pack** (return after ~**1,000** days; Chapter 5 Season 1 starter with Reverie + 600 V-Bucks; last sold until **19 Mar 2024**; return price **not announced**) | This page |
+| **8 Dec** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | Ice and Fire return |
+
+### Looking further — 16 Dec
+
+**[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** cosmetics are **leaked / teased** for around **16 December 2026**, alongside the official **Egg Wars** UEFN island launch the same day. Cosmetic prices **not announced**.
+
+## Update — 2 December
+
+### 1 December shop returns (additional)
+
+Beyond the Ironmouse / Ninja / Ali-A notes below, the **1 December 2026** rotation also brought back:
+
+- **Olivia Rodrigo**
+- **PAC-MAN**
+- **Messi**
+- **NickEh30**
+
+Confirm every tile and leave timer on the [Item Shop tracker](/tools/item-shop).
+
+### Free Hope Pickaxe (login)
+
+A free **Hope Pickaxe** is available to everyone who **logs in** until **4 December 2026 at 11:59 PM ET** (**04:59 UK on 5 December**). Claim it before the Out of Time / Infinite day stack.
+
+### Ember & Blade — Shadow of Ariella
+
+**Ember & Blade**’s Fortnite outfit **“Shadow of Ariella”** is a **bonus for pre-ordering Ember and Blade on the Epic Games Store**. Pre-orders opened **2 December 2026**; pre-order by **7 January 2027**. The same outfit will also be **sold in the Item Shop** when the game’s **Early Access** launches on **8 January 2027**. (Any older note that framed Ember & Blade as a **1 December** shop-only drop is outdated — use these EGS / EA dates instead.)
+
+### Watching next (new pages)
+
+- **[Elf on the Shelf — Scout Elf Sidekick](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** — **5 December** (official + leaked Sidekicks shop slot; price not announced)
+- **[Hololive — Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** — leaked shop **6 December**; prices not announced
+- **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** — leaked **8 December**
+- **[Angry Birds: Egg Wars](/leaks/angry-birds-fortnite-egg-wars)** — island **16 December** (official); cosmetics leaked ~same day
+- **[Santa Peter Griffin / Family Guy](/leaks/santa-peter-griffin-fortnite-skin-family-guy)** — Santa-themed Family Guy outfit teased; Winterfest timing expected
+
+## Update — 1 December shop
+
+### 1 December shop (00:00 UK)
+
+Live Item Shop for the **1 December 2026** reset (**00:00 UK**):
+
+- **Ironmouse** returned for the first time since her **19 September–2 October 2026** debut, listed until the **5 December** reset:
+  - **Ironmouse** outfit with **Blade of Love** pickaxe — **1,800** V-Bucks
+  - **Decora Ironmouse** — **1,500** V-Bucks
+  - Full **Ironmouse Bundle** — **3,400** V-Bucks
+- **Ninja** and **Ali-A** (Icon Series) sets are back — confirm individual tile prices on the [Item Shop tracker](/tools/item-shop)
+- **ICON Series emotes** refresh
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+### Coming next
+
+- **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** — **5 December**; doors **1:20 PM ET**, event **2:00 PM ET**; attendees get **one random unowned Gold Captain outfit** this season
+- **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — launches the same day after Out of Time
+- **[LEGO Odyssey: DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** — also **5 December** (LEGO Fortnite)
+- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
+
+## Update — 30 November shop
+
+### 30 November shop (00:00 UK)
+
+The Item Shop that reset at **00:00 UK on 30 November 2026** brought back:
+
+- The **Black Clover** collab
+- **Oathbound Lexa**
+- **Platinum Lady Gaga**
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+### PlayStation Plus — Yokai Kicks Pack (Trilogy return)
+
+Separately, the PlayStation Plus exclusive **Trilogy** outfit returned for the first time in about **7 years** as part of the free **Yokai Kicks Pack** for active **PS Plus** members on the PlayStation Store. The pack released **26 November 2026** and also includes **2 kicks**, a **Googly** glider, a contrail, and a pickaxe.
+
+**How to claim:** get **Fortnite – Yokai Kicks Pack** free on the PlayStation Store with an active PS Plus membership, then launch Fortnite on the linked account. The offer is reported to run until **22 February 2027**. It is **not** sold for V-Bucks.
+
+## Update — 29 November
+
+### 29 November shop (00:00 UK)
+
+Live Item Shop for the **29 November 2026** reset (**00:00 UK** / **7 PM ET on 28 Nov**):
+
+- **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & **Ramona Flowers** arrived — **Scott Pilgrim & Ramona Flowers** bundle **3,200** V-Bucks (individual prices not reported here)
+- New **Kitsune Cuties** kicks
+- More **WWE** skins returned
+- **ICON Series emotes** refresh
+- **Catrin Glitch** returned
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+## 28 November shop
+
+### 28 November shop (00:00 UK)
+
+Live Item Shop for the **28 November 2026** reset (**00:00 UK** / **7 PM ET on 27 Nov**):
+
+- **[Doki Doki Literature Club](/leaks/doki-doki-literature-club-fortnite-leak)** arrived — **bundle 1,800** V-Bucks; **Monika 1,200** separately (also granted by buying **Doki Doki Literature Club Plus!** on the Epic Games Store or Epic Games Mobile); Sayori, Natsuki, Yuri, Monika
+- **Daft Punk** items were in the shop
+- **Clix & Chica** items were in the shop
+- **Solo Leveling: ARISE** items were in the shop
+
+Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
+
+## 27 November shop
 
 ### 27 November shop (00:00 UK)
 
@@ -2212,13 +3633,6 @@ Live Item Shop for the **27 November 2026** reset (**00:00 UK** / **7 PM ET on 2
 - **Original (default-era)** outfits returned
 
 Confirm every tile and price on the [Item Shop tracker](/tools/item-shop).
-
-### Coming soon
-
-- **[Doki Doki Literature Club](/leaks/doki-doki-literature-club-fortnite-leak)** — **officially** **28 November 2026** at **00:00 UK** (Epic preview “November 27” US date = **7 PM ET on 27 Nov**) — Monika, Sayori, Yuri, Natsuki
-- **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** — officially dated by Epic as **28 Nov** US = **00:00 UK on 29 Nov** (Scott & Ramona)
-- **Ember & Blade x Fortnite** — **1 December**: EGS gift‑with‑purchase **or** **1,500 V-Bucks** in the Item Shop
-- **[Hello Neighbor](/leaks/hello-neighbor-fortnite-collab)** — officially teased **coming soon** (EGS + Theodore); no shop day yet
 
 ## 26 November shop
 
@@ -2304,13 +3718,26 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **25 Nov (shop)** | Digital Circus · Persona 5 Royal · Addison Rae · Hoppers · TheGrefg & MrSavage · **She Did It Again** | **Landed 25 Nov** |
 | **26 Nov (00:00 UK shop)** | Kizuna AI · NFL Touchdown Time · John Cena · Becky Lynch & Bianca Belair · carry-overs | **Landed** — **Puss not in this shop** |
 | **27 Nov (00:00 UK)** | **Puss in Boots** · Chapter 7 Highlights tabs · winter + original outfits | **Landed** · [Puss page](/leaks/puss-in-boots-fortnite-collab-leak) |
-| **28 Nov (00:00 UK)** | **DDLC** four outfits | **Official** · [page](/leaks/doki-doki-literature-club-fortnite-leak) |
-| **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona (Epic **28 Nov** US date) | **Official** dating · [page](/leaks/scott-pilgrim-fortnite-collab-leak) |
+| **28 Nov (00:00 UK)** | **DDLC** · Daft Punk · Clix & Chica · Solo Leveling: ARISE | **Landed** · [DDLC page](/leaks/doki-doki-literature-club-fortnite-leak) |
+| **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona · Kitsune Cuties · more WWE · ICON emotes · Catrin Glitch | **Landed** · [Scott page](/leaks/scott-pilgrim-fortnite-collab-leak) |
+| **30 Nov (00:00 UK)** | **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** | **Landed** |
+| **1 Dec (00:00 UK)** | **Ironmouse** return (through **5 Dec** reset) · **Ninja** & **Ali-A** · ICON emotes | **Landed** |
+| **2 Dec (night shop)** | **Hoshimachi Suisei** return · new **ICON** emote · ICON refresh · **Agata** | **Landed** (night shop) |
+| **3 Dec** | **CORTIS “RED RED”** emote | **Landed** |
+| **5 Dec (shop)** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** Sidekicks | **Leaked** shop slot |
+| **5 Dec (events)** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** · **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** · **[UEFN custom outfits](/leaks/uefn-custom-player-outfits-engagement-payouts)** | Event **2 PM ET** · free Gold Captain for attendees |
+| **6 Dec (shop)** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | **Leaked** |
+| **7 Dec (shop)** | **Chill Vibez Pack** (~1,000 days) | **Leaked**; return price **not announced** |
+| **8 Dec (shop)** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | **Leaked** |
+| **16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** Egg Wars island (official) + cosmetics (leaked) | Island confirmed; cosmetics teased |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
-| **1 Dec** | **Ember & Blade** collab outfit | EGS GWP or **1,500** V-Bucks |
 
 ## Already shipped (recent)
 
+- **1 Dec (00:00 UK):** **Ironmouse** return (outfit + Blade of Love **1,800** · Decora Ironmouse **1,500** · bundle **3,400**; listed through **5 Dec** reset) · **Ninja** & **Ali-A** Icon sets · **ICON Series emotes** refresh
+- **30 Nov (00:00 UK):** **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** · **Yokai Kicks Pack** / **Trilogy** via PS Plus (free claim; reported through **22 Feb 2027**)
+- **29 Nov (00:00 UK):** **[Scott Pilgrim](/leaks/scott-pilgrim-fortnite-collab-leak)** & Ramona (**3,200** bundle) · **Kitsune Cuties** kicks · more **WWE** · **ICON Series emotes** refresh · **Catrin Glitch**
+- **28 Nov (00:00 UK):** **[DDLC](/leaks/doki-doki-literature-club-fortnite-leak)** (**1,800** bundle · Monika **1,200**) · **Daft Punk** · **Clix & Chica** · **Solo Leveling: ARISE**
 - **27 Nov (00:00 UK):** **[Puss in Boots](/leaks/puss-in-boots-fortnite-collab-leak)** (**2,400** V-Bucks bundle) · **10 Chapter 7 Highlights** shop tabs · winter-themed + original (default-era) outfits
 - **26 Nov (00:00 UK):** Kizuna AI · NFL Touchdown Time · John Cena · Becky Lynch & Bianca Belair · carry-overs (Digital Circus · Persona · Crash/Spyro · Addison) · Mainframe Break Pack discount text live
 - **25 Nov:** Pomni & Jax (Digital Circus) · Persona 5 Royal · Addison Rae · Hoppers · TheGrefg & MrSavage · **She Did It Again** emote · ICON emotes refresh · **Death/Puss added to new cosmetics**
@@ -2327,9 +3754,9 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 ## How to use this
 
-Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack).
+Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1).
 
-**Updated:** 27 November 2026.
+**Updated:** 3 December 2026.
 `,
   },
   {
@@ -2435,14 +3862,14 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
   {
     slug: 'pirate-shop-power-hours',
     title:
-      'Fortnite Treasure Hours: 28 Nov Golden Week Odds (15× Outfits) & Past Windows',
+      'Fortnite Treasure Hours: 5 Dec Final 20× Gold Window (11:20 AM ET, 2 Hours Only)',
     excerpt:
-      'Next: Golden Week Treasure Hours on 28 Nov with 15× Gold Outfits (Epic). Past: two Treasure Hours on Sat 21 Nov — 2–4pm ET (7–9pm UK) and 9–11pm ET (2–4am UK Sun) at 1.5× Token / 7.5× Gold. Full Golden Week rundown on the Golden Week page.',
+      'Final boost 5 Dec: 11:20 AM ET / 16:20 UK for 2 hours only (will not repeat) — Gold Outfits 20×, Pirate Shop Access 10×, Gold Vehicles 10×. Free Hope Pickaxe login until 4 Dec 11:59 PM ET. Earlier 28 Nov Golden Week windows were 15× Gold.',
     category: 'shop',
     status: 'watching',
-    date: '2026-11-24',
+    date: '2026-11-28',
     confirmedDate: '2026-11-07',
-    readTime: 4,
+    readTime: 5,
     featured: true,
     image: '/images/guides/pirate-shop-access.jpg',
     tags: [
@@ -2452,12 +3879,50 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
       'pirate shop 2x boost',
       'treasure hours 2.0x',
       'treasure hours today',
+      'treasure hours november 28',
       'treasure hours november 21',
       'fortnite token boost times',
       'solid gold hatsune miku boost',
       'pirate shop token boost',
+      'final treasure hours december 5',
+      'treasure hours 20x',
+      'fortnite gold outfits 20x',
+      'hope pickaxe fortnite',
     ],
     content: `
+## Update — 2 December: final 5 Dec 20× window locked
+
+Epic’s **final** Treasure Hours boost before **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** is now specified:
+
+| Detail | Value |
+| --- | --- |
+| **When** | **5 December 2026** · **11:20 AM ET** / **16:20 UK** (**4:20 PM UTC**) |
+| **Duration** | **2 hours only** — **will not repeat** |
+| **Gold Outfits** | **20×** |
+| **Pirate Shop Access token** | **10×** |
+| **Gold Vehicles** | **10×** |
+
+Also live on the calendar: free **Hope Pickaxe** for anyone who logs in through **4 December 11:59 PM ET** (**04:59 UK on 5 Dec**).
+
+## Update — 28 November: live Golden Week windows + finale boost tease
+
+On **28 November 2026**, after a **server outage** that left players in **very long login queues**, a **Treasure Hours** window went live around **19:00 UK** with:
+
+- **All Gold skins: 15×**
+- **Vehicles & Decals: 10×**
+- **Pirate Shop Access: 1.5×**
+- Duration: **2 hours**
+
+A **second window** ran later that night after the **00:00 UK** shop reset.
+
+Those multipliers match Epic’s published Golden Week Treasure Hours odds — full pool context: [Fortnite Golden Week](/leaks/fortnite-golden-week-november-2026).
+
+**Final Treasure Hours before 5 December:** now locked above — **11:20 AM ET** / **16:20 UK**, **2 hours only**, **Gold Outfits 20×**, **Access 10×**, **Gold Vehicles 10×** (**will not repeat**), ahead of doors at **1:20 PM ET**.
+
+## Update — 28 November: special Treasure Hour on 5 December
+
+Epic’s **special / final** Treasure Hour on **Saturday 5 December 2026** is **11:20 AM ET** (**16:20 UK**) for **2 hours only** (**will not repeat**), immediately before the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** live event at **2 PM ET** — multipliers **Gold 20×** / **Access 10×** / **Gold Vehicles 10×**.
+
 ## Update — 24 November
 
 **Golden Week Treasure Hours on 28 November** boost **Gold Outfits to 15×** (vs the usual Treasure Hours **7.5×**), with **Vehicles & Decals at 10×** and **Pirate Shop Access at 1.5×**. Full schedule, pool details, and Community Day lead-in: [Fortnite Golden Week](/leaks/fortnite-golden-week-november-2026).
@@ -2512,7 +3977,7 @@ They are **expected** to match **14 Nov** (**1.5× Token**, **7.5× Gold**) and 
 
 We’ll keep this page updated — future Power Hours windows and multipliers will be added here when Epic announces them.
 
-**Filed:** 4 November 2026. **Updated:** 24 November 2026. Status: **Watching** — confirm multipliers in‑client when the windows open.
+**Filed:** 4 November 2026. **Updated:** 2 December 2026. Status: **Watching** — confirm the **5 Dec 20×** window in‑client when it opens.
 `,
   },
   {
@@ -2715,7 +4180,7 @@ Live catalog: [sprites](/sprites)
     slug: 'treasure-hours-fortune-sprites',
     title: 'Treasure Hours Fortune Sprite Boost',
     excerpt:
-      '14 Nov Treasure Hours ran (one window extended to 7–11pm UK). Leaked next: 21–22 November at 7.5× Gold Outfit / 1.5× Pirate Shop Access / 10× Vehicle & Decal. Confirm live multipliers in Status / MOTD.',
+      'Live schedule and multipliers now tracked on Pirate Shop Power Hours. 28 Nov Golden Week windows ran at 15× Gold / 10× vehicles / 1.5× Access; final Treasure Hours before the 5 Dec Out of Time event get season-high boosts (details next week).',
     category: 'season',
     status: 'watching',
     date: '2026-11-02',
@@ -2725,24 +4190,28 @@ Live catalog: [sprites](/sprites)
     tags: ['fortnite treasure hours', 'fortune sprites', 'power hour'],
     content: `
 ## What are Treasure Hours?
-Epic’s live weekend-style boost windows (Fortune Sprites plus Treasure Hunt prize multipliers). They are not the same as the rarer Pirate Shop Power Hours 2.0× Access windows — those live on [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours).
+Epic’s live weekend-style boost windows (Fortune Sprites plus Treasure Hunt prize multipliers). Live clocks, Golden Week **15×** Gold windows, and the **5 Dec** finale boost note all live on **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)** — keep that page as the schedule source of truth.
+
+## Update — 28–29 November
+
+**28 Nov** Golden Week Treasure Hours ran (including a window around **19:00 UK** after a login-queue outage, then a second window after the **00:00 UK** shop reset) at **Gold skins 15×**, **vehicles & decals 10×**, **Pirate Shop Access 1.5×**. Epic says the **final Treasure Hours** before the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** event on **5 December** will have the season’s **highest** boosts — exact multipliers **next week**.
 
 ## 14 November 2026 (shipped)
 
 The **14 Nov** windows ran. Reports said the first UK evening window was **extended to 7–11pm UK**, with in-game multipliers around **Pirate Shop Access 1.5×** and **Weekly Gold Outfit 7.5×** — always trust Status / MOTD for the live numbers.
 
-## What’s next (leaked)
+## Earlier leaked slots (21–22 Nov)
 
 | Window (UK) | Notes |
 | --- | --- |
-| Sat **21 Nov**, 7:00–9:00pm | Leaked |
-| Sun **22 Nov**, 2:00–4:00am | Leaked |
+| Sat **21 Nov**, 7:00–9:00pm | Past |
+| Sun **22 Nov**, 2:00–4:00am | Past |
 
-Leaked multipliers for those slots: **Gold Outfit 7.5×**, **Pirate Shop Access 1.5×**, **Vehicle & Decal 10×**.
+Leaked multipliers for those slots were **Gold Outfit 7.5×**, **Pirate Shop Access 1.5×**, **Vehicle & Decal 10×**.
 
-Links: [Pirate Shop odds](/leaks/pirate-shop-odds) · [Pirate Shop Access guide](/guides/how-to/how-to-get-pirate-shop-access-fortnite).
+Links: [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours) · [Pirate Shop odds](/leaks/pirate-shop-odds) · [Pirate Shop Access guide](/guides/how-to/how-to-get-pirate-shop-access-fortnite).
 
-**Updated:** 15 November 2026.
+**Updated:** 29 November 2026.
 `,
   },
 ]

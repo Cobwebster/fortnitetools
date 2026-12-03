@@ -99,9 +99,56 @@ export function LeaksIndex({ page }: { page: number }) {
             {page > 1 ? <span className="text-primary"> · Page {page}</span> : null}
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
-            {page > 1
-              ? `Page ${page} of ${paged.totalPages} — more Fortnite leak write-ups. Showing ${from}–${to} of ${paged.total}.`
-              : 'Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut. Each page links out to live tools once something ships.'}
+            {page > 1 ? (
+              `Page ${page} of ${paged.totalPages} — more Fortnite leak write-ups. Showing ${from}–${to} of ${paged.total}.`
+            ) : (
+              <>
+                Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching,
+                Shipped, or Likely cut. Fresh:{' '}
+                <Link
+                  href="/leaks/angry-birds-fortnite-egg-wars"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Angry Birds: Egg Wars
+                </Link>{' '}
+                (UEFN island Dec 16; cosmetics teased),{' '}
+                <Link
+                  href="/leaks/game-of-thrones-fortnite-skins-return"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Game of Thrones return
+                </Link>{' '}
+                (leaked Dec 8 shop),{' '}
+                <Link
+                  href="/leaks/uefn-custom-player-outfits-engagement-payouts"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  UEFN custom skins
+                </Link>{' '}
+                (official Dec 5 / v44.00),{' '}
+                <Link
+                  href="/leaks/fortnite-infinite-season-1"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Fortnite Infinite: Season 1
+                </Link>
+                ,{' '}
+                <Link
+                  href="/leaks/hololive-fubuki-pekora-fortnite-collab"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Hololive Fubuki & Pekora
+                </Link>
+                ,{' '}
+                <Link
+                  href="/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Elf on the Shelf Scout Elf
+                </Link>
+                . Each page links out to live tools once something ships.
+              </>
+            )}
           </p>
           {page > 1 ? (
             <p className="mt-3 text-sm text-muted-foreground">
@@ -123,6 +170,13 @@ export function LeaksIndex({ page }: { page: number }) {
           ) : (
             <p className="mt-3 text-sm text-muted-foreground">
               {paged.total} write-ups · {paged.totalPages} pages ·{' '}
+              <Link
+                href="/leaks/fortnite-community-day-golden-umbrella"
+                className="font-semibold text-primary hover:underline"
+              >
+                Community Day
+              </Link>
+              {' · '}
               <Link href="/news" className="text-primary hover:underline">
                 News
               </Link>
