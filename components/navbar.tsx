@@ -5,7 +5,6 @@ import { useTranslations, useLocale } from 'next-intl'
 import { AuthNavLinks } from '@/components/auth-nav-links'
 import { CreatorCodeChip } from '@/components/creator-code-chip'
 import { LanguageFlagLinks } from '@/components/language-flag-links'
-import { BRAND_ICON } from '@/lib/site-icons'
 import {
   defaultLocale,
   isLocaleSurfaceHref,
@@ -13,26 +12,13 @@ import {
   type AppLocale,
 } from '@/i18n/config'
 
+const NAV_BRAND_SPRITE = '/images/sprites/mini-miku-sprite.webp'
+
 type NavLink = {
   href: string
   label: string
   emphasis?: boolean
-  external?: boolean
   badge?: 'new'
-  icon?: 'x'
-}
-
-function XIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      aria-hidden="true"
-    >
-      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.83L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-    </svg>
-  )
 }
 
 function NewBadge({ compact }: { compact?: boolean }) {
@@ -59,56 +45,26 @@ function NavLinkItem({
   compact?: boolean
 }) {
   const hasBadge = link.badge === 'new'
-  const isIconOnly = link.icon === 'x'
   const className = compact
     ? hasBadge
       ? 'inline-flex items-center gap-1.5 rounded-md border border-primary/35 bg-primary/10 px-2.5 py-1.5 text-xs font-bold text-primary transition-colors hover:bg-primary/15'
-      : isIconOnly
-        ? 'inline-flex items-center justify-center rounded-md px-2 py-1.5 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors'
-        : link.emphasis
-          ? 'inline-flex rounded-md px-2.5 py-1.5 text-xs font-semibold text-primary hover:bg-muted transition-colors'
-          : 'inline-flex rounded-md px-2.5 py-1.5 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-primary transition-colors'
+      : link.emphasis
+        ? 'inline-flex rounded-md px-2.5 py-1.5 text-xs font-semibold text-primary hover:bg-muted transition-colors'
+        : 'inline-flex rounded-md px-2.5 py-1.5 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-primary transition-colors'
     : hasBadge
       ? 'inline-flex items-center gap-1.5 rounded-md border border-primary/40 bg-primary/10 px-2.5 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary/15 hover:border-primary/60'
-      : isIconOnly
-        ? 'inline-flex items-center justify-center rounded-md px-2.5 py-2 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors'
-        : link.emphasis
-          ? 'px-2.5 py-2 text-sm font-semibold text-primary hover:text-primary/80 transition-colors rounded-md hover:bg-muted'
-          : 'px-2.5 py-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors rounded-md hover:bg-muted'
-
-  const content = isIconOnly ? (
-    <XIcon className={compact ? 'h-4 w-4' : 'h-[1.125rem] w-[1.125rem]'} />
-  ) : (
-    <>
-      <span>{link.label}</span>
-      {hasBadge ? <NewBadge compact={compact} /> : null}
-    </>
-  )
-
-  const ariaLabel = isIconOnly
-    ? link.label
-    : hasBadge
-      ? `${link.label} (new)`
-      : undefined
-
-  if (link.external) {
-    return (
-      <a
-        href={link.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={className}
-        aria-label={ariaLabel}
-        title={isIconOnly ? link.label : undefined}
-      >
-        {content}
-      </a>
-    )
-  }
+      : link.emphasis
+        ? 'px-2.5 py-2 text-sm font-semibold text-primary hover:text-primary/80 transition-colors rounded-md hover:bg-muted'
+        : 'px-2.5 py-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors rounded-md hover:bg-muted'
 
   return (
-    <Link href={link.href} className={className} aria-label={ariaLabel}>
-      {content}
+    <Link
+      href={link.href}
+      className={className}
+      aria-label={hasBadge ? `${link.label} (new)` : undefined}
+    >
+      <span>{link.label}</span>
+      {hasBadge ? <NewBadge compact={compact} /> : null}
     </Link>
   )
 }
@@ -152,7 +108,6 @@ export function Navbar() {
     { href: '/free-cosmetics', label: t('freeCosmetics') },
     { href: '/season-countdown', label: t('countdown') },
     { href: '/weapons', label: t('weapons') },
-    { href: 'https://x.com/fortnitetooling', label: t('x'), external: true, icon: 'x' },
   ]
 
   const localePrimary: NavLink[] = [
@@ -170,14 +125,13 @@ export function Navbar() {
     { href: localizeHref(locale, '/tools/zone-timer'), label: t('zone') },
     { href: localizeHref(locale, '/tools/fps-settings'), label: t('fps') },
     { href: localizeHref(locale, '/tools/keybinds'), label: t('keybinds') },
-    { href: 'https://x.com/fortnitetooling', label: t('x'), external: true, icon: 'x' },
   ]
 
-  const primary = (isEnglish ? englishPrimary : localePrimary).filter(
-    (link) => link.external || isLocaleSurfaceHref(locale, link.href)
+  const primary = (isEnglish ? englishPrimary : localePrimary).filter((link) =>
+    isLocaleSurfaceHref(locale, link.href)
   )
   const secondary = (isEnglish ? englishSecondary : localeSecondary).filter(
-    (link) => link.external || isLocaleSurfaceHref(locale, link.href)
+    (link) => isLocaleSurfaceHref(locale, link.href)
   )
 
   // Only the primary bar is sticky. Creator strip + secondary links scroll away so
@@ -192,20 +146,33 @@ export function Navbar() {
         className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-sm"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <nav className="flex h-14 items-center justify-between gap-3 sm:h-16" aria-label={t('mainNav')}>
-            <Link href={homeHref} className="flex items-center gap-2 shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={BRAND_ICON}
-                alt="FortniteTools"
-                className="h-9 w-9 object-contain drop-shadow-sm sm:h-10 sm:w-10"
-              />
-              <span className="font-display text-lg font-bold uppercase tracking-wider text-foreground sm:text-xl">
+          <nav className="flex h-14 items-stretch justify-between gap-3 sm:h-16" aria-label={t('mainNav')}>
+            <Link href={homeHref} className="flex shrink-0 items-end gap-3">
+              {/* Big static Mini Miku — body cropped; bottom edge flush to the divider peek */}
+              <span
+                className="relative block h-[2.85rem] w-[4.75rem] shrink-0 overflow-hidden sm:h-[3.25rem] sm:w-[5.5rem]"
+                aria-hidden="true"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={NAV_BRAND_SPRITE}
+                  alt=""
+                  width={120}
+                  height={120}
+                  decoding="async"
+                  className="absolute left-1/2 top-0 h-[5.5rem] w-[5.5rem] max-w-none -translate-x-1/2 object-contain object-top drop-shadow-md sm:h-28 sm:w-28"
+                />
+              </span>
+              <span className="sr-only">FortniteTools</span>
+              <span
+                className="font-display flex items-center self-center text-lg font-bold uppercase tracking-wider text-foreground sm:text-xl"
+                aria-hidden="true"
+              >
                 Fortnite<span className="text-primary">Tools</span>
               </span>
             </Link>
 
-            <ul className="hidden md:flex items-center gap-0.5 lg:gap-1" role="list">
+            <ul className="hidden items-center gap-0.5 self-center md:flex lg:gap-1" role="list">
               {primary.map((link) => (
                 <li key={link.href}>
                   <NavLinkItem link={link} />
@@ -213,7 +180,7 @@ export function Navbar() {
               ))}
             </ul>
 
-            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <div className="flex shrink-0 items-center gap-2 self-center sm:gap-3">
               <LanguageFlagLinks className="hidden md:flex" />
               <div className="hidden md:block">
                 <AuthNavLinks />

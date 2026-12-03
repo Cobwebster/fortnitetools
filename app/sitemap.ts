@@ -12,6 +12,7 @@ import { lockersPageHref, lockersTotalPages } from '@/lib/lockers-pagination'
 import { sitemapVideo } from '@/lib/guide-video'
 import { SPRITES, SPRITES_CAPTURED_AT } from '@/lib/sprites'
 import { leaks } from '@/lib/leaks'
+import { leaksPageHref, leaksTotalPages } from '@/lib/leaks-pagination'
 
 const FLAGSHIP = new Set([
   '/fortnite-map',
@@ -243,6 +244,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   )
 
+  const leakPageRoutes: MetadataRoute.Sitemap = Array.from(
+    { length: Math.max(0, leaksTotalPages() - 1) },
+    (_, i) => ({
+      url: `${base}${leaksPageHref(i + 2)}`,
+      lastModified: hubModified,
+      changeFrequency: 'daily' as const,
+      priority: 0.55,
+    })
+  )
+
   const publicLockers = await listPublicLockers().catch(() => [])
   const lockerPageRoutes: MetadataRoute.Sitemap = Array.from(
     { length: Math.max(0, lockersTotalPages(publicLockers.length) - 1) },
@@ -292,6 +303,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...localeRoutes,
     ...categoryRoutes,
     ...guidePageRoutes,
+    ...leakPageRoutes,
     ...lockerPageRoutes,
     ...postRoutes,
     ...weaponRoutes,

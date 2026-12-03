@@ -201,7 +201,9 @@ export async function listPublicLockers(
     throw error
   }
 
-  return cardsFromRows(data || [])
+  return cardsFromRows(data || []).filter(
+    (card) => !isOffensiveLockerName(card.displayName) && !isOffensiveLockerName(card.slug)
+  )
 }
 
 async function listPublicLockersFallback(
@@ -247,5 +249,7 @@ async function listPublicLockersFallback(
       updated_at: String(row.updated_at),
       locker_items: byUser.get(String(row.user_id)) || [],
     }))
+  ).filter(
+    (card) => !isOffensiveLockerName(card.displayName) && !isOffensiveLockerName(card.slug)
   )
 }
