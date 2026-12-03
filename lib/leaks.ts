@@ -59,6 +59,251 @@ export const LEAK_STATUS_LABEL: Record<LeakStatus, string> = {
 
 export const leaks: LeakPost[] = [
   {
+    slug: 'angry-birds-fortnite-egg-wars',
+    title:
+      'Angry Birds x Fortnite (Dec 16): Egg Wars UEFN Map & Cosmetics — What We Know',
+    excerpt:
+      'Official (3 Dec): Angry Birds: Egg Wars — Rovio’s first UEFN game, with Team Unite — launches in Fortnite on 16 Dec 2026 (4 teams of 3). Cosmetics teased/leaked for ~16 Dec; prices not announced. Timed ahead of The Angry Birds Movie 3 (23 Dec).',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-03',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'angry birds fortnite',
+      'angry birds egg wars fortnite',
+      'angry birds fortnite collab',
+      'angry birds fortnite release date',
+      'angry birds fortnite skins',
+      'uefn angry birds',
+      'angry birds fortnite december 2026',
+      'egg wars fortnite',
+      'rovio fortnite',
+    ],
+    content: `
+## What Rovio announced
+
+On **3 December 2026**, **Rovio** officially announced that **Angry Birds: Egg Wars** — the franchise’s first game built with **UEFN** (Unreal Editor for Fortnite) — launches inside Fortnite on **16 December 2026**. Coverage from [PocketGamer.biz](https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/) and Angry Birds’ official social posts confirm the date. Development is with **Team Unite**.
+
+That island date is **confirmed**. Separately, a **leaked / teased** trailer also points to **Angry Birds cosmetics** in the Item Shop around **16 December**. Specific outfits, items, and prices are **not announced** — frame shop cosmetics as **expected / leaked**, not as an Epic shop post.
+
+## Release date and price
+
+| Piece | Status |
+| --- | --- |
+| **Angry Birds: Egg Wars** (UEFN island) | **Official** — **16 December 2026** |
+| Angry Birds Item Shop cosmetics | **Leaked / teased** around **16 Dec** — tiles **not announced** |
+| Prices | Cosmetics: **not announced**. UEFN islands are free to play |
+
+## How Egg Wars plays
+
+Official framing: **12 players** in **four teams of three**. Teams protect their eggs, attack rival bases, and defend against **pig** attacks, using **birds with unique abilities**. Full ability names and loadouts are **not detailed** beyond that until the island ships or Rovio / Epic publish a kit list.
+
+## Cosmetics (leaked / expected)
+
+A trailer tied to the announcement window **teases Angry Birds cosmetics** for around **16 December**. Still **not** public: outfit names or styles, back blings / pickaxes / wraps / emotes, bundle composition, or V-Buck prices. Islands are free to enter; cosmetics would cost **V-Bucks** if they appear. Watch **[upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the [Item Shop tracker](/tools/item-shop).
+
+## Why now — movie and multi-platform push
+
+Egg Wars is part of Rovio’s wider push ahead of ***The Angry Birds Movie 3*** (theatres **23 December 2026**). The same window includes **Angry Birds Tower Defense** on Roblox (the franchise’s first tower-defence game), **Angry Birds: Once Upon a Slingshot** on **Nex Playground**, an **Imagine Island** event (**3 December 2026 – 4 January 2027**), and new mobile titles **Angry Birds Match** and **Angry Birds Smash** (Smash by **Cypher Games** under licence).
+
+Rovio frames the franchise as **17 years** old, with **5 billion+** mobile downloads and roughly **13.8 billion** hours played. Fortnite’s Egg Wars drop sits days before the film and near the leaked **[Winterfest 2026](/leaks/fortnite-winterfest-2026-dates)** start (**17 December**) — a crowded holiday calendar, not Winterfest itself.
+
+## Confirmed vs leaked
+
+**Confirmed (Rovio / PocketGamer, 3 Dec 2026):** Egg Wars on **16 December 2026**; UEFN; Team Unite; four teams of three; egg defence / rival bases / pig attacks; birds with unique abilities.
+
+**Leaked / teased:** Angry Birds Item Shop cosmetics around **16 Dec**.
+
+**Not announced:** Cosmetic names, prices, bundles, or leave dates.
+
+## Quick FAQ
+
+**When does Angry Birds come to Fortnite?**
+**Egg Wars** launches **16 December 2026** (official). Cosmetics are **leaked / teased** for around the same date.
+
+**Is Egg Wars free?**
+**Yes for the island.** Cosmetics would cost V-Bucks if they ship — prices **not announced**.
+
+**Are there Angry Birds skins?**
+**Teased / leaked** for around **16 Dec**, not officially named or priced.
+
+**How many players?**
+**12** — **four teams of three**.
+
+**Filed:** 3 December 2026. Status: **Watching** (island date official; shop cosmetics leaked / expected).
+`,
+  },
+  {
+    slug: 'uefn-custom-player-outfits-engagement-payouts',
+    title:
+      'UEFN Custom Skins (Dec 5): Custom Player Outfits & the Engagement Payout Change Explained',
+    excerpt:
+      'Official: from 5 Dec 2026 (v44.00), UEFN creators can publish custom player outfits via Unreal Canvas / imports. New islands that permanently replace outfits (published on/after 2 Dec) lose Engagement Payouts; pre–2 Dec islands get grace until 31 Mar 2027. Prop-hunt-style temporary swaps stay eligible. Design Mode also lands 5 Dec.',
+    category: 'gameplay',
+    status: 'watching',
+    date: '2026-12-03',
+    confirmedDate: '2026-12-05',
+    readTime: 6,
+    featured: true,
+    tags: [
+      'uefn custom skins',
+      'uefn custom player outfits',
+      'fortnite uefn engagement payouts',
+      'custom outfits uefn december 2026',
+      'uefn canvas custom character',
+      'fortnite creative design mode',
+      'uefn developer rule 1.23',
+      'fortnite custom skins island payouts',
+      'uefn prop hunt custom outfits',
+    ],
+    content: `
+## What Epic announced
+
+Epic’s post **[Custom player character outfits are coming to UEFN](https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn)** confirms that from **5 December 2026** with **v44.00**, UEFN creators can replace the player character’s outfit with a **custom outfit** that is **production-ready and publishable**. This is **official** creator tooling on the same day as **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — not a Battle Royale shop drop.
+
+## What creators can do
+
+Creators can **replace** the player outfit with a custom one; **create** outfits in **Unreal Canvas** from a **text prompt** or **reference images** (generates a mesh fitted to the Fortnite skeleton — **no modelling or rigging**); use included models such as **Nano Banana 2** (images) and **Tripo3D** (3D meshes) with a **monthly generation allowance**, or bring **your own API keys**; generate **environment assets** in Canvas; **import** a skeletal mesh skinned to the Fortnite skeleton and set it up with **Verse**; and tune **walking, sprinting, jumping, gliding**, and related movement via **Verse** or the **character prefab**.
+
+## Engagement Payouts — the change
+
+**Engagement Payouts** share Item Shop revenue with island developers. Islands that keep using players’ **equipped cosmetics** still earn.
+
+- **New islands published on or after 2 December 2026** that **permanently replace** the player’s Outfit with a custom one are **not eligible**
+- Islands **published before 2 December** that already do this get a **grace period until 31 March 2027**
+- **Increasing** custom outfit use or availability voids the grace period
+- Those islands can still monetise via **in-island transactions**
+
+**Exception:** a **temporary** replacement applied by a **defined rule** to every player in the **same role** (for example **prop hunt** or **infection**) needs **no disclosure** and **stays eligible**.
+
+## Developer Rule 1.23
+
+On **5 December**, Epic adds **Developer Rule 1.23 Custom Outfits**: you may replace equipped Outfits with custom ones if you do **not** re-create existing Fortnite Outfits and do **not** sell them as in-island transactions (rule **4.4.6**). You **must disclose** custom Outfit use before publishing.
+
+Epic calls this a **first step**. Future payouts may factor which Fortnite cosmetics an island supports (**Cars**, **Emotes**, **Jam Tracks**, and more).
+
+## Same-day creator tools and Design Mode
+
+Also around this update: ready-made **store** and **pass** templates on **Fab** (**5 Dec**); **Monetization Benchmarks** (conversion rate, ARPDAU, ARPPU) added to the Creator Portal last month; **2027** plans for multi-module IIT support across a creator’s islands and **A/B testing**; livestream **“Jumpstarting IIT with Shop and Pass Templates in UEFN”** on **@FortniteCreate** YouTube — **7 December**, **2:00 PM ET** (**19:00 UK**).
+
+Some creators have publicly complained that the payout change hurts games built around custom characters — note that neutrally; this page does not quote individuals.
+
+The same **5 December / v44.00** update also brings **Design Mode**, a new in-game editing interface for **Fortnite Creative** on **PC, console, and mobile**. Epic: **“a new way to build your island.”** Detailed controls are **not yet** published.
+
+## Price
+
+No player-facing V-Buck “custom skin” shop product. This is creator tooling — generation allowances, API keys, Fab templates, and in-island monetisation are the cost surfaces.
+
+## Quick FAQ
+
+**When do custom skins come to UEFN?**
+**5 December 2026** with **v44.00** (official).
+
+**Do custom skin maps get Engagement Payouts?**
+Permanent custom outfits on islands published **on or after 2 Dec 2026**: **no**. Pre–2 Dec islands: grace period until **31 March 2027** (voided if custom use increases). Temporary role-based replacements stay eligible.
+
+**What about prop hunt?**
+Temporary same-role replacements need **no disclosure** and **remain eligible**.
+
+**Can players buy custom skins in islands?**
+Creators **may not** sell custom outfits as in-island transactions. Disclose custom Outfit use before publishing; do not recreate existing Fortnite Outfits.
+
+**Filed:** 3 December 2026. Status: **Watching** (official; ships with v44.00 on 5 Dec).
+`,
+  },
+  {
+    slug: 'game-of-thrones-fortnite-skins-return',
+    title:
+      'Game of Thrones Fortnite Skins Return Dec 8: Daenerys, Jon Snow & Night King Prices',
+    excerpt:
+      'Leaked weekly shop schedule: Game of Thrones returns 8 Dec 2026 (00:00 UTC Tuesday shop). Not officially confirmed. Original Ice and Fire launch prices (Mar 2026): Daenerys/Jon 1,800, Night King 1,500, full bundle 4,000. Same leak week: Elf 5 Dec, Fubuki & Pekora 6 Dec, Chill Vibez 7 Dec.',
+    category: 'shop',
+    status: 'active',
+    date: '2026-12-03',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'game of thrones fortnite',
+      'game of thrones fortnite return',
+      'daenerys fortnite',
+      'jon snow fortnite',
+      'night king fortnite',
+      'ice and fire fortnite bundle',
+      'claim the throne fortnite',
+      'game of thrones fortnite shop december',
+      'fortnite item shop december 8',
+    ],
+    content: `
+## What the leaked shop schedule says
+
+A **leaked weekly Item Shop schedule** lists **Game of Thrones** returning on **8 December 2026**. That is the **Tuesday** shop — resets at **00:00 UTC** (midnight UK), so the “Dec 8” shop goes live at **00:00 UTC on 8 December**.
+
+The return is **not officially confirmed**. Exact returning items are also **not confirmed** from the schedule alone — verify tiles on the [Item Shop tracker](/tools/item-shop) after reset. Full calendar: **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)**.
+
+## Original Ice and Fire release
+
+The first **Game of Thrones × Fortnite** collab arrived on **20 March 2026** in **Chapter 7 Season 2** as the **Ice and Fire** set, and stayed until **30 March 2026**.
+
+### Launch prices (were)
+
+These were the **launch** prices. Returns usually keep the same price, but that is **not guaranteed**:
+
+| Item | Launch price |
+| --- | --- |
+| **Daenerys Targaryen** (with **Dragon’s Eggs** back bling, **Dragonglass Blade** pickaxe) | **1,800** |
+| **Jon Snow** (with **House Stark Shield** back bling, **Longclaw** pickaxe) | **1,800** |
+| **Night King** outfit | **1,500** |
+| **Dragon’s Eggs** back bling | **300** |
+| **Dragonglass Blade** pickaxe | **500** |
+| **House Stark Shield** back bling | **300** |
+| **Night King’s Falx** back bling (with **Night King’s Falx** pickaxe) | **800** |
+| **Drogon** glider | **1,200** |
+| **Mother of Dragons** emote | **400** |
+| **Claim the Throne** emote (Game of Thrones theme by **Ramin Djawadi**) | **500** |
+| **Ice and Fire Bundle** (all **12** items) | **4,000** (vs **7,200** separately) |
+
+## Same leaked week (5–8 Dec)
+
+| Shop day (00:00 UTC) | What’s listed |
+| --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** — sold as **Sidekicks** |
+| **6 Dec** | **[Hololive — Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** |
+| **7 Dec** | **Chill Vibez Pack** after ~**1,000** days |
+| **8 Dec** | **Game of Thrones** return |
+
+**Chill Vibez Pack** was a **Chapter 5 Season 1** starter pack with **Reverie**, **Dreamzy Handbag**, **Reverie’s Dreamstaff**, **Rave Wrap**, and **600** V-Bucks; last sold until **19 March 2024**. Return price: **not announced**.
+
+## Confirmed vs not
+
+**Leaked:** Game of Thrones slot on **8 December 2026** (00:00 UTC).
+
+**Historical:** Ice and Fire launched **20 March 2026**, left **30 March 2026**, at the prices above.
+
+**Not confirmed:** Exact returning SKUs, whether the full 12-item set returns together, return prices, or leave date.
+
+## Claim the Throne
+
+**Claim the Throne** plays the **Game of Thrones** theme by **Ramin Djawadi**. It was part of the original **12**-item set and the **4,000** V-Buck bundle. Whether it returns on **8 Dec** stays **unconfirmed** until tiles appear.
+
+## Quick FAQ
+
+**When is Game of Thrones back in the Fortnite shop?**
+A **leaked** schedule puts it on **8 December 2026** (**00:00 UTC**). **Not** officially confirmed.
+
+**How much is Daenerys?**
+At launch: **1,800** V-Bucks (with Dragon’s Eggs and Dragonglass Blade). Return price usually matches but is **not guaranteed**.
+
+**Is there a bundle?**
+Original **Ice and Fire Bundle**: **4,000** V-Bucks for **12** items. Whether it returns on **8 Dec** is **unconfirmed**.
+
+**Is the Claim the Throne emote coming back?**
+It was in the original set. The leak does not name tiles — likely **if** the full set returns, not locked.
+
+**Filed:** 3 December 2026. Status: **Unconfirmed** (leaked shop date; verify after reset).
+`,
+  },
+  {
     slug: 'fortnite-linux-proton-steam-deck',
     title:
       'Fortnite on Linux Is Out (Beta via Proton) — But Not on Steam Deck: What Epic Said',
@@ -152,7 +397,7 @@ Epic has tested **Bazzite**, **CachyOS**, **Fedora**, **Omarchy**, and **Ubuntu*
     title:
       'Elf on the Shelf x Fortnite (Dec 5): Scout Elf Sidekick, Pickaxe & Emote',
     excerpt:
-      'Official: Lumistella + Epic bring the Scout Elf to Fortnite as a Sidekick on 5 Dec 2026, with Elf-approved variants, a pickaxe and an emote. Price and shop bundle not announced. Same day as Out of Time / Infinite Season 1.',
+      'Official: Scout Elf Sidekick on 5 Dec 2026 (variants, pickaxe, emote). Leaked shop schedule confirms it in the 5 Dec shop sold as Sidekicks. Price still not announced. Same day as Out of Time / Infinite Season 1.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-12-02',
@@ -169,6 +414,10 @@ Epic has tested **Bazzite**, **CachyOS**, **Fedora**, **Omarchy**, and **Ubuntu*
       'lumistella fortnite',
     ],
     content: `
+## Update — 3 December: leaked shop slot
+
+A **leaked weekly Item Shop schedule** confirms **Elf on the Shelf** in the **5 December 2026** shop, sold under **Sidekicks**. That lines up with Lumistella’s official Sidekick framing. Price and exact bundle SKU remain **not announced**. Same leak week also lists Hololive on **6 Dec** and **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** on **8 Dec** — see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)**.
+
 ## What was announced
 
 On **2 December 2026**, **The Lumistella Company** (owner of **The Elf on the Shelf**) announced it is working with **Epic Games** to bring the **Scout Elf** into Fortnite. Coverage from **License Global** and Lumistella’s own Santaverse **“25 days”** blog confirm the crossover is **official**.
@@ -237,15 +486,15 @@ Treat Scout Elf as a **seasonal collab drop on finale / Infinite day**, not as t
 **Is this part of Winterfest?**
 It lands on **5 Dec**, the same day as Out of Time / Infinite. Winterfest is separately leaked for **[17 December](/leaks/fortnite-winterfest-2026-dates)**. Do not conflate the two until Epic ties them together.
 
-**Filed:** 2 December 2026. Status: **Watching**.
+**Filed:** 2 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
 `,
   },
   {
     slug: 'hololive-fubuki-pekora-fortnite-collab',
     title:
-      'Hololive x Fortnite: Shirakami Fubuki & Usada Pekora Collab Teased — What We Know',
+      'Hololive x Fortnite (Dec 6): Shirakami Fubuki & Usada Pekora Skins — What We Know',
     excerpt:
-      '2 Dec 2026: Fubuki and Pekora posted matching #Fortnite #PR silhouette teasers (fox tail / rabbit ears). Would be the 4th and 5th VTubers after Kizuna AI, Suisei and Ironmouse. Date, skins and prices not announced; Festival “Say! Fanfare!” mix unconfirmed.',
+      'Leaked shop schedule: Shirakami Fubuki & Usada Pekora in the Item Shop on 6 Dec 2026 (Sunday shop, 00:00 UTC). Matching 2 Dec #Fortnite #PR silhouette teasers still stand. Prices not announced; would be the 4th and 5th VTubers after Kizuna AI, Suisei and Ironmouse.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-12-02',
@@ -262,11 +511,15 @@ It lands on **5 Dec**, the same day as Out of Time / Infinite. Winterfest is sep
       'fortnite hololive fubuki pekora',
     ],
     content: `
+## Update — 3 December: leaked shop date
+
+A **leaked weekly Item Shop schedule** now puts **Shirakami Fubuki** and **Usada Pekora** in the Item Shop on **6 December 2026** — the **Sunday** shop that goes live at **00:00 UTC**. Prices are still **not announced**. Treat the date as a **leak** until tiles appear; see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the same-week **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** (**8 Dec**).
+
 ## What was teased
 
 On **2 December 2026**, Hololive VTubers **Shirakami Fubuki** and **Usada Pekora** both posted matching **#Fortnite** **#PR** teasers. The posts show **two silhouettes** with a Fortnite logo featuring **rabbit ears** and a **fox tail**, and tell fans to **stay tuned**.
 
-That is a **tease**, not a shop launch. Release date, skins, bundles, and prices are **not announced**.
+That was a **tease**, not a shop launch. Skins, bundles, and prices remain **not announced** — only a **leaked** **6 December** shop slot has been added since.
 
 ## Who are Fubuki and Pekora?
 
@@ -285,7 +538,7 @@ If Fubuki and Pekora ship, they would be the **4th and 5th** VTubers in Fortnite
 | 1 | **Kizuna AI** | January | Earlier Icon-style VTuber drop |
 | 2 | **Hoshimachi Suisei** (Hololive) | March | Icon Series skin; Jam Tracks **“BIBBIDIBA”** and **“Stellar Stellar”** |
 | 3 | **Ironmouse** | September | Returned in the **[1 Dec shop](/leaks/upcoming-item-shop-leaks)** |
-| 4–5 | **Fubuki & Pekora** (teased) | **Not announced** | Matching 2 Dec teasers |
+| 4–5 | **Fubuki & Pekora** (teased) | **Leaked 6 Dec 2026** shop | Matching 2 Dec teasers; prices **not announced** |
 
 Suisei’s Hololive crossover is the closest precedent for another Hololive drop: Icon Series packaging plus Festival / Jam Track extras. Nothing in the Fubuki / Pekora teasers confirms the same bundle shape.
 
@@ -298,7 +551,7 @@ A day before the teasers, a dataminer posted what was said to be a **Fortnite Fe
 | Detail | Status |
 | --- | --- |
 | Teaser date | **2 December 2026** (official Hololive / talent posts) |
-| Shop / Battle Pass day | **Not announced** |
+| Shop day (leaked) | **6 December 2026** (Sunday shop, live **00:00 UTC**) — **not** officially confirmed |
 | Outfit names / styles | **Not announced** |
 | Bundle composition | **Not announced** |
 | V-Buck prices | **Not announced** |
@@ -320,12 +573,12 @@ Do not buy V-Bucks solely on silhouette art. Watch Hololive channels and the [It
 **Shirakami Fubuki** and **Usada Pekora**, based on the fox-tail / rabbit-ear logo flourishes and the accounts that posted.
 
 **When do the skins release?**
-**Not announced.**
+A **leaked** shop schedule says **6 December 2026** (**00:00 UTC**). **Not** officially confirmed.
 
 **How much will they cost?**
 **Not announced.** Prior VTuber rows (for example Ironmouse’s return) have been paid Item Shop sets — that does not lock a price here.
 
-**Filed:** 2 December 2026. Status: **Watching**.
+**Filed:** 2 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -424,7 +677,7 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
     title:
       'Avengers: Doomsday x Fortnite: Doctor Doom, Thor, Cyclops, Gambit Cards & LEGO Odyssey',
     excerpt:
-      'Avengers: Doomsday x Fortnite so far: new Doctor Doom skin, leaked/teased Thor and Cyclops, Gambit’s Playing Cards teased by Epic for Infinite (Gambit skin unconfirmed), plus Doctor Doom & Avengers in LEGO Odyssey: DOOMED from 5 Dec.',
+      'Avengers: Doomsday x Fortnite: Doctor Doom, leaked/teased Thor & Cyclops, Gambit’s Playing Cards for Infinite (Gambit skin unconfirmed), LEGO Odyssey: DOOMED from 5 Dec. Fresh: Cyclops officially teased as a Mythic for Fortnite Infinite (“Seeing Red - Careful where you look”); mechanics not revealed.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-12-02',
@@ -445,6 +698,10 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
       'avengers doomsday fortnite thor cyclops',
     ],
     content: `
+## Update — 3 December: Cyclops Mythic tease
+
+Cyclops is now **officially teased** as a **Mythic** item for **[Fortnite Infinite](/leaks/fortnite-infinite-season-1)** with the line **“Seeing Red - Careful where you look.”** Exact Mythic **mechanics are not revealed**. Treat this as an Infinite-season Marvel tease, separate from the LEGO Odyssey key-art Cyclops until Epic posts kit details.
+
 ## Update — 2 December: BR / Infinite Marvel track
 
 **Avengers: Doomsday × Fortnite** coverage so far spans more than LEGO:
@@ -500,7 +757,7 @@ The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key a
 **Is DOOMED the next LEGO Pass?**
 **Unknown.** Soaring Skies ends **5 December** (Crew perk); DOOMED launches the same day. Treat any “next pass” claim as **unconfirmed**.
 
-**Filed:** 1 December 2026. **Updated:** 2 December 2026. Status: **Watching**.
+**Filed:** 1 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -508,7 +765,7 @@ The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key a
     title:
       'Fortnite Infinite Season 1 (Dec 5): Locker Carryover, Teasers, Hope Pickaxe & Marvel',
     excerpt:
-      'Official: Fortnite Infinite Season 1 launches 5 Dec after Out of Time — your entire Locker carries over. New 1–2 Dec teasers (map HD, “Light the way,” Warden Ambush code 4C3-0F5-P4D, wall-climb, Gambit cards, FP gameplay). Free Hope Pickaxe login reward through 4 Dec 11:59 PM ET.',
+      'Official: Fortnite Infinite Season 1 launches 5 Dec after Out of Time — Locker carries over. Fresh 2–3 Dec teasers: Octo-Arms (“The Upper Hand”), more map looks + Jonesy statue, code 0PT-CBL-457 “NaNa Fight,” Cyclops Mythic “Seeing Red,” leaked login screen. Same day: Design Mode + UEFN custom outfits (v44.00). Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
     category: 'chapter',
     status: 'watching',
     date: '2026-11-30',
@@ -535,8 +792,25 @@ The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key a
       'fortnite hope pickaxe free',
       'warden ambush fortnite',
       '4c3-0f5-p4d fortnite',
+      'octo-arms fortnite',
+      'cyclops mythic fortnite',
+      '0pt-cbl-457 fortnite',
+      'uefn custom outfits infinite',
     ],
     content: `
+## Update — 2–3 December 2026
+
+New teasers across **2–3 December**:
+
+- **Octo-Arms** item teaser — **“The Upper Hand - Make that two”** — shown climbing the map’s walls
+- More **close looks** at the **Infinite map** (several new map teasers on **3 December**)
+- A **Jonesy statue** spotted on the Infinite map
+- Teaser with code **0PT-CBL-457** and the line **“NaNa Fight - Why does this place have a banana man in tactical gear?”** — suggests a tactical **Peely-style** banana character (**teased / speculation**, not a named Battle Pass row)
+- Marvel **Cyclops Mythic** teaser — **“Seeing Red - Careful where you look”** — with an HD look (exact mechanics **not revealed**; also noted on the **[Avengers: Doomsday page](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**)
+- An **unreleased login screen** leaked in HD
+
+**Same 5 December / v44.00 stack:** **Creative Design Mode** and **[UEFN custom player outfits + Engagement Payout changes](/leaks/uefn-custom-player-outfits-engagement-payouts)** arrive with Infinite launch day. Custom outfits are creator tooling, not BR shop skins.
+
 ## Update — 1–2 December 2026
 
 **Locker carryover (official):** Epic confirmed that **your entire Locker** — **all outfits, emotes, and everything you already own** — **carries over** into **Fortnite Infinite** on **5 December**. Nothing you already unlocked is wiped for the Infinite launch.
@@ -639,7 +913,7 @@ A previously leaked **Season 2** start of **4 March 2027** still appears on the 
 
 ## What is confirmed vs not
 
-**Confirmed (Epic / official teasers, 30 Nov–2 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; **entire Locker carries over**; map key art + newer HD / wall teasers; Marvel credited (including Gambit Playing Cards tease); daily portal codes at **14:00 UK**; **1ST-P3R-50N** / HD first-person teasers; **4C3-0F5-P4D** Warden Ambush skins tease; all Treasure Hunters Sprites → Strongbox Back Bling on launch day; free **Hope Pickaxe** login reward through **4 Dec 11:59 PM ET**; teaser cadence (~20 pieces; timed clips + some codes).
+**Confirmed / official teasers (30 Nov–3 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; **entire Locker carries over**; map key art + newer HD / wall teasers; Marvel credited (including Gambit Playing Cards tease); daily portal codes at **14:00 UK**; **1ST-P3R-50N** / HD first-person teasers; **4C3-0F5-P4D** Warden Ambush skins tease; all Treasure Hunters Sprites → Strongbox Back Bling on launch day; free **Hope Pickaxe** login reward through **4 Dec 11:59 PM ET**; teaser cadence (~20 pieces; timed clips + some codes).
 
 **Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; whether first-person is a BR camera toggle or a separate playlist; whether the leaked **4 Mar 2027** Season 2 date still holds.
 
@@ -669,14 +943,14 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
 **Is first-person coming to Infinite?**
 **Officially teased** via the **1ST-P3R-50N** portal code and a short Epic gameplay clip on **1 December** — still **not** shipped, and the BR toggle vs separate playlist question is open. Details: **[First-person page](/leaks/fortnite-first-person-mode-battle-royale-leak)**.
 
-**Filed:** 30 November 2026. **Updated:** 2 December 2026. Status: **Watching**.
+**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching**.
 `,
   },
   {
     slug: 'fortnite-drake-captain-x',
     title: 'Is Drake Captain X in Fortnite? Toronto Billboard & What We Know',
     excerpt:
-      'A Toronto Out of Time billboard (spotted overnight 29/30 Nov) shows a watch matching Drake’s Iceman-era custom Daytona, with Dec 05 · 1:20 PM EST. Epic has not named Captain X. Doors 1:20 PM ET / event 2:00 PM ET on 5 Dec. No Drake Icon Series outfit in files.',
+      'Toronto Out of Time billboard watch still the leading Drake theory. Fresh: on 2 Dec Captain X gave Lacy (and StableRonaldo) Drake’s red Hotline Bling Moncler puffer on stream — read as a Hotline Bling-style skin tease. Epic has not named Captain X. Reveal 5 Dec · 2:00 PM ET.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-11-30',
@@ -698,6 +972,10 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
       'solid gold captain x',
     ],
     content: `
+## Update — 2–3 December: Hotline Bling jacket tease
+
+On **2 December 2026**, Captain X appeared on streamer **Lacy’s** stream and gave **Lacy** (and **StableRonaldo**) the **red Moncler puffer jacket** Drake wore in the **“Hotline Bling”** music video. Community coverage is reading that as a tease that a **Hotline Bling-style Drake skin** may also be coming. That is still a **tease / theory** — **Epic has not officially confirmed** Captain X is Drake, and there is still **no** Drake Icon Series outfit named in official materials.
+
 ## Update — 2 December: more city billboards + London bus
 
 More **Captain X** billboards have been reported in cities that match Drake’s timestamp-song titles:
@@ -825,7 +1103,7 @@ Attendees get **one random** unowned Gold Captain from Epic’s season pool (whi
 - Community reports of the Toronto Out of Time billboard (described in our own words; overnight **29/30 Nov 2026**)
 - Cross-links: [Out of Time / Captain X event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
 
-**Filed:** 30 November 2026. **Updated:** 2 December 2026. Status: **Watching** (billboard teaser real; identity **unconfirmed**).
+**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching** (billboard + Hotline Bling jacket tease; identity **unconfirmed**).
 `,
   },
   {
@@ -3144,12 +3422,12 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — 1–2 Dec Returns, Hope Pickaxe, Ember & Blade',
+      'Upcoming Fortnite Item Shop Leaks — Dec 5–8 Schedule, Suisei Return & Angry Birds',
     excerpt:
-      '1 Dec shop returns: Olivia Rodrigo, PAC-MAN, Messi, NickEh30 (plus earlier Ironmouse / Ninja / Ali-A notes). Free Hope Pickaxe login until 4 Dec 11:59 PM ET. Ember & Blade “Shadow of Ariella” is an EGS pre-order bonus (pre-order by 7 Jan 2027; shop sale when EA launches 8 Jan 2027). Watching: Elf on the Shelf, Hololive, Santa Peter.',
+      'Leaked week: 5 Dec Elf on the Shelf (Sidekicks), 6 Dec Fubuki & Pekora, 7 Dec Chill Vibez Pack (~1,000 days), 8 Dec Game of Thrones. 2 Dec night shop: Suisei return, new ICON emote, ICON refresh, Agata. CORTIS “RED RED” emote 3 Dec. Angry Birds cosmetics leaked for 16 Dec. Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
     category: 'shop',
     status: 'watching',
-    date: '2026-12-02',
+    date: '2026-12-03',
     readTime: 7,
     featured: true,
     image: '/images/guides/kiriko-featured.webp',
@@ -3209,8 +3487,44 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'elf on the shelf fortnite',
       'hololive fortnite',
       'santa peter griffin fortnite',
+      'game of thrones fortnite',
+      'angry birds fortnite',
+      'chill vibez pack fortnite',
+      'hoshimachi suisei fortnite',
+      'cortis red red fortnite',
+      'agata fortnite',
     ],
     content: `
+## Update — 3 December
+
+### 2 December night shop
+
+The **2 December 2026** night shop rotation included:
+
+- **Hoshimachi Suisei** returned
+- A **new ICON emote**
+- **ICON emotes** refresh
+- **Agata** returned
+
+Confirm tiles on the [Item Shop tracker](/tools/item-shop).
+
+### 3 December — CORTIS
+
+The **CORTIS “RED RED”** emote released on **3 December 2026**.
+
+### Leaked weekly schedule (5–8 Dec)
+
+| Shop day (00:00 UTC) | What’s listed | Page |
+| --- | --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** (Sidekicks) | Scout Elf |
+| **6 Dec** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | Hololive |
+| **7 Dec** | **Chill Vibez Pack** (return after ~**1,000** days; Chapter 5 Season 1 starter with Reverie + 600 V-Bucks; last sold until **19 Mar 2024**; return price **not announced**) | This page |
+| **8 Dec** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | Ice and Fire return |
+
+### Looking further — 16 Dec
+
+**[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** cosmetics are **leaked / teased** for around **16 December 2026**, alongside the official **Egg Wars** UEFN island launch the same day. Cosmetic prices **not announced**.
+
 ## Update — 2 December
 
 ### 1 December shop returns (additional)
@@ -3234,8 +3548,10 @@ A free **Hope Pickaxe** is available to everyone who **logs in** until **4 Decem
 
 ### Watching next (new pages)
 
-- **[Elf on the Shelf — Scout Elf Sidekick](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** — **5 December** (official; price not announced)
-- **[Hololive — Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** — teased **2 December**; date / prices not announced
+- **[Elf on the Shelf — Scout Elf Sidekick](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** — **5 December** (official + leaked Sidekicks shop slot; price not announced)
+- **[Hololive — Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** — leaked shop **6 December**; prices not announced
+- **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** — leaked **8 December**
+- **[Angry Birds: Egg Wars](/leaks/angry-birds-fortnite-egg-wars)** — island **16 December** (official); cosmetics leaked ~same day
 - **[Santa Peter Griffin / Family Guy](/leaks/santa-peter-griffin-fortnite-skin-family-guy)** — Santa-themed Family Guy outfit teased; Winterfest timing expected
 
 ## Update — 1 December shop
@@ -3406,7 +3722,14 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **29 Nov (00:00 UK)** | **Scott Pilgrim** / Ramona · Kitsune Cuties · more WWE · ICON emotes · Catrin Glitch | **Landed** · [Scott page](/leaks/scott-pilgrim-fortnite-collab-leak) |
 | **30 Nov (00:00 UK)** | **Black Clover** return · **Oathbound Lexa** · **Platinum Lady Gaga** | **Landed** |
 | **1 Dec (00:00 UK)** | **Ironmouse** return (through **5 Dec** reset) · **Ninja** & **Ali-A** · ICON emotes | **Landed** |
-| **5 Dec** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** finale / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** · **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** | Event **2 PM ET** · free Gold Captain for attendees · not a shop tile |
+| **2 Dec (night shop)** | **Hoshimachi Suisei** return · new **ICON** emote · ICON refresh · **Agata** | **Landed** (night shop) |
+| **3 Dec** | **CORTIS “RED RED”** emote | **Landed** |
+| **5 Dec (shop)** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** Sidekicks | **Leaked** shop slot |
+| **5 Dec (events)** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** · **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** · **[UEFN custom outfits](/leaks/uefn-custom-player-outfits-engagement-payouts)** | Event **2 PM ET** · free Gold Captain for attendees |
+| **6 Dec (shop)** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | **Leaked** |
+| **7 Dec (shop)** | **Chill Vibez Pack** (~1,000 days) | **Leaked**; return price **not announced** |
+| **8 Dec (shop)** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | **Leaked** |
+| **16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** Egg Wars island (official) + cosmetics (leaked) | Island confirmed; cosmetics teased |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
 
 ## Already shipped (recent)
@@ -3433,7 +3756,7 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1).
 
-**Updated:** 1 December 2026.
+**Updated:** 3 December 2026.
 `,
   },
   {

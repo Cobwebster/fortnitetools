@@ -77,27 +77,26 @@ export default function LeaksPage() {
               Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching, Shipped, or Likely cut.
               Fresh:{' '}
               <Link
-                href="/leaks/fortnite-linux-proton-steam-deck"
+                href="/leaks/angry-birds-fortnite-egg-wars"
                 className="font-semibold text-primary hover:underline"
               >
-                Fortnite on Linux
+                Angry Birds: Egg Wars
               </Link>
-              {' '}(beta via Proton / EAC Linux v2 —{' '}
-              <span className="text-foreground">not</span> Steam Deck),{' '}
+              {' '}(UEFN island Dec 16; cosmetics teased),{' '}
               <Link
-                href="/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick"
+                href="/leaks/game-of-thrones-fortnite-skins-return"
                 className="font-semibold text-primary hover:underline"
               >
-                Elf on the Shelf Scout Elf
+                Game of Thrones return
               </Link>
-              {' '}Sidekick on 5 Dec,{' '}
+              {' '}(leaked Dec 8 shop),{' '}
               <Link
-                href="/leaks/pirate-shop-power-hours"
+                href="/leaks/uefn-custom-player-outfits-engagement-payouts"
                 className="font-semibold text-primary hover:underline"
               >
-                5 Dec 20× gold boost
+                UEFN custom skins
               </Link>
-              {' '}(11:20 AM ET / 16:20 UK, 2 hours only),{' '}
+              {' '}(official Dec 5 / v44.00),{' '}
               <Link
                 href="/leaks/fortnite-infinite-season-1"
                 className="font-semibold text-primary hover:underline"
@@ -111,14 +110,14 @@ export default function LeaksPage() {
               >
                 Hololive Fubuki & Pekora
               </Link>
-              {' '}teased,{' '}
+              {' '}(leaked Dec 6 shop),{' '}
               <Link
-                href="/leaks/santa-peter-griffin-fortnite-skin-family-guy"
+                href="/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick"
                 className="font-semibold text-primary hover:underline"
               >
-                Santa Peter Griffin
+                Elf on the Shelf Scout Elf
               </Link>
-              {' '}tease ahead of Winterfest. N.E.K.O. out now; Crew overhaul + Community Day still 5 Dec.
+              {' '}Sidekick on 5 Dec. Crew overhaul + Community Day still 5 Dec.
               Each page links out to live tools once something ships.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">
