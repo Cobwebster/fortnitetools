@@ -106,45 +106,38 @@ export function LeaksIndex({ page }: { page: number }) {
                 Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching,
                 Shipped, or Likely cut. Fresh:{' '}
                 <Link
-                  href="/leaks/angry-birds-fortnite-egg-wars"
+                  href="/leaks/fortnite-drake-captain-x"
                   className="font-semibold text-primary hover:underline"
                 >
-                  Angry Birds: Egg Wars
+                  Drake is Captain X
                 </Link>{' '}
-                (UEFN island Dec 16; cosmetics teased),{' '}
+                (official; concert{' '}
                 <Link
-                  href="/leaks/game-of-thrones-fortnite-skins-return"
+                  href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                   className="font-semibold text-primary hover:underline"
                 >
-                  Game of Thrones return
+                  Out of Time
                 </Link>{' '}
-                (leaked Dec 8 shop),{' '}
-                <Link
-                  href="/leaks/uefn-custom-player-outfits-engagement-payouts"
-                  className="font-semibold text-primary hover:underline"
-                >
-                  UEFN custom skins
-                </Link>{' '}
-                (official Dec 5 / v44.00),{' '}
+                Dec 5 · 2 PM ET / 7 PM UK),{' '}
                 <Link
                   href="/leaks/fortnite-infinite-season-1"
                   className="font-semibold text-primary hover:underline"
                 >
                   Fortnite Infinite: Season 1
+                </Link>{' '}
+                (launches Dec 5),{' '}
+                <Link
+                  href="/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Doctor Doom LEGO Odyssey
                 </Link>
                 ,{' '}
                 <Link
-                  href="/leaks/hololive-fubuki-pekora-fortnite-collab"
+                  href="/leaks/angry-birds-fortnite-egg-wars"
                   className="font-semibold text-primary hover:underline"
                 >
-                  Hololive Fubuki & Pekora
-                </Link>
-                ,{' '}
-                <Link
-                  href="/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick"
-                  className="font-semibold text-primary hover:underline"
-                >
-                  Elf on the Shelf Scout Elf
+                  Angry Birds: Egg Wars
                 </Link>
                 . Each page links out to live tools once something ships.
               </>
