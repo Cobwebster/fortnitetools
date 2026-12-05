@@ -7,7 +7,6 @@ import {
   LEAKS_FAQS,
   getLeaksSorted,
   leakCategories,
-  type LeakStatus,
 } from '@/lib/leaks'
 import {
   LEAKS_PAGE_SIZE,
@@ -17,8 +16,6 @@ import {
 import { breadcrumbJsonLd } from '@/lib/seo'
 import { siteConfig } from '@/lib/site'
 
-const STATUS_ORDER: LeakStatus[] = ['active', 'watching', 'shipped', 'dead']
-
 export function LeaksIndex({ page }: { page: number }) {
   const all = getLeaksSorted()
   const paged = paginateLeaks(all, page)
@@ -26,9 +23,8 @@ export function LeaksIndex({ page }: { page: number }) {
   const from = paged.total ? (page - 1) * LEAKS_PAGE_SIZE + 1 : 0
   const to = paged.total ? (page - 1) * LEAKS_PAGE_SIZE + paged.items.length : 0
 
-  const featuredOnPage = paged.items.filter((l) => l.featured)
-  const restOnPage = paged.items.filter((l) => !l.featured)
-
+  // Keep pagination order = getLeaksSorted() (newest date first). Do not
+  // regroup by featured/status — that would bury same-day updates under older featured cards.
   return (
     <>
       <script
@@ -104,40 +100,47 @@ export function LeaksIndex({ page }: { page: number }) {
             ) : (
               <>
                 Individual Fortnite leak write-ups with clear status — Unconfirmed, Watching,
-                Shipped, or Likely cut. Fresh:{' '}
+                Shipped, or Likely cut.                 Fresh:{' '}
                 <Link
-                  href="/leaks/fortnite-drake-captain-x"
+                  href="/leaks/fortnite-player-count-record-december-2026"
                   className="font-semibold text-primary hover:underline"
                 >
-                  Drake is Captain X
-                </Link>{' '}
-                (official; concert{' '}
+                  16M+ player record
+                </Link>
+                ,{' '}
+                <Link
+                  href="/leaks/fortnite-creative-design-mode-update"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Creative Design Mode
+                </Link>
+                ,{' '}
+                <Link
+                  href="/leaks/shakira-fortnite-skin"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Shakira skin
+                </Link>
+                ,{' '}
+                <Link
+                  href="/leaks/blue-team-leader-fortnite-crew-reward"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Blue Team Leader Crew reward
+                </Link>
+                ,{' '}
                 <Link
                   href="/leaks/fortnite-out-of-time-live-event-captain-x-reveal"
                   className="font-semibold text-primary hover:underline"
                 >
                   Out of Time
                 </Link>{' '}
-                Dec 5 · 2 PM ET / 7 PM UK),{' '}
+                (2 PM ET / 7 PM UK),{' '}
                 <Link
                   href="/leaks/fortnite-infinite-season-1"
                   className="font-semibold text-primary hover:underline"
                 >
-                  Fortnite Infinite: Season 1
-                </Link>{' '}
-                (launches Dec 5),{' '}
-                <Link
-                  href="/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom"
-                  className="font-semibold text-primary hover:underline"
-                >
-                  Doctor Doom LEGO Odyssey
-                </Link>
-                ,{' '}
-                <Link
-                  href="/leaks/angry-birds-fortnite-egg-wars"
-                  className="font-semibold text-primary hover:underline"
-                >
-                  Angry Birds: Egg Wars
+                  Infinite Season 1
                 </Link>
                 . Each page links out to live tools once something ships.
               </>
@@ -202,43 +205,20 @@ export function LeaksIndex({ page }: { page: number }) {
           </nav>
         ) : null}
 
-        {featuredOnPage.length > 0 ? (
-          <section className="mb-12">
-            <h2 className="mb-4 font-display text-xl font-bold uppercase tracking-wide text-foreground">
-              {page === 1 ? 'Fresh file finds' : 'Featured on this page'}
-            </h2>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
-              {featuredOnPage.map((leak) => (
-                <LeakCard key={leak.slug} leak={leak} featured />
-              ))}
-            </div>
-          </section>
-        ) : null}
-
-        {STATUS_ORDER.map((status) => {
-          const group = restOnPage.filter((l) => l.status === status)
-          if (group.length === 0) return null
-          const heading =
-            status === 'shipped'
-              ? 'Shipped (archive)'
-              : status === 'dead'
-                ? 'Likely cut'
-                : status === 'watching'
-                  ? 'Watching'
-                  : 'Unconfirmed'
-          return (
-            <section key={status} className="mb-12">
-              <h2 className="mb-4 font-display text-xl font-bold uppercase tracking-wide text-foreground">
-                {heading}
-              </h2>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {group.map((leak) => (
-                  <LeakCard key={leak.slug} leak={leak} />
-                ))}
-              </div>
-            </section>
-          )
-        })}
+        <section className="mb-12">
+          <h2 className="mb-4 font-display text-xl font-bold uppercase tracking-wide text-foreground">
+            {page === 1 ? 'Latest write-ups' : `Page ${page} write-ups`}
+          </h2>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3">
+            {paged.items.map((leak) => (
+              <LeakCard
+                key={leak.slug}
+                leak={leak}
+                featured={Boolean(leak.featured)}
+              />
+            ))}
+          </div>
+        </section>
 
         {page === 1 ? (
           <section className="mb-12 space-y-8">

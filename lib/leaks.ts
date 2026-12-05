@@ -59,6 +59,341 @@ export const LEAK_STATUS_LABEL: Record<LeakStatus, string> = {
 
 export const leaks: LeakPost[] = [
   {
+    slug: 'blue-team-leader-fortnite-crew-reward',
+    title:
+      'Blue Team Leader Fortnite Crew Reward (Dec 2026): Blue Team Pack Dates',
+    excerpt:
+      'Reported: Blue Team Leader returns after ~8 years as a Fortnite Crew reward — subscribe between 5 and 14 Dec 2026 to qualify; eligible subscribers (including re-subs since 21 Aug) get the Blue Team Pack in the locker from 23 Dec. Original skin was a 2018 PS Plus pack. Unconfirmed until Epic posts.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-05',
+    readTime: 6,
+    featured: true,
+    tags: [
+      'blue team leader fortnite',
+      'blue team leader crew',
+      'blue team pack fortnite',
+      'fortnite crew reward december 2026',
+      'blue team leader return',
+      'fortnite crew blue team',
+      'playstation plus blue team leader',
+      'fortnite exclusive skin return',
+    ],
+    content: `
+## What was reported
+
+Community reports on **5 December 2026** say **Blue Team Leader** — a long-exclusive Chapter 1 outfit — is returning as a **Fortnite Crew** reward after roughly **eight years** off the acquisition path. Treat every date and eligibility rule below as **reported / unconfirmed** until Epic publishes an official Crew or news post.
+
+Reported terms circulating with the claim:
+
+| Detail | Reported value |
+| --- | --- |
+| Qualify window | Subscribe to **Fortnite Crew** between **5 December** and **14 December 2026** |
+| Delivery | Eligible subscribers receive the **“Blue Team Pack”** in the locker from **23 December 2026** |
+| Re-subscribe note | Players who **re-subscribed since 21 August** are said to remain eligible if they meet the December window |
+| Price | No separate Item Shop price — framed as a **Crew subscription** grant, not a V-Buck tile |
+
+Nothing in Epic’s public **[Crew changes](https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5)** post names Blue Team Leader. The official December Crew Pack is still **N.E.K.O.** — see **[Crew / N.E.K.O. page](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)**. Do **not** cancel or buy Crew solely on an unconfirmed pack name.
+
+## Original Blue Team Leader (verified context)
+
+**Blue Team Leader** is a **Rare** outfit from **Chapter 1, Season 2**. It shipped with **PlayStation Plus Celebration Pack 1** around **14–16 February 2018**, typically bundled with the **Blue Streak** glider. It was a **platform / subscription pack** reward, not an Item Shop rotation, and it has **not** had a documented shop sale since.
+
+That scarcity is why a 2026 Crew return would matter: the skin sits in the same “closed window” bucket as other early PS Plus / Twitch Prime exclusives. Epic’s Crew FAQ still says Crew Pack items are for subscribers and may return to subscribers later — but that FAQ language is about **Crew Packs**, not a guaranteed revival of every old promo outfit. Frame a Blue Team Leader grant as a **reported Crew reward**, not as a confirmed Item Shop unvault.
+
+## How this ties to December 2026 Crew changes
+
+**5 December 2026** is the day Epic’s broader **[Fortnite Crew overhaul](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** lands: tiered monthly V-Bucks (**1,000–1,600** by tenure), **+20% XP** for subscribers (**+10%** for non-Crew party members), **OG Pass ending**, and **Crew Pack outfits ending** with December’s **N.E.K.O.** pack. Crew itself continues at **$11.99 USD**; Battle Pass, Music Pass, LEGO Pass, and Rocket Pass Premium stay included.
+
+A reported **Blue Team Pack** in mid-to-late December would sit **after** the N.E.K.O. final Crew Pack framing — more like a **subscriber grant / legacy-style reward** than a new monthly Crew Pack outfit line. That reading is **inference**, not Epic wording. Cross-check the in-game Crew tab and [News](/news) before assuming the pack is live.
+
+Reported eligibility that calls out **re-subs since 21 August** also echoes how Epic handles **tenure credit** for the new V-Bucks tiers (resubscribe windows and continuous-subscription math on the Crew page). Again: similar *shape*, not a confirmation that Blue Team Leader is part of that FAQ.
+
+## What is confirmed vs reported
+
+**Confirmed (public record / Epic Crew posts):** Blue Team Leader’s **2018 PS Plus** origin; December 2026 Crew overhaul on **5 Dec**; **N.E.K.O.** as the **final Crew Pack** outfit; Crew price and pass inclusions.
+
+**Reported only:** Blue Team Leader returning via Crew; **5–14 Dec** subscribe window; **Blue Team Pack** locker grant from **23 Dec**; August re-sub eligibility note.
+
+**Not announced:** Exact pack contents beyond the outfit name (glider? wrap? styles?), whether non-PlayStation accounts get a full recreation, leave date, or any Item Shop alternative.
+
+## Quick FAQ
+
+**Is Blue Team Leader coming back to Fortnite?**
+**Reported**, not officially confirmed. Coverage on **5 Dec 2026** frames it as a **Crew reward**, not a shop tile.
+
+**When do I need to subscribe?**
+Reports say **5–14 December 2026**. Verify in the Crew tab / Epic news before paying.
+
+**When does the Blue Team Pack arrive?**
+Reports say locker delivery from **23 December 2026** for eligible subscribers.
+
+**Was Blue Team Leader a Crew skin originally?**
+**No.** It was a **PlayStation Plus Celebration Pack 1** reward in **February 2018**.
+
+**How does this relate to N.E.K.O.?**
+**N.E.K.O.** is the official **final Crew Pack** outfit. A Blue Team Pack would be a **separate reported grant** during the same Crew-change month — details: **[Crew changes page](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)**.
+
+**Filed:** 5 December 2026. Status: **Watching** (reported Crew reward; await Epic confirmation).
+`,
+  },
+  {
+    slug: 'fortnite-creative-design-mode-update',
+    title:
+      'Fortnite Creative Design Mode (Dec 5): Free Camera, Preview & Prefabs',
+    excerpt:
+      'Official v44.00 (5 Dec 2026): Design Mode adds a free-camera Edit Mode on PC, console and mobile, instant Preview Mode, gizmo move/rotate/scale, prefab base-icon select, Quickbar previews, ready-to-play modes (Gun Game, Only Up, Prop Hunt, CTF, Detonation), 9 Ambiances, and new island defaults (Edit & Copy = Everyone; Enable Destruction off).',
+    category: 'gameplay',
+    status: 'shipped',
+    date: '2026-12-05',
+    confirmedDate: '2026-12-05',
+    readTime: 7,
+    featured: true,
+    tags: [
+      'fortnite creative design mode',
+      'fortnite design mode',
+      'fortnite creative 1.0 update',
+      'fortnite creative free camera',
+      'fortnite creative preview mode',
+      'fortnite creative ambiances',
+      'fortnite creative gun game prefab',
+      'fortnite creative v44.00',
+      'uefn design mode',
+    ],
+    content: `
+## What shipped
+
+With **Fortnite Ecosystem / Creative v44.00** on **5 December 2026** — the same day as **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — Epic shipped **Design Mode**, a new editing interface for **Fortnite Creative** on **PC, console, and mobile**. Epic’s developer documentation and **[44.00 release notes](https://dev.epicgames.com/documentation/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes)** describe it as a free-camera way to build instead of editing only through your character and the Phone Tool.
+
+**Phone Mode** remains available and unchanged. First-time Creative players start in Design Mode; returning creators start in Phone Mode with a prompt pointing to Design Mode. You can switch anytime from the **Menu** tab; Fortnite remembers the last mode used. Design Mode also works in **UEFN Live Edit** sessions hosted from a PC (joinable from any platform).
+
+Same-day creator stack: **[UEFN custom player outfits & Engagement Payout changes](/leaks/uefn-custom-player-outfits-engagement-payouts)**.
+
+## Edit Mode and Preview Mode
+
+Design Mode has two states:
+
+- **Edit** — fly a **free camera** with **no gravity and no collision**, so you can reach any spot on the island quickly.
+- **Preview** — drop into your island with your Fortnite character at the camera’s position to run, jump, and test weapons **without starting a full game**.
+
+Toggle Edit / Preview at the top of the screen or with **P** (rebindable). In co-op, one creator can Preview while others keep editing; your character stays visible to teammates while you edit.
+
+## Selection, gizmo, and toolbar
+
+Click or tap an object to select it (white outline). An on-screen **gizmo** handles **move, rotate, and scale**. **Surface snapping** is on by default. A contextual toolbar keeps common actions close: **Focus**, **Snap to Surface**, gizmo mode, **Reset**, **Copy**, **Delete**, plus **Mirror** on building pieces and **Customize** on devices.
+
+**Prefabs** show a **base icon** — click it to select the **whole prefab** in one action, or click a part to edit only that piece. The **Quickbar** places assets one at a time or in a row, with **full prefab previews** while placing (not a generic box).
+
+## Workspace Toolbar and island defaults
+
+A new top **Workspace Toolbar** sits beside the Edit / Preview toggle with quick access to **Quick Menu**, **Content**, **Island Settings**, and **Map**, plus a **smaller / compact memory bar**. Design Mode’s Quick Menu covers Grid Snap, Rotation Angle Snap, Building as Prop, and touch Gesture / Virtual Pad options.
+
+**New islands in 44.00** change two defaults:
+
+| Setting | New default |
+| --- | --- |
+| **Island Edit & Copy Permission** | **Everyone** (was Private) — switch back to **Private** if you do not want joiners editing |
+| **Enable Destruction** | **Off** (replaces Enable Vehicle Destruction; pickaxes/weapons/vehicles will not break objects while it is off) |
+
+Pre–44.00 islands keep their previous permission and destruction values.
+
+## Ready-to-play game modes and Ambiances
+
+Epic ships **ready-to-play game modes** you can drop on an island with devices already connected, including **Gun Game**, **Only Up**, **Prop Hunt**, **Capture the Flag**, and **Detonation**. An island holds **one** game mode at a time; placing another asks for confirmation before replacing.
+
+**Nine preset Ambiances** set time of day, weather, and look: **Sunset**, **Spooky**, **Snowy**, **Rain**, **Night**, **Fog**, **Daylight**, **Aurora**, and **Arid**. Same one-at-a-time rule as game modes. Everything stays editable after you drop it.
+
+## Price and platforms
+
+Design Mode is part of the **free Creative / UEFN tooling** update — no separate V-Buck purchase. Available on **PC, console, and mobile** Creative sessions.
+
+## Quick FAQ
+
+**When did Fortnite Creative Design Mode launch?**
+**5 December 2026** with **v44.00**, alongside Fortnite Infinite Season 1 (official Epic docs).
+
+**Is Phone Mode gone?**
+**No.** Phone Mode stays; you can switch from the Menu tab.
+
+**What is Preview Mode?**
+Instant character testing at the camera position **without** starting a full match.
+
+**Do new islands allow everyone to edit?**
+**By default, yes** (Edit & Copy Permission = Everyone). Set **Private** if you want the old behaviour.
+
+**Where do custom outfits fit?**
+Separate UEFN feature on the same day — **[custom outfits & payouts](/leaks/uefn-custom-player-outfits-engagement-payouts)**.
+
+**Filed:** 5 December 2026. **Confirmed:** 5 December 2026. Status: **Shipped**.
+`,
+  },
+  {
+    slug: 'shakira-fortnite-skin',
+    title:
+      'Shakira Fortnite Skin (Infinite Season 1): Icon Collab — What We Know',
+    excerpt:
+      'Shakira appears in Fortnite Infinite Season 1 coverage from the 5 Dec 2026 launch trailer (also shown early via Xbox). Framed alongside Thor and Cyclops among season skins; Battle Pass vs Item Shop and exact price still unconfirmed. Prior Fortnite presence: Hips Don’t Lie and Whenever, Wherever Jam Tracks.',
+    category: 'cosmetics',
+    status: 'watching',
+    date: '2026-12-05',
+    readTime: 5,
+    featured: true,
+    tags: [
+      'shakira fortnite',
+      'shakira fortnite skin',
+      'shakira fortnite infinite',
+      'shakira icon series fortnite',
+      'shakira battle pass fortnite',
+      'fortnite infinite shakira',
+      'hips dont lie fortnite',
+      'shakira fortnite collab',
+    ],
+    content: `
+## What we know so far
+
+On **5 December 2026**, the **Fortnite Infinite: Season 1** launch trailer wave showed a **Shakira** outfit among the season’s highlighted skins, alongside Marvel looks such as **Thor** and **Cyclops**. Multiple outlets reported the trailer after an early Xbox share of the Infinite launch video; Epic’s own Infinite framing the same day is **“Victory is only the beginning”** with Runs, an all-new map, and **Stormbreaker** — full season context: **[Fortnite Infinite Season 1](/leaks/fortnite-infinite-season-1)**.
+
+Treat Shakira as a **season collab skin shown in trailer / key coverage**, not as a fully documented locker row until Epic lists unlock path and price in-game.
+
+## Battle Pass, Icon Series, and price
+
+Coverage disagrees on the unlock path:
+
+- Some reports place Shakira in the **Infinite Season 1 Battle Pass** roster glimpsed in the trailer
+- Others call out **Icon Series** packaging without a confirmed shop tile
+- Epic has **not** (at filing) published a dedicated Shakira news post with V-Buck price, bundle contents, or leave date
+
+| Question | Status |
+| --- | --- |
+| Is there a Shakira skin? | **Shown / widely reported** in Infinite Season 1 trailer coverage |
+| Battle Pass vs Item Shop | **Unconfirmed** — wait for the live pass / shop |
+| Icon Series label | **Reported** by outlets; confirm on the in-game rarity tag |
+| Extra cosmetics (emote, back bling, wrap) | **Not announced** |
+| Price | **Not announced** |
+
+Do not spend V-Bucks or assume a free Battle Pass unlock until the client shows the row.
+
+## Release timing
+
+**Fortnite Infinite: Season 1** launches **5 December 2026** after the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** Chapter 7 finale (**2:00 PM ET / 7:00 PM UK**). Season cosmetics typically unlock once the new season client is live post-event / downtime — Epic has not published a separate Shakira drop hour.
+
+Season 1 is widely reported to run about **90 days**, into early **March 2027** (scheduling context also on the Infinite page). That window is about the season, not a guaranteed Shakira leave date.
+
+## Past Shakira presence in Fortnite
+
+Shakira is not brand-new to Fortnite’s music systems. Two of her songs — **“Hips Don’t Lie”** and **“Whenever, Wherever”** — were already available as **Jam Tracks** / Festival catalogue entries before this outfit. The Infinite trailer look is the first widely reported **playable Shakira character skin**, separate from those audio tracks.
+
+That pattern matches other Icon-style music collabs: Jam Tracks can land months before (or without) a full outfit. Extra emotes inspired by her choreography are a common fan expectation — still **speculation** until Epic lists them.
+
+## Same-season skin context
+
+Infinite Season 1’s trailer and teasers also highlight:
+
+- **Thor** and **Cyclops** (Marvel / *Avengers: Doomsday* wave) — see **[Avengers: Doomsday / LEGO](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**
+- Remix / new takes on **Brite Bomber** and **Peely**
+- Additional unnamed Battle Pass-style characters in trailer roundups
+
+Shakira sits in that launch cosmetic stack as the major **music / celebrity** highlight next to the Marvel row — exact pass tier order remains **unconfirmed**.
+
+## Quick FAQ
+
+**Is Shakira coming to Fortnite?**
+**Yes in trailer / season coverage** for **Infinite Season 1** (5 Dec 2026). Official shop/pass tile details are still catching up.
+
+**Is the Shakira skin in the Battle Pass?**
+**Unconfirmed.** Some reports say yes; wait for the live Infinite Battle Pass list.
+
+**Is it Icon Series?**
+**Reported** by several outlets — confirm rarity in-game.
+
+**Were Shakira songs already in Fortnite?**
+**Yes** — **Hips Don’t Lie** and **Whenever, Wherever** as Jam Tracks.
+
+**When can I unlock it?**
+After **Infinite Season 1** is live on **5 December 2026**. Exact unlock (pass level vs shop) **not announced**.
+
+**Filed:** 5 December 2026. Status: **Watching** (trailer-shown; unlock path / price pending).
+`,
+  },
+  {
+    slug: 'fortnite-player-count-record-december-2026',
+    title:
+      'Fortnite Player Count Record Dec 5 2026: 16M+ Concurrent Before Out of Time',
+    excerpt:
+      'On 5 Dec 2026 Fortnite broke its tracked all-time concurrent record with more than 16 million players online about two hours before Out of Time (2 PM ET / 7 PM UK). ~10M were online as a Treasure Hours boost began; Epic acknowledged login/matchmaking trouble. Final peak may still rise after the event.',
+    category: 'season',
+    status: 'active',
+    date: '2026-12-05',
+    readTime: 6,
+    featured: true,
+    tags: [
+      'fortnite player count record',
+      'fortnite concurrent players',
+      'fortnite 16 million players',
+      'fortnite out of time player count',
+      'fortnite all time player record',
+      'fortnite servers down december 5',
+      'fortnite login issues december 2026',
+      'fortnite infinite launch players',
+    ],
+    content: `
+## What happened on 5 December 2026
+
+On **Saturday 5 December 2026**, Fortnite’s public concurrent-player trackers showed the game climbing past **16 million** players online at once — roughly **two hours before** the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** Chapter 7 finale (**2:00 PM ET / 7:00 PM UK**). Earlier the same afternoon, counts were already near **~10 million** as a **two-hour Treasure Hours** token boost window ran (see **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**).
+
+Epic’s status page logged **Fortnite Login & Matchmaking Issues** starting **16:27 UTC** (**11:27 AM ET**), stating some players may have difficulty logging in or matchmaking, and marked the incident **resolved at 16:38 UTC**. Community coverage also quoted Fortnite Status acknowledging login/matchmaking trouble and saying a fix was in progress during the surge. Servers were under clear load from the finale / Infinite launch crowd.
+
+**Important:** tracker peaks move every few minutes. The **final** all-time high for the day may still be **higher** once Out of Time finishes and **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** opens — treat mid-afternoon “16M+” figures as a **broken previous record**, not necessarily the day’s last word.
+
+## How these numbers are measured
+
+Public Fortnite concurrent charts typically read Epic’s **Fortnite Data API** on a short interval (often about every **10 minutes**, with a short delay). The headline “players online” total usually covers **connected clients** across Battle Royale, Reload, LEGO, Festival, Creative islands, and lobbies — not only players in a single match. “In a match” is tracked separately and is lower than the online total.
+
+Because of that lag and definition, different sites can show slightly different peaks for the same hour. Prefer Epic’s own status notes for outages, and treat third-party peaks as **best available public telemetry**, not a notarized Epic press number unless Epic posts one.
+
+## Previous concurrent records (verified context)
+
+Recent widely cited highs before today:
+
+| Event | Date | Concurrent figure (public reporting) |
+| --- | --- | --- |
+| **Remix: The Finale** (Juice WRLD / Eminem / Snoop / Ice Spice concert) | **30 November 2024** | About **14.3 million** concurrent (tracker / press); Epic also framed **14M+** as a record **in-game concert** crowd |
+| **The Big Bang** | **December 2023** | About **11.6 million** concurrent reported during the event |
+| **Travis Scott Astronomical** (concert benchmark often cited) | **2020** | About **12.3 million** concurrent in later retrospectives |
+| **Galactus** live event | **2020** | Epic previously cited about **15.3 million** players for that event — a figure that sat above some later “API era” tracker highs depending on how you compare eras |
+
+API-era trackers that only store recent history may list Remix’s **~14.3M** as the prior high they can chart, while older Epic social posts (Galactus) sit outside that dataset. Either way, a sustained **16M+** online reading on **5 Dec 2026** clears the Remix-era tracker ceiling that outlets had been using as the modern record.
+
+## Why the count spiked
+
+Same calendar stack:
+
+1. Final **Treasure Hours** before doors (**11:20 AM–1:20 PM ET**)
+2. **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** login / Twitch Drop windows
+3. **Out of Time** Drake concert finale at **2:00 PM ET**
+4. Immediate handoff into **Fortnite Infinite: Season 1**
+
+That combination — last boosted chests, free rewards, a one-time musical finale, and a branded new era — is classic Fortnite peak-hour fuel. Login queues and matchmaking failures are common when the online graph goes vertical; today’s Epic acknowledgement matches that pattern.
+
+## Quick FAQ
+
+**Did Fortnite break its player record on 5 December 2026?**
+**Yes on public concurrent trackers** — **more than 16 million** online before Out of Time, above the prior ~14.3M Remix-era tracker high. Epic may still post an official wrap number later.
+
+**What time was the surge?**
+Climb began through the afternoon; **16M+** readings were reported about **two hours before** the **2 PM ET** event, after ~**10M** during Treasure Hours.
+
+**Were servers down?**
+Epic confirmed **login and matchmaking issues** mid-surge and worked a fix; a short status incident was opened and resolved the same hour. Check [status.epicgames.com](https://status.epicgames.com/) for anything new.
+
+**Will the record go higher during the event?**
+**Possibly.** Live events often peak at showtime. This page will read as a pre-event break; the day’s ultimate high may still move.
+
+**Filed:** 5 December 2026. Status: **Active** (record broken pre-event; final peak may still update).
+`,
+  },
+
+  {
     slug: 'angry-birds-fortnite-egg-wars',
     title:
       'Angry Birds x Fortnite (Dec 16): Egg Wars UEFN Map & Cosmetics — What We Know',
@@ -189,7 +524,7 @@ Also around this update: ready-made **store** and **pass** templates on **Fab** 
 
 Some creators have publicly complained that the payout change hurts games built around custom characters — note that neutrally; this page does not quote individuals.
 
-The same **5 December / v44.00** update also brings **Design Mode**, a new in-game editing interface for **Fortnite Creative** on **PC, console, and mobile**. Epic: **“a new way to build your island.”** Detailed controls are **not yet** published.
+The same **5 December / v44.00** update also brings **Design Mode** — full write-up: **[Fortnite Creative Design Mode](/leaks/fortnite-creative-design-mode-update)** (free camera, Preview Mode, prefabs, Ambiances, new island defaults).
 
 ## Price
 
@@ -209,7 +544,7 @@ Temporary same-role replacements need **no disclosure** and **remain eligible**.
 **Can players buy custom skins in islands?**
 Creators **may not** sell custom outfits as in-island transactions. Disclose custom Outfit use before publishing; do not recreate existing Fortnite Outfits.
 
-**Filed:** 3 December 2026. Status: **Watching** (official; ships with v44.00 on 5 Dec).
+**Filed:** 3 December 2026. **Updated:** 5 December 2026. Status: **Watching** (official; ships with v44.00 on 5 Dec — see Design Mode page).
 `,
   },
   {
@@ -494,7 +829,7 @@ It lands on **5 Dec**, the same day as Out of Time / Infinite. Winterfest is sep
     title:
       'Hololive x Fortnite (Dec 6): Shirakami Fubuki & Usada Pekora Skins — What We Know',
     excerpt:
-      'Leaked shop schedule: Shirakami Fubuki & Usada Pekora in the Item Shop on 6 Dec 2026 (Sunday shop, 00:00 UTC). Matching 2 Dec #Fortnite #PR silhouette teasers still stand. Prices not announced; would be the 4th and 5th VTubers after Kizuna AI, Suisei and Ironmouse.',
+      'Leaked 6 Dec 2026 shop: Shirakami Fubuki & Usada Pekora bundle with 2 back blings, 2 pickaxes, an emote, a wrap, kicks and 2 mics, plus a separate 4-track Jam Tracks bundle. Silhouette teasers from 2 Dec still stand. Prices not announced.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-12-02',
@@ -511,9 +846,18 @@ It lands on **5 Dec**, the same day as Out of Time / Infinite. Winterfest is sep
       'fortnite hololive fubuki pekora',
     ],
     content: `
+## Update — 5 December: leaked bundle contents
+
+Alongside the **6 December 2026** shop date, leaked set notes now list:
+
+- **Outfit bundle** — **Shirakami Fubuki** and **Usada Pekora** with **2** back blings, **2** pickaxes, **1** emote, **1** wrap, **kicks**, and **2** mics
+- **Separate Jam Tracks bundle** — **4** tracks
+
+**V-Buck prices** and exact track titles are still **not announced**. Treat composition as a **leak** until the Sunday shop tiles appear (**00:00 UTC**). Calendar context: **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)**.
+
 ## Update — 3 December: leaked shop date
 
-A **leaked weekly Item Shop schedule** now puts **Shirakami Fubuki** and **Usada Pekora** in the Item Shop on **6 December 2026** — the **Sunday** shop that goes live at **00:00 UTC**. Prices are still **not announced**. Treat the date as a **leak** until tiles appear; see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the same-week **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** (**8 Dec**).
+A **leaked weekly Item Shop schedule** puts **Shirakami Fubuki** and **Usada Pekora** in the Item Shop on **6 December 2026** — the **Sunday** shop that goes live at **00:00 UTC**. Prices are still **not announced**. Treat the date as a **leak** until tiles appear; see **[Upcoming Item Shop leaks](/leaks/upcoming-item-shop-leaks)** and the same-week **[Game of Thrones return](/leaks/game-of-thrones-fortnite-skins-return)** (**8 Dec**).
 
 ## What was teased
 
@@ -552,10 +896,10 @@ A day before the teasers, a dataminer posted what was said to be a **Fortnite Fe
 | --- | --- |
 | Teaser date | **2 December 2026** (official Hololive / talent posts) |
 | Shop day (leaked) | **6 December 2026** (Sunday shop, live **00:00 UTC**) — **not** officially confirmed |
-| Outfit names / styles | **Not announced** |
-| Bundle composition | **Not announced** |
+| Outfit names / styles | **Not announced** (two outfits reported) |
+| Bundle composition | **Leaked:** 2 back blings, 2 pickaxes, emote, wrap, kicks, 2 mics + separate 4 Jam Tracks |
 | V-Buck prices | **Not announced** |
-| Festival track confirmation | **Unconfirmed** |
+| Festival / Jam Tracks | **4-track** Jam bundle **leaked**; Festival mix of “Say! Fanfare!” still **unconfirmed** |
 
 Do not buy V-Bucks solely on silhouette art. Watch Hololive channels and the [Item Shop tracker](/tools/item-shop) for a real drop window.
 
@@ -578,7 +922,7 @@ A **leaked** shop schedule says **6 December 2026** (**00:00 UTC**). **Not** off
 **How much will they cost?**
 **Not announced.** Prior VTuber rows (for example Ironmouse’s return) have been paid Item Shop sets — that does not lock a price here.
 
-**Filed:** 2 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
+**Filed:** 2 December 2026. **Updated:** 5 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -786,9 +1130,9 @@ A **Doctor Doom** skin was **teased**. **Cyclops** and **Thor** looks were alrea
   {
     slug: 'fortnite-infinite-season-1',
     title:
-      'Fortnite Infinite Season 1 Dec 5: Map Teasers, Continue Run, Infinite Rarity & Marvel',
+      'Fortnite Infinite Season 1 Dec 5: Runs, Stormbreaker, Trailer & Skins',
     excerpt:
-      'Official: Infinite Season 1 launches 5 Dec after Out of Time. Fresh 3–4 Dec teasers: “Cry me a river,” “Something’s fishy,” “The Big Guns,” Afu Chan loading screen code 1ST-5TR-1K3, Continue Run, Infinite rarity tier, Sprites stay. Leaked MCU Thor + Stormbreaker/hammer Mythics. Epic: season on track for 100M+ players.',
+      'Official: win a BR match to start a Run — drop mid-match with your winning loadout and hunt powerful gear on a new map; become an Infinite; wield Stormbreaker. Season 1 trailer via Xbox on 5 Dec; Warning Shot loading screen; ~90 days to 4 Mar 2027. Shakira, Thor and Cyclops among season skins. Portal teaser moved to 5 Dec 8 PM UTC.',
     category: 'chapter',
     status: 'watching',
     date: '2026-11-30',
@@ -823,8 +1167,33 @@ A **Doctor Doom** skin was **teased**. **Cyclops** and **Thor** looks were alrea
       'continue run fortnite',
       'infinite rarity fortnite',
       'thor stormbreaker fortnite',
+      'shakira fortnite infinite',
+      'warning shot fortnite',
+      'fortnite infinite run',
+      'run and gun fortnite',
     ],
     content: `
+## Update — 5 December 2026: official season description + trailer
+
+Epic’s Infinite launch framing (trailer / season description circulating **5 December 2026**):
+
+> Victory is only the beginning. Explore a new world, become an Infinite, and bring the thunder with **Stormbreaker**. Win a Battle Royale match and start a **Run**: drop into the middle of a live match with your winning loadout and unlock the most powerful gear in the game for anyone to find on an all-new map.
+
+Key beats from that official description and the same-day trailer wave:
+
+- **Runs** — a Victory Royale lets you continue into another live match with the loadout you just won
+- **Become an Infinite** — new progression / identity language tied to continuing Runs (exact UI labels confirm in-client)
+- **Stormbreaker** — named in the Infinite trailer caption as a thunder / axe fantasy weapon on the new map
+- **Season 1 launch trailer** appeared early via **Xbox** channels on **5 December**, then in wider Infinite coverage the same day
+- HD **key art** plus a new loading screen **“Warning Shot”** — *“Mess with the Sprites, you answer to her”* — with portal code **1NF-1N1-T3!**
+- **Infinite** and **Winterfest**-styled lobby looks shown in the launch wave
+- A **“Run and Gun”** teaser — *“Why walk when you can sprint?”* — pointing at sprint-fire style gunplay
+- Season 1 length: about **90 days**, targeting **4 March 2027** (same scheduling ballpark as the older Season 2 leak)
+- A portal teaser originally associated with **27 December** was **rescheduled to 5 December at 8:00 PM UTC** (about **one hour after** Out of Time) as a **video** drop — treat timing as reported with the teaser wave
+- Trailer / season skin highlights include **Shakira**, **Thor**, and **Cyclops** among others — Shakira write-up: **[Shakira Fortnite skin](/leaks/shakira-fortnite-skin)**; Marvel context: **[Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**
+
+Same-day creator tooling: **[Creative Design Mode](/leaks/fortnite-creative-design-mode-update)** and **[UEFN custom outfits](/leaks/uefn-custom-player-outfits-engagement-payouts)**. Pre-event concurrent surge: **[player count record](/leaks/fortnite-player-count-record-december-2026)**.
+
 ## Update — 3–4 December 2026
 
 New official teasers across **3–4 December**:
@@ -995,7 +1364,7 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
 **Is first-person coming to Infinite?**
 **Officially teased** via the **1ST-P3R-50N** portal code and a short Epic gameplay clip on **1 December** — still **not** shipped, and the BR toggle vs separate playlist question is open. Details: **[First-person page](/leaks/fortnite-first-person-mode-battle-royale-leak)**.
 
-**Filed:** 30 November 2026. **Updated:** 4 December 2026. Status: **Watching**.
+**Filed:** 30 November 2026. **Updated:** 5 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -1003,7 +1372,7 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
     title:
       'Drake Is Captain X: Fortnite Drake Concert Dec 5 Time (2 PM ET / 7 PM UK) & Skins',
     excerpt:
-      'Official: Drake is Captain X. Drake x Fortnite concert is the Out of Time finale on 5 Dec 2026 at 2:00 PM ET (7:00 PM UK / 19:00 UTC). Doors 1:20 PM ET. Teaser trailer out; Instagram hit 2M+ likes / 33M+ views. Drake outfit names and prices still not announced.',
+      'Official: Drake is Captain X; Out of Time concert 5 Dec 2026 at 2:00 PM ET (7:00 PM UK). Reported shop drop the night of 5 Dec: 3 skins in 2 bundles (Bundle 1: 2 skins + 1 emote; Bundle 2: 1 skin + 1 emote), plus 3 back blings, 2 pickaxes and 2 Jam Tracks. Drake posted BTS concert footage. Prices not announced.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-11-30',
@@ -1027,6 +1396,21 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
       'hotline bling fortnite',
     ],
     content: `
+## Update — 5 December: reported skin bundles + BTS footage
+
+**Reported** Item Shop / locker drop for the night of **5 December 2026** (treat as **leak / report** until tiles are live):
+
+| Piece | Reported contents |
+| --- | --- |
+| **Bundle 1** | **2** Drake skins + **1** emote |
+| **Bundle 2** | **1** Drake skin + **1** emote |
+| Also in the set | **3** back blings, **2** pickaxes, **2** Jam Tracks |
+| Total outfits | **3** skins across the two bundles |
+
+Outfit **names**, styles, Icon Series tagging, and **V-Buck prices** are still **not announced**. Drake also posted **behind-the-scenes** concert footage ahead of the Out of Time show — useful hype context, not a cosmetics patch note.
+
+Live concert / playlist details remain on this page and **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
+
 ## Update — 4 December: official — Drake is Captain X
 
 On **4 December 2026**, Fortnite **officially confirmed** that **Drake is Captain X**. Epic’s statement: Captain X arrived in the most recent season guiding players on an in-game adventure and appearing in real-world locations, sparking theories about who was behind the mask — and **“Drake is Captain X.”**
@@ -1082,7 +1466,8 @@ Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** before doors: **11:20
 
 ## What is still NOT confirmed
 
-- **Any new Drake Icon Series outfit** — names, styles, shop date, and **prices** are **not announced**
+- Exact outfit **names**, styles, and **V-Buck prices** (even with the reported 3-skin / 2-bundle shape)
+- Whether both bundles appear the same night or stagger
 - **Setlist** — fan guesses (including **Hotline Bling**) are **speculation only**
 - Fan / concept 3D “Drake Icon Series” renders — **not** datamines
 
@@ -1101,7 +1486,7 @@ Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** before doors: **11:20
 **Saturday 5 December 2026 at 2:00 PM ET** (**7:00 PM UK / 19:00 UTC**). Doors **1:20 PM ET** (**6:20 PM UK**). Same show as **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
 
 **Is there a Drake skin?**
-**Not announced.** No Drake outfit names or prices are out. The earlier Hotline Bling jacket tease on Lacy’s stream is context only. The only Drake Icon Series item today is the **Toosie Slide** emote.
+**Reported:** **3** skins in **2** bundles the night of **5 Dec**, plus back blings, pickaxes, and Jam Tracks — **names and prices not announced**. The only long-standing Drake Icon Series item before this drop is the **Toosie Slide** emote.
 
 **How do I watch?**
 Open Fortnite → Discover → **Out of Time** playlist. Finish other By Epic matches before **1:20 PM ET**.
@@ -1115,7 +1500,7 @@ Attendees get **one random** unowned Gold Captain from Epic’s season pool (whi
 - Fortnite / Epic confirmation that Drake is Captain X (**4 Dec 2026**)
 - Cross-links: [Out of Time event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1) · [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
 
-**Filed:** 30 November 2026. **Confirmed:** 4 December 2026. **Updated:** 4 December 2026. Status: **Watching** (identity official; concert still ahead; skins **not announced**).
+**Filed:** 30 November 2026. **Confirmed:** 4 December 2026. **Updated:** 5 December 2026. Status: **Watching** (identity official; concert day; skin bundles **reported**, prices **not announced**).
 `,
   },
   {
@@ -1146,13 +1531,19 @@ Attendees get **one random** unowned Gold Captain from Epic’s season pool (whi
     ],
     content: `
 
+## Update — 5 December: 16M+ concurrent + login issues + sneak peek
+
+Public trackers showed **more than 16 million** concurrent players online about **two hours before** Out of Time, after ~**10 million** during the final Treasure Hours window. Epic acknowledged **login and matchmaking** trouble during the surge and worked a fix (status incident mid-day). Full write-up: **[Fortnite player count record](/leaks/fortnite-player-count-record-december-2026)**.
+
+A **new sneak peek** of the event also circulated the same day ahead of doors. Final Treasure Hours multipliers on this calendar: see **[Power Hours](/leaks/pirate-shop-power-hours)** (**10×** Pirate Token / **30×** Gold Outfits for the finale window).
+
 ## Update — 4 December: Drake is Captain X + same-show concert
 
 Fortnite **officially confirmed** that **Drake is Captain X**. The **Drake × Fortnite concert** on **5 December at 2:00 PM ET** (**7:00 PM UK**) **is** this **Out of Time** finale — same playlist, doors, and start time as Epic’s [Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5) post. Full identity / skin write-up: **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**.
 
 Fortnite also published an official **“Countdown to Out of Time”** Spotify playlist ([listen](https://open.spotify.com/playlist/7AscIavKNgU3gJAvjfGddA)) featuring **Eminem**, **Travis Scott**, **Playboi Carti**, **Hatsune Miku**, **Ariana Grande**, and more. Tracks run roughly in chronological order of Fortnite’s past live concerts — from **Marshmello (2019)** up through **Playboi Carti & Hatsune Miku** during Zero Hour. Fans read that as a hint the finale will nod to past concerts — that reading is **speculation**.
 
-Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** on **5 Dec** remain **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK / UTC**): **10×** Pirate Shop Access, **10×** Gold Vehicles, **20×** Gold Outfits.
+Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** on **5 Dec** were **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK / UTC**): **10×** Pirate Shop Access / Pirate Token and **30×** Gold Outfits (**2 hours only**, will not repeat).
 
 ## Update — 2 December: final Treasure Hours multipliers + Hope Pickaxe
 
@@ -1302,7 +1693,7 @@ Doors **6:20 PM GMT**; event **7:00 PM GMT**. The final Treasure Hours before it
 **Is this the end of Chapter 7?**
 Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. The newsfeed line about the **“epic conclusion of all Fortnite Chapters”** is quoted as-is — do not treat it as a full lore manifesto beyond Epic’s words. Exact downtime for the chapter flip is **not announced**.
 
-**Filed:** 28 November 2026. **Updated:** 4 December 2026. Status: **Watching**.
+**Filed:** 28 November 2026. **Updated:** 5 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -1597,6 +1988,7 @@ Epic’s wording: **All Legacy Styles will be granted in December** for Crew Pac
 - **Crew changes** go live (official) — N.E.K.O. itself is already **out now** (1 Dec)
 - **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** launches after Out of Time
 - **[Community Day](/leaks/fortnite-community-day-golden-umbrella)** — Golden Community ’Brella login reward, Golden Jonesy Twitch Drops, and the chapter wrap window
+- **Reported** follow-up Crew reward: **[Blue Team Leader / Blue Team Pack](/leaks/blue-team-leader-fortnite-crew-reward)** (subscribe window and 23 Dec delivery are **unconfirmed**)
 
 Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 
@@ -1620,7 +2012,7 @@ Plan V-Bucks, Battle Pass, and login rewards around that single calendar day.
 **Do I keep my old Crew skins / styles?**
 You keep what you own. Epic will **grant all remaining Legacy Styles in December** for Crew Pack Outfits, Pickaxes, and Back Blings you already own — even if you are not currently subscribed.
 
-**Filed:** 25 November 2026. **Updated:** 1 December 2026. Status: **Shipped** (N.E.K.O. out now; Crew overhaul still 5 Dec).
+**Filed:** 25 November 2026. **Updated:** 5 December 2026. Status: **Shipped** (N.E.K.O. out now; Crew overhaul 5 Dec; Blue Team Pack **reported** separately).
 `,
   },
   {
@@ -1800,7 +2192,7 @@ Up to **72 hours**.
     title:
       'Fortnite Community Day 5 December — Golden Jonesy, Golden Umbrella & More',
     excerpt:
-      'Community Day is 5 December 2026. Golden Jonesy via Twitch Drops from 5 Dec 9 AM ET (2 PM UK) to 7 Dec 9 AM ET (2 PM UK); Golden Community Umbrella and more for logging in on 5 Dec from 9 AM ET until the end-of-chapter event wraps. Golden Week starts 28 Nov.',
+      'Community Day 5 Dec 2026 — free Golden Jonesy via Twitch Drops live now: link Epic account to Twitch, watch any Drops-enabled Fortnite stream for 2 hours, claim in Twitch Drops inventory. Available until Monday 7 Dec 9 AM ET. Golden Community Umbrella for logging in from 9 AM ET until the chapter event wraps.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-11-24',
@@ -1817,6 +2209,16 @@ Up to **72 hours**.
       'fortnite twitch drops golden jonesy',
     ],
     content: `
+## Update — 5 December: Golden Jonesy Twitch Drops live
+
+**Golden Jonesy** Twitch Drops are **live now** for Community Day:
+
+1. **Link** your Epic Games account to Twitch
+2. **Watch** any **Drops-enabled** Fortnite stream for **2 hours**
+3. **Claim** the drop in your **Twitch Drops inventory**, then check Fortnite
+
+Window: **5 December 9:00 AM ET** through **Monday 7 December 9:00 AM ET**. Login rewards (including the **Golden Community ’Brella**) still start from **9:00 AM ET** on **5 December** until the end-of-chapter event wraps.
+
 ## Update — 24 November
 
 **Community Day is confirmed for Saturday 5 December 2026.** Epic’s Golden Week / Community Day post lays out the rewards and windows below. Earlier “next week / week of 30 Nov” reporting is superseded by this date.
@@ -1863,12 +2265,12 @@ Treat the May list as **last time’s rewards** — useful context, not a copy-p
 **Saturday 5 December 2026**, from **9 AM ET / 2 PM UK** until the end-of-chapter event wraps.
 
 **How do I get Golden Jonesy?**
-**Twitch Drops** from **5 Dec 9 AM ET** to **7 Dec 9 AM ET** (same times in UK: **2 PM** start / end).
+**Twitch Drops** — link Epic to Twitch, watch a Drops-enabled Fortnite stream for **2 hours**, claim in Twitch Drops inventory. Live **5 Dec 9 AM ET** to **7 Dec 9 AM ET**.
 
 **What is Golden Week?**
 The final treasure week starting **28 Nov** — details on the [Golden Week page](/leaks/fortnite-golden-week-november-2026).
 
-**Filed:** 23 November 2026. **Updated:** 24 November 2026. Status: **Watching**.
+**Filed:** 23 November 2026. **Updated:** 5 December 2026. Status: **Watching** (Drops live through 7 Dec 9 AM ET).
 `,
   },
   {
@@ -2769,6 +3171,10 @@ More presents are likely (for example an **emote** and **glider**), and rewards 
 
 Files also reference a **“Seasonal Locker Filter”** tagged **winterfest / christmas / winter**. Its exact behavior is **unknown**; our best read is a **locker filter grouping seasonal cosmetics** (guess, not confirmed).
 
+## Update — 5 December: Winterfest tag rolling out
+
+Epic has begun adding a **“Winterfest”** tag to cosmetics ahead of the **Seasonal Locker Filter** feature arriving with this Winterfest. That matches the file tags above and is an early live signal the filter is being prepared — the **17 Dec–7 Jan** event window itself is still **leaked / unannounced**.
+
 ## Not confirmed
 
 - Epic has **not** announced these dates
@@ -2798,7 +3204,7 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
 - Live announce path: [News](/news)
 - Mid‑season cadence: [Captain’s Days](/leaks/captain-days-content-stack)
 
-**Filed:** 12 November 2026. **Updated:** 4 December 2026. Status: **Unconfirmed**.
+**Filed:** 12 November 2026. **Updated:** 5 December 2026. Status: **Unconfirmed**.
 `,
   },
   {
@@ -3445,9 +3851,9 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — Dec 4 Eminem & Star Wars Returns + Dec 5–8',
+      'Upcoming Fortnite Item Shop Leaks — Dec 4 Alpine Lexa, Chill Vibez Dec 7 & LEGO Pass',
     excerpt:
-      '4 Dec shop (00:00 UTC): Eminem, Star Wars: The Clone Wars, and The Mandalorian returned. Still ahead: 5 Dec Elf on the Shelf, 6 Dec Fubuki & Pekora, 7 Dec Chill Vibez, 8 Dec Game of Thrones, Angry Birds cosmetics ~16 Dec. Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
+      '4 Dec shop: Alpine Lexa plus an ICON emotes refresh. Chill Vibez pack returns 7 Dec with price ~$8.99 (was ~$4.49) and 800 V-Bucks (was 600). New LEGO Fortnite mini-pass on 5 Dec with Winterfest S.P.E.E.D. Team Racer skin. Still ahead: 5 Dec Elf, 6 Dec Fubuki & Pekora, 8 Dec Game of Thrones.',
     category: 'shop',
     status: 'watching',
     date: '2026-12-03',
@@ -3518,6 +3924,37 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'agata fortnite',
     ],
     content: `
+## Update — 5 December
+
+### 4 December shop notes
+
+The **4 December 2026** rotation included **Alpine Lexa** and an **ICON emotes** refresh (confirm tiles on the [Item Shop tracker](/tools/item-shop)). Earlier same-day coverage also logged returning **Eminem** / **Star Wars** rows in some regions — always trust the live shop over a static list.
+
+### Chill Vibez Pack — 7 December (price change)
+
+**Chill Vibez Pack** is set to return **7 December 2026**. Reported store changes vs the old pack:
+
+| Detail | Previous | New (reported) |
+| --- | --- | --- |
+| Price | about **$4.49** | about **$8.99** |
+| V-Bucks included | **600** | **800** |
+
+Still includes the Reverie-style outfit set (outfit / back bling / pickaxe / wrap + LEGO style). Treat the new dollar / V-Buck figures as **reported** until the Epic store tile matches.
+
+### LEGO mini-pass — 5 December
+
+A new **LEGO Fortnite** mini-pass lands **5 December 2026** with the Winterfest-themed **S.P.E.E.D. Team Racer** outfit among its rewards (Winter Wishes / LEGO Pass coverage). Same crowded day as Infinite / Out of Time.
+
+### Still ahead (leaked / watching)
+
+| Shop day (00:00 UTC) | What’s listed | Page |
+| --- | --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** (Sidekicks) | Scout Elf |
+| **6 Dec** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** (bundle + 4 Jam Tracks) | Hololive |
+| **7 Dec** | **Chill Vibez Pack** (~$8.99 / 800 V-Bucks reported) | This page |
+| **8 Dec** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | Ice and Fire return |
+| **~16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** cosmetics (leaked / teased) | Egg Wars |
+
 ## Update — 4 December
 
 ### 4 December shop (00:00 UTC)
@@ -3530,13 +3967,13 @@ The **4 December 2026** shop reset (**00:00 UTC**) brought back:
 
 Confirm every tile and leave timer on the [Item Shop tracker](/tools/item-shop).
 
-### Still ahead (leaked / watching)
+### Still ahead (leaked / watching) — as of 4 Dec
 
 | Shop day (00:00 UTC) | What’s listed | Page |
 | --- | --- | --- |
 | **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** (Sidekicks) | Scout Elf |
 | **6 Dec** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | Hololive |
-| **7 Dec** | **Chill Vibez Pack** (~1,000 days; price **not announced**) | This page |
+| **7 Dec** | **Chill Vibez Pack** | This page |
 | **8 Dec** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | Ice and Fire return |
 | **~16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** cosmetics (leaked / teased) | Egg Wars |
 
@@ -3772,7 +4209,9 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 | **5 Dec (shop)** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** Sidekicks | **Leaked** shop slot |
 | **5 Dec (events)** | **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** / Captain X · Community Day / **[Infinite S1](/leaks/fortnite-infinite-season-1)** · **[LEGO Odyssey: DOOMED](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** · **[UEFN custom outfits](/leaks/uefn-custom-player-outfits-engagement-payouts)** | Event **2 PM ET** · free Gold Captain for attendees |
 | **6 Dec (shop)** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | **Leaked** |
-| **7 Dec (shop)** | **Chill Vibez Pack** (~1,000 days) | **Leaked**; return price **not announced** |
+| **4 Dec (shop)** | **Alpine Lexa** · **ICON emotes** refresh | **Landed** (plus other returns — confirm live shop) |
+| **7 Dec (shop)** | **Chill Vibez Pack** | **Leaked**; price ~**$8.99** / **800** V-Bucks (was ~$4.49 / 600) |
+| **5 Dec (LEGO)** | Mini-pass with **S.P.E.E.D. Team Racer** | **Winter Wishes** LEGO Pass day |
 | **8 Dec (shop)** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | **Leaked** |
 | **16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** Egg Wars island (official) + cosmetics (leaked) | Island confirmed; cosmetics teased |
 | **TBD** | **Hello Neighbor** / Theodore | Official tease · [page](/leaks/hello-neighbor-fortnite-collab) |
@@ -3801,7 +4240,7 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1).
 
-**Updated:** 4 December 2026.
+**Updated:** 5 December 2026.
 `,
   },
   {
@@ -3907,13 +4346,13 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
   {
     slug: 'pirate-shop-power-hours',
     title:
-      'Fortnite Treasure Hours: 5 Dec Final 20× Gold Window (11:20 AM ET, 2 Hours Only)',
+      'Fortnite Treasure Hours: 5 Dec Final 10× Token & 30× Gold (Ended)',
     excerpt:
-      'Final boost 5 Dec: 11:20 AM ET / 16:20 UK for 2 hours only (will not repeat) — Gold Outfits 20×, Pirate Shop Access 10×, Gold Vehicles 10×. Free Hope Pickaxe login until 4 Dec 11:59 PM ET. Earlier 28 Nov Golden Week windows were 15× Gold.',
+      'Final Treasure Hours 5 Dec 11:20 AM ET / 4:20 PM UTC — 2 hours only, will not repeat: 10× Pirate Token and 30× Gold Outfits (not 20×). Surprise 4 Dec 6–9 PM ET boost: 3× Pirate Shop Access and 30× Gold Outfits. Window ended ahead of Out of Time.',
     category: 'shop',
-    status: 'watching',
+    status: 'shipped',
     date: '2026-11-28',
-    confirmedDate: '2026-12-04',
+    confirmedDate: '2026-12-05',
     readTime: 5,
     featured: true,
     image: '/images/guides/pirate-shop-access.jpg',
@@ -3935,30 +4374,42 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
       'hope pickaxe fortnite',
     ],
     content: `
-## Update — 4 December: final Treasure Hours re-confirmed
+## Update — 5 December: final window multipliers + ended
 
-Epic’s **4 December** blog / schedule notes re-confirm the **final Treasure Hours** on **5 December 2026**:
+The **final Treasure Hours** on **5 December 2026** ran **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UTC**) for **2 hours only** and **will not repeat**. Updated multiplier read for that finale window:
 
 | Detail | Value |
 | --- | --- |
-| **When** | **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK / UTC**) |
-| **Pirate Shop Access** | **10×** |
-| **Gold Vehicles** | **10×** |
-| **Gold Outfits** | **20×** |
+| **Pirate Shop Access / Pirate Token** | **10×** |
+| **Gold Outfits** | **30×** (correcting earlier **20×** listings on this page) |
+| **Duration** | **2 hours only** — ended before Out of Time doors |
 
-Same window as before — times and multipliers unchanged. Out of Time doors follow at **1:20 PM ET**.
+Mark this page **Shipped / ended** for the Treasure Hunters boost calendar. Same-day concurrent surge during the window: **[player count record](/leaks/fortnite-player-count-record-december-2026)**.
 
-## Update — 2 December: final 5 Dec 20× window locked
+### Surprise boost — 4 December 6–9 PM ET
 
-Epic’s **final** Treasure Hours boost before **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** is now specified:
+A **surprise** afternoon/evening boost on **4 December 2026** ran **6:00–9:00 PM ET** (**11:00 PM–2:00 AM UTC**) with:
+
+- **Pirate Shop Access:** **3×**
+- **Gold Outfits:** **30×**
+
+That surprise window is also **over**.
+
+## Update — 4 December: final Treasure Hours re-confirmed
+
+Epic’s **4 December** schedule notes re-confirmed the **final Treasure Hours** timing on **5 December 2026** (**11:20 AM–1:20 PM ET**). Earlier copy on this page listed Gold Outfits at **20×**; the **5 Dec** finale read used here is **30×** Gold with **10×** Pirate Token (see update above). Out of Time doors follow at **1:20 PM ET**.
+
+## Update — 2 December: final 5 Dec window locked (multipliers later corrected)
+
+Epic locked the **final** Treasure Hours timing before **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**:
 
 | Detail | Value |
 | --- | --- |
 | **When** | **5 December 2026** · **11:20 AM ET** / **16:20 UK** (**4:20 PM UTC**) |
 | **Duration** | **2 hours only** — **will not repeat** |
-| **Gold Outfits** | **20×** |
+| **Gold Outfits** | Listed here earlier as **20×**; **5 Dec** update above uses **30×** |
 | **Pirate Shop Access token** | **10×** |
-| **Gold Vehicles** | **10×** |
+| **Gold Vehicles** | **10×** (where listed) |
 
 Also live on the calendar: free **Hope Pickaxe** for anyone who logs in through **4 December 11:59 PM ET** (**04:59 UK on 5 Dec**).
 
@@ -4035,7 +4486,7 @@ They are **expected** to match **14 Nov** (**1.5× Token**, **7.5× Gold**) and 
 
 We’ll keep this page updated — future Power Hours windows and multipliers will be added here when Epic announces them.
 
-**Filed:** 4 November 2026. **Updated:** 4 December 2026. Status: **Watching** — final **5 Dec** window re-confirmed (**20×** Gold / **10×** Access / **10×** Vehicles).
+**Filed:** 4 November 2026. **Updated:** 5 December 2026. Status: **Shipped** — final **5 Dec** window ended (**10×** Pirate Token / **30×** Gold Outfits); **4 Dec** surprise boost also ended.
 `,
   },
   {
