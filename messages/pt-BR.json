@@ -1,6 +1,7 @@
 {
   "nav": {
     "tools": "Ferramentas",
+    "upload": "Upload",
     "buildSim": "Build Sim",
     "playerTracker": "Tracker de jogadores",
     "stats": "Player Stats",
