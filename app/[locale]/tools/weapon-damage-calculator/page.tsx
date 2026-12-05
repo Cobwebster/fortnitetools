@@ -1,8 +1,13 @@
-import type { Metadata } from 'next'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+﻿import type { Metadata } from 'next'
+import { LocaleChrome } from '@/components/locale-chrome'
 import { WeaponDamageCalculatorView } from '@/components/weapon-damage-calculator-view'
-import { assertPrefixedLocale, generateToolLocaleMetadata } from '@/i18n/tool-metadata'
+import {
+  assertPrefixedLocale,
+  generateToolLocaleMetadata,
+} from '@/i18n/tool-metadata'
+
+export const dynamic = 'force-static'
+export const revalidate = false
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -11,14 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return generateToolLocaleMetadata(locale, 'weapon-damage-calculator')
 }
 
-export default async function LocaleWeaponDamagePage({ params }: Props) {
-  const { locale } = await params
-  assertPrefixedLocale(locale)
+export default async function Page({ params }: Props) {
+  const { locale: raw } = await params
+  const locale = assertPrefixedLocale(raw)
+
   return (
-    <>
-      <Navbar />
+    <LocaleChrome locale={locale} namespaces={['tools.weaponDamage']}>
       <WeaponDamageCalculatorView />
-      <Footer />
-    </>
+    </LocaleChrome>
   )
 }

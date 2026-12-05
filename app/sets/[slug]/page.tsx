@@ -19,14 +19,15 @@ import { breadcrumbJsonLd, createMetadata, faqJsonLd } from '@/lib/seo'
 import { CURRENT_SEASON } from '@/lib/season'
 
 /**
- * Fully static at build — no on-demand ISR. dynamicParams false stops Google
- * (and random long-tail hits) from minting thousands of write units per day.
- * Daily revalidate refreshes “in shop tonight” flags; member lists stay on a
- * weekly Data Cache (see fetchSetMembers).
+ * Prerender the fresh catalog at build (one bulk Fortnite-API fetch).
+ * revalidate false = no timer ISR. dynamicParams true = a set released since
+ * the last build can still render on first visit and stay cached until the
+ * next build absorbs it into generateStaticParams. Slug format is gated in
+ * resolveSetBySlug so junk paths 404 instead of minting pages.
  */
 export const dynamic = 'force-static'
-export const revalidate = 86400
-export const dynamicParams = false
+export const revalidate = false
+export const dynamicParams = true
 
 interface Props {
   params: Promise<{ slug: string }>

@@ -257,10 +257,11 @@ export function normalizeShopOffers(entries: ApiShopEntry[] = []): ShopOffer[] {
     .filter((o) => o.items.length > 0 || o.image)
 }
 
-export async function fetchShop() {
-  const res = await fetch(`${API_BASE}/v2/shop?language=en`, {
-    next: { revalidate: 7200 },
-  })
+export async function fetchShop(opts?: { noStore?: boolean }) {
+  const res = await fetch(
+    `${API_BASE}/v2/shop?language=en`,
+    opts?.noStore ? { cache: 'no-store' } : { next: { revalidate: 7200 } }
+  )
   if (!res.ok) throw new Error(`Shop API failed (${res.status})`)
   const json = await res.json()
   return {
@@ -271,10 +272,11 @@ export async function fetchShop() {
   }
 }
 
-export async function fetchNewCosmetics() {
-  const res = await fetch(`${API_BASE}/v2/cosmetics/new?language=en`, {
-    next: { revalidate: 7200 },
-  })
+export async function fetchNewCosmetics(opts?: { noStore?: boolean }) {
+  const res = await fetch(
+    `${API_BASE}/v2/cosmetics/new?language=en`,
+    opts?.noStore ? { cache: 'no-store' } : { next: { revalidate: 7200 } }
+  )
   if (!res.ok) throw new Error(`New cosmetics API failed (${res.status})`)
   const json = await res.json()
   const groups = json.data?.items || {}
@@ -296,8 +298,8 @@ export async function fetchNewCosmetics() {
 
 /**
  * Full BR cosmetics catalog with shop history (responseFlags=7).
- * ~38MB — Next.js Data Cache rejects entries over 2MB, so this cannot use fetch revalidate
- * caching. Prefer {@link fetchBrCosmeticsLite} for set indexes; keep this for shop-history stats.
+ * ~38MB — Next.js Data Cache rejects entries over 2MB, so this must stay no-store.
+ * Cosmetic-sets memoizes one parse per build (see lib/cosmetic-sets.ts).
  */
 export async function fetchAllBrCosmetics(): Promise<CosmeticItem[]> {
   const res = await fetch(`${API_BASE}/v2/cosmetics/br?language=en&responseFlags=7`, {
@@ -310,8 +312,8 @@ export async function fetchAllBrCosmetics(): Promise<CosmeticItem[]> {
 }
 
 /**
- * BR catalog without shop-history flags (~17MB raw). Still over Next’s 2MB fetch cache limit —
- * callers must slim + `unstable_cache` the derived payload (see cosmetic-sets).
+ * BR catalog without shop-history flags (~17MB raw). Still over Next’s 2MB fetch cache
+ * limit — use as a fallback when the full catalog fails; sets prefer fetchAllBrCosmetics.
  */
 export async function fetchBrCosmeticsLite(): Promise<CosmeticItem[]> {
   const res = await fetch(`${API_BASE}/v2/cosmetics/br?language=en`, {
@@ -329,6 +331,8 @@ export async function searchCosmetics(params: {
   rarity?: string
   set?: string
   matchMethod?: 'full' | 'contains' | 'starts' | 'ends'
+  /** Skip Next fetch Data Cache / revalidate timers (sets on-demand path). */
+  noStore?: boolean
 }) {
   const qs = new URLSearchParams({
     language: 'en',
@@ -353,9 +357,10 @@ export async function searchCosmetics(params: {
     return [] as CosmeticItem[]
   }
 
-  const res = await fetch(`${API_BASE}/v2/cosmetics/br/search/all?${qs.toString()}`, {
-    next: { revalidate: 86400 },
-  })
+  const res = await fetch(
+    `${API_BASE}/v2/cosmetics/br/search/all?${qs.toString()}`,
+    params.noStore ? { cache: 'no-store' } : { next: { revalidate: 86400 } }
+  )
   if (!res.ok) {
     if (res.status === 404) return []
     throw new Error(`Search API failed (${res.status})`)

@@ -4,11 +4,11 @@ import {
   isPrefixedLocale,
   toolMessageNamespace,
   type AppLocale,
-  type LocalizedToolSlug,
   type PrefixedLocale,
+  type ToolMessageSlug,
 } from '@/i18n/config'
 import { getMessages } from '@/i18n/get-messages'
-import { absoluteLocaleUrl, hreflangAlternates, toolPath } from '@/i18n/pathnames'
+import { absoluteLocaleUrl, hreflangAlternates } from '@/i18n/pathnames'
 
 type ToolMeta = {
   metaTitle?: string
@@ -19,15 +19,15 @@ type ToolMeta = {
 
 export async function generateToolLocaleMetadata(
   localeRaw: string,
-  slug: LocalizedToolSlug
+  slug: ToolMessageSlug
 ): Promise<Metadata> {
   if (!isPrefixedLocale(localeRaw)) return {}
   const locale = localeRaw as PrefixedLocale
-  const messages = await getMessages(locale)
   const ns = toolMessageNamespace[slug]
+  const messages = await getMessages(locale, [`tools.${ns}`])
   const tools = (messages as { tools?: Record<string, ToolMeta> }).tools
   const tool = tools?.[ns] ?? {}
-  const path = toolPath(slug)
+  const path = `/tools/${slug}`
   const title = tool.metaTitle || tool.title || slug
   const description = tool.metaDescription || tool.description || ''
 
@@ -52,8 +52,8 @@ export function assertPrefixedLocale(locale: string): PrefixedLocale {
   return locale
 }
 
-export async function getToolMessages(locale: AppLocale, slug: LocalizedToolSlug) {
-  const messages = await getMessages(locale)
+export async function getToolMessages(locale: AppLocale, slug: ToolMessageSlug) {
   const ns = toolMessageNamespace[slug]
+  const messages = await getMessages(locale, [`tools.${ns}`])
   return (messages as { tools?: Record<string, ToolMeta> }).tools?.[ns] ?? {}
 }

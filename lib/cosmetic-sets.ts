@@ -1,5 +1,5 @@
-import { unstable_cache } from 'next/cache'
 import {
+  fetchAllBrCosmetics,
   fetchBrCosmeticsLite,
   fetchNewCosmetics,
   fetchShop,
@@ -8,9 +8,9 @@ import {
 } from '@/lib/fortnite-api'
 
 /**
- * Cap for sitemap + static params. Keep these equal: sitemap URLs that are not
- * prebuilt become on-demand ISR writes (the main Vercel write-unit burn).
- * Full catalog search still lives on /sets.
+ * Cap for sitemap + static params. Keep these equal so we do not advertise
+ * set URLs we did not prerender. Unknown slugs can still render on demand
+ * (dynamicParams true) until the next build absorbs them.
  */
 export const SETS_SITEMAP_CAP = 800
 export const SETS_STATIC_PARAMS_CAP = SETS_SITEMAP_CAP
@@ -25,6 +25,14 @@ export type LiveSet = {
   thumb: string | null
   sampleCount: number
 }
+
+type CatalogIndex = {
+  sets: LiveSet[]
+  membersBySlug: Map<string, CosmeticItem[]>
+}
+
+/** One bulk catalog parse per Node process / build — shared by params, sitemap, pages. */
+let catalogIndexPromise: Promise<CatalogIndex> | null = null
 
 export function slugifySetName(name: string) {
   const slug = name
@@ -104,7 +112,6 @@ function upsertSet(
 
 function sortSets(sets: LiveSet[]) {
   return [...sets].sort((a, b) => {
-    // Page 1 should lead with current-build new sets, then tonight’s shop.
     if (a.fromNew !== b.fromNew) return a.fromNew ? -1 : 1
     if (a.inShop !== b.inShop) return a.inShop ? -1 : 1
     if (b.sampleCount !== a.sampleCount) return b.sampleCount - a.sampleCount
@@ -112,16 +119,35 @@ function sortSets(sets: LiveSet[]) {
   })
 }
 
+function pushMember(
+  membersByKey: Map<string, CosmeticItem[]>,
+  item: CosmeticItem
+) {
+  const key = item.set?.trim().toLowerCase()
+  if (!key) return
+  const list = membersByKey.get(key)
+  if (list) {
+    if (!list.some((m) => m.id === item.id)) list.push(item)
+  } else {
+    membersByKey.set(key, [item])
+  }
+}
+
 /**
- * Build the slim set index. Raw BR catalog is 17MB+ (over Next’s 2MB fetch cache), so we
- * fetch no-store, shrink to LiveSet[], and cache that list via unstable_cache below.
+ * Fresh bulk Fortnite-API fetch once per build. Prefers the full catalog
+ * (shop history for set pages); falls back to lite if the heavy call fails.
+ * Shop + new-cosmetics run in parallel for tonight / current-build flags.
  */
-async function buildCatalogSets(): Promise<LiveSet[]> {
+async function buildCatalogIndex(): Promise<CatalogIndex> {
+  console.info('[cosmetic-sets] catalog fetched')
   try {
-    const [catalog, shop, fresh] = await Promise.all([
-      fetchBrCosmeticsLite().catch(() => [] as CosmeticItem[]),
-      fetchShop().catch(() => null),
-      fetchNewCosmetics().catch(() => null),
+    const catalog = await fetchAllBrCosmetics().catch(async () => {
+      console.warn('[cosmetic-sets] full catalog failed; falling back to lite')
+      return fetchBrCosmeticsLite()
+    })
+    const [shop, fresh] = await Promise.all([
+      fetchShop({ noStore: true }).catch(() => null),
+      fetchNewCosmetics({ noStore: true }).catch(() => null),
     ])
 
     const shopItems = (shop?.offers || []).flatMap((offer) => offer.items)
@@ -135,6 +161,7 @@ async function buildCatalogSets(): Promise<LiveSet[]> {
 
     const byKey = new Map<string, SetDraft>()
     const usedSlugs = new Set<string>()
+    const membersByKey = new Map<string, CosmeticItem[]>()
 
     for (const item of catalog) {
       const key = item.set?.trim().toLowerCase()
@@ -142,36 +169,55 @@ async function buildCatalogSets(): Promise<LiveSet[]> {
         inShop: key ? shopKeys.has(key) : false,
         fromNew: key ? newKeys.has(key) : false,
       })
+      pushMember(membersByKey, item)
     }
 
-    // Shop / new-build may include set members not yet reflected in the cached catalog.
-    for (const item of shopItems) upsertSet(byKey, usedSlugs, item, { inShop: true })
-    for (const item of newItems) upsertSet(byKey, usedSlugs, item, { fromNew: true })
+    // Shop / new-build may include set members not yet in the bulk catalog.
+    for (const item of shopItems) {
+      upsertSet(byKey, usedSlugs, item, { inShop: true })
+      pushMember(membersByKey, item)
+    }
+    for (const item of newItems) {
+      upsertSet(byKey, usedSlugs, item, { fromNew: true })
+      pushMember(membersByKey, item)
+    }
 
-    return sortSets(
+    const sets = sortSets(
       [...byKey.values()].map(({ thumbIsOutfit: _drop, ...set }) => set)
     )
+
+    const membersBySlug = new Map<string, CosmeticItem[]>()
+    for (const [key, draft] of byKey) {
+      membersBySlug.set(draft.slug, membersByKey.get(key) ?? [])
+    }
+
+    return { sets, membersBySlug }
   } catch {
-    return []
+    return { sets: [], membersBySlug: new Map() }
   }
 }
 
+function getCatalogIndex(): Promise<CatalogIndex> {
+  if (!catalogIndexPromise) {
+    catalogIndexPromise = buildCatalogIndex()
+  }
+  return catalogIndexPromise
+}
+
 /**
- * Full BR cosmetic-set index (cached slim list — not the 17–38MB raw catalog).
- * Use for /sets search and detail resolution.
+ * Full BR cosmetic-set index from THIS build’s bulk fetch (no timer cache).
+ * Shared by /sets, generateStaticParams, sitemap, and set detail pages.
  */
-export const fetchCatalogSets = unstable_cache(buildCatalogSets, ['fortnite-catalog-sets-v2'], {
-  // Daily — list carries inShop/fromNew flags used by /sets UI.
-  revalidate: 86400,
-  tags: ['fortnite-sets'],
-})
+export async function fetchCatalogSets(): Promise<LiveSet[]> {
+  return (await getCatalogIndex()).sets
+}
 
 /** @deprecated Prefer fetchCatalogSets — kept as alias for call sites that meant “sets index”. */
 export async function fetchLiveSets(): Promise<LiveSet[]> {
   return fetchCatalogSets()
 }
 
-/** Shop + current-build sets only (for “tonight” strips / static params). */
+/** Shop + current-build sets only (for “tonight” strips / related links). */
 export async function fetchHighlightedSets(): Promise<LiveSet[]> {
   const all = await fetchCatalogSets()
   const highlighted = all.filter((s) => s.inShop || s.fromNew)
@@ -209,22 +255,35 @@ function liveSetFromMembers(
   }
 }
 
-/** Catalog first; otherwise Fortnite-API set search (real sets should not 404). */
+/**
+ * Catalog index first. Between builds, unknown slugs fall back to a small
+ * Fortnite-API search (no revalidate timer) so new sets work until the next build.
+ */
 export async function resolveSetBySlug(slug: string): Promise<LiveSet | null> {
   if (!SET_SLUG_RE.test(slug) || slug.length > 80) return null
 
-  const catalog = await fetchCatalogSets()
-  const fromCatalog = getLiveSet(catalog, slug)
+  const { sets, membersBySlug } = await getCatalogIndex()
+  const fromCatalog = getLiveSet(sets, slug)
   if (fromCatalog) return fromCatalog
+
+  // Index still warm but slug missing — try members map key mismatch edge case.
+  if (membersBySlug.has(slug)) {
+    const members = membersBySlug.get(slug) ?? []
+    return liveSetFromMembers(slug, members, { inShop: false, fromNew: false })
+  }
 
   const query = slug.replace(/-/g, ' ').trim()
   if (query.length < 2) return null
 
   const [fullHits, containsHits, shop, fresh] = await Promise.all([
-    searchCosmetics({ set: query, matchMethod: 'full' }).catch(() => [] as CosmeticItem[]),
-    searchCosmetics({ set: query, matchMethod: 'contains' }).catch(() => [] as CosmeticItem[]),
-    fetchShop().catch(() => null),
-    fetchNewCosmetics().catch(() => null),
+    searchCosmetics({ set: query, matchMethod: 'full', noStore: true }).catch(
+      () => [] as CosmeticItem[]
+    ),
+    searchCosmetics({ set: query, matchMethod: 'contains', noStore: true }).catch(
+      () => [] as CosmeticItem[]
+    ),
+    fetchShop({ noStore: true }).catch(() => null),
+    fetchNewCosmetics({ noStore: true }).catch(() => null),
   ])
   const items = fullHits.length ? fullHits : containsHits
   const shopItems = (shop?.offers || []).flatMap((offer) => offer.items)
@@ -235,20 +294,26 @@ export async function resolveSetBySlug(slug: string): Promise<LiveSet | null> {
   })
 }
 
-async function loadSetMembers(slug: string, name: string, backend?: string) {
-  let items = await searchCosmetics({ set: name, matchMethod: 'full' }).catch(
-    () => [] as CosmeticItem[]
-  )
+async function loadSetMembersFromSearch(slug: string, name: string, backend?: string) {
+  let items = await searchCosmetics({
+    set: name,
+    matchMethod: 'full',
+    noStore: true,
+  }).catch(() => [] as CosmeticItem[])
   if (items.length <= 1 && backend) {
-    const byBackend = await searchCosmetics({ set: backend, matchMethod: 'full' }).catch(
-      () => [] as CosmeticItem[]
-    )
+    const byBackend = await searchCosmetics({
+      set: backend,
+      matchMethod: 'full',
+      noStore: true,
+    }).catch(() => [] as CosmeticItem[])
     if (byBackend.length > items.length) items = byBackend
   }
   if (items.length <= 1) {
-    const loose = await searchCosmetics({ set: name, matchMethod: 'contains' }).catch(
-      () => [] as CosmeticItem[]
-    )
+    const loose = await searchCosmetics({
+      set: name,
+      matchMethod: 'contains',
+      noStore: true,
+    }).catch(() => [] as CosmeticItem[])
     const filtered = loose.filter(
       (item) => item.set && slugifySetName(item.set) === slug
     )
@@ -257,14 +322,15 @@ async function loadSetMembers(slug: string, name: string, backend?: string) {
   return items
 }
 
-/** Cached per set — cuts Fortnite-API search spam on ISR regenerations. */
+/**
+ * Members from THIS build’s bulk catalog when present. On-demand unknown slugs
+ * use a small search with no revalidate timer (page stays permanently cached).
+ */
 export async function fetchSetMembers(set: LiveSet): Promise<CosmeticItem[]> {
-  const cached = unstable_cache(
-    () => loadSetMembers(set.slug, set.name, set.backend),
-    ['set-members-v1', set.slug],
-    { revalidate: 604800, tags: ['fortnite-sets', `set-${set.slug}`] }
-  )
-  return cached()
+  const { membersBySlug } = await getCatalogIndex()
+  const fromIndex = membersBySlug.get(set.slug)
+  if (fromIndex && fromIndex.length > 0) return fromIndex
+  return loadSetMembersFromSearch(set.slug, set.name, set.backend)
 }
 
 export function summarizeSetMembers(items: CosmeticItem[]) {
@@ -427,7 +493,7 @@ export function buildSetEditorial(
         ? `${summary.withHistory} member${summary.withHistory === 1 ? '' : 's'} have Item Shop history`
         : null,
       summary.exclusive
-        ? `${summary.exclusive} show no shop days (Battle Pass, exclusive, or not sold yet)`
+        ? `${summary.exclusive} show no shop days (Battle Pass, exclusive, or not released yet)`
         : null,
       summary.firstShop && summary.lastShop
         ? `Earliest logged shop day ${formatSetDay(summary.firstShop)}; most recent ${formatSetDay(summary.lastShop)}`
@@ -527,7 +593,7 @@ export const SETS_HOWTO = [
   },
   {
     title: 'Shop vs full index',
-    body: '“In shop” means something from that set is in tonight’s Item Shop. “New build” means a member shipped in the current pak. Everything else is still searchable for item lookup.',
+    body: '“In shop” means something from that set is in tonight’s Item Shop. “New build” means a member shipped in the current pak. Everything else is still searchable for item lookup. Flags refresh on each production build.',
   },
 ] as const
 
@@ -573,6 +639,6 @@ export const SET_DETAIL_FAQS = [
   {
     question: 'Will this URL stay up?',
     answer:
-      'If Fortnite-API still has a set with this name, the page stays. The /sets index searches the full catalog so older collabs stay findable even when they are not in tonight’s shop.',
+      'If Fortnite-API still has a set with this name, the page stays. The /sets index searches the full catalog so older collabs stay findable even when they are not in tonight’s shop. New sets between builds resolve on first visit, then get absorbed into the next production build.',
   },
 ]

@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+import { LocaleChrome } from '@/components/locale-chrome'
 import { FortniteMapView } from '@/components/fortnite-map-view'
 import { assertPrefixedLocale } from '@/i18n/tool-metadata'
 import { getMessages } from '@/i18n/get-messages'
 import { absoluteLocaleUrl, hreflangAlternates } from '@/i18n/pathnames'
 import { isPrefixedLocale, type PrefixedLocale } from '@/i18n/config'
+
+export const dynamic = 'force-static'
+export const revalidate = false
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -13,9 +15,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: raw } = await params
   if (!isPrefixedLocale(raw)) return {}
   const locale = raw as PrefixedLocale
-  const messages = await getMessages(locale)
-  const map = (messages as { fortniteMap?: { metaTitle?: string; metaDescription?: string } })
-    .fortniteMap
+  const messages = await getMessages(locale, ['fortniteMap'])
+  const map = messages.fortniteMap as
+    | { metaTitle?: string; metaDescription?: string }
+    | undefined
   const title = map?.metaTitle || 'Fortnite Interactive Map'
   const description = map?.metaDescription || ''
   return {
@@ -35,14 +38,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function LocaleFortniteMapPage({ params }: Props) {
-  const { locale } = await params
-  assertPrefixedLocale(locale)
+  const { locale: raw } = await params
+  const locale = assertPrefixedLocale(raw)
 
   return (
-    <>
-      <Navbar />
+    <LocaleChrome locale={locale} namespaces={['fortniteMap']}>
       <FortniteMapView />
-      <Footer />
-    </>
+    </LocaleChrome>
   )
 }

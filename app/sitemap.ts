@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { posts, categories } from '@/lib/posts'
 import { siteConfig } from '@/lib/site'
-import { localizedGuidePaths, localizedToolSlugs, prefixedLocales } from '@/i18n/config'
 import { fetchCatalogSets, SETS_SITEMAP_CAP } from '@/lib/cosmetic-sets'
 import { DROP_GUIDES } from '@/lib/drop-guides'
 import { SEASON_HUB_REVIEWED_ISO } from '@/lib/season-hub'
@@ -69,46 +68,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = siteConfig.url
   const liveSets = (await fetchCatalogSets()).slice(0, SETS_SITEMAP_CAP)
   const hubModified = new Date(SEASON_HUB_REVIEWED_ISO)
-
-  const localeRoutes: MetadataRoute.Sitemap = prefixedLocales.flatMap((locale) => [
-    {
-      url: `${base}/${locale}`,
-      lastModified: hubModified,
-      changeFrequency: 'weekly' as const,
-      priority: 0.75,
-    },
-    {
-      url: `${base}/${locale}/tools`,
-      lastModified: hubModified,
-      changeFrequency: 'weekly' as const,
-      priority: 0.65,
-    },
-    {
-      url: `${base}/${locale}/fortnite-map`,
-      lastModified: hubModified,
-      changeFrequency: 'weekly' as const,
-      priority: 0.8,
-    },
-    ...localizedGuidePaths.map((path) => ({
-      url: `${base}/${locale}${path}`,
-      lastModified: hubModified,
-      changeFrequency: 'weekly' as const,
-      priority: path === '/guides' ? 0.75 : 0.6,
-    })),
-    ...localizedToolSlugs
-      .filter(
-        (slug) =>
-          slug !== 'kd-calculator' &&
-          slug !== 'battle-pass-xp-calculator' &&
-          slug !== 'weapon-damage-calculator'
-      )
-      .map((slug) => ({
-        url: `${base}/${locale}/tools/${slug}`,
-        lastModified: hubModified,
-        changeFrequency: 'weekly' as const,
-        priority: slug === 'player-stats' ? 0.8 : 0.55,
-      })),
-  ])
 
   const toolPaths = [
     '/fortnite-map',
@@ -300,7 +259,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...staticRoutes,
     ...toolRoutes,
-    ...localeRoutes,
     ...categoryRoutes,
     ...guidePageRoutes,
     ...leakPageRoutes,

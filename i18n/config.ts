@@ -180,8 +180,8 @@ export function toolMessageId(href: string): string {
   return href.replace(/^\/tools\//, '').replace(/^\//, '').replace(/\//g, '-')
 }
 
-/** Message namespace under tools.* for a slug */
-export const toolMessageNamespace: Record<LocalizedToolSlug, string> = {
+/** Message namespace under tools.* for a slug (includes locale tool pages beyond sitemap twins). */
+export const toolMessageNamespace = {
   'sensitivity-calculator': 'sensitivityCalculator',
   'kd-calculator': 'kdCalculator',
   'zone-timer': 'zoneTimer',
@@ -191,4 +191,6 @@ export const toolMessageNamespace: Record<LocalizedToolSlug, string> = {
   'fps-settings': 'fpsSettings',
   keybinds: 'keybinds',
   'player-stats': 'playerStats',
-}
+} as const satisfies Record<string, string>
+
+export type ToolMessageSlug = keyof typeof toolMessageNamespace

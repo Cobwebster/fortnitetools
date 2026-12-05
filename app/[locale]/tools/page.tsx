@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+import { LocaleChrome } from '@/components/locale-chrome'
 import { ToolsPageContent } from '@/components/tools-page-content'
 import { isPrefixedLocale, type PrefixedLocale } from '@/i18n/config'
 import { getMessages } from '@/i18n/get-messages'
 import { absoluteLocaleUrl, hreflangAlternates } from '@/i18n/pathnames'
+
+export const dynamic = 'force-static'
+export const revalidate = false
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -13,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: raw } = await params
   if (!isPrefixedLocale(raw)) return {}
   const locale = raw as PrefixedLocale
-  const messages = await getMessages(locale)
+  const messages = await getMessages(locale, ['toolsPage'])
   const page = messages.toolsPage as { metaTitle: string; metaDescription: string }
 
   return {
@@ -33,14 +35,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function LocaleToolsPage({ params }: Props) {
-  const { locale } = await params
-  if (!isPrefixedLocale(locale)) notFound()
+  const { locale: raw } = await params
+  if (!isPrefixedLocale(raw)) notFound()
+  const locale = raw as PrefixedLocale
 
   return (
-    <>
-      <Navbar />
+    <LocaleChrome locale={locale} namespaces={['toolsPage', 'catalog']}>
       <ToolsPageContent />
-      <Footer />
-    </>
+    </LocaleChrome>
   )
 }

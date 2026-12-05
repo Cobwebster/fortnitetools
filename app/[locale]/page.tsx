@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+import { LocaleChrome } from '@/components/locale-chrome'
 import { HomePageContent } from '@/components/home-page-content'
 import { isPrefixedLocale, type PrefixedLocale } from '@/i18n/config'
 import { getMessages } from '@/i18n/get-messages'
@@ -16,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: raw } = await params
   if (!isPrefixedLocale(raw)) return {}
   const locale = raw as PrefixedLocale
-  const messages = await getMessages(locale)
+  const messages = await getMessages(locale, ['homeMeta'])
   const meta = messages.homeMeta as { title: string; description: string }
 
   return {
@@ -36,14 +35,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function LocaleHomePage({ params }: Props) {
-  const { locale } = await params
-  if (!isPrefixedLocale(locale)) notFound()
+  const { locale: raw } = await params
+  if (!isPrefixedLocale(raw)) notFound()
+  const locale = raw as PrefixedLocale
 
   return (
-    <>
-      <Navbar />
+    <LocaleChrome locale={locale} namespaces={['home', 'homeMeta']}>
       <HomePageContent />
-      <Footer />
-    </>
+    </LocaleChrome>
   )
 }

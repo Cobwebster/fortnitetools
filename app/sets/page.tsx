@@ -7,8 +7,9 @@ import { fetchCatalogSets, SETS_HOWTO, SETS_INDEX_FAQS } from '@/lib/cosmetic-se
 import { CURRENT_SEASON } from '@/lib/season'
 import { breadcrumbJsonLd, faqJsonLd } from '@/lib/seo'
 
-/** Daily — index badges (“In shop” / “New”) track tonight’s rotation. */
-export const revalidate = 86400
+/** Build-time catalog + shop/new flags; no revalidate timer (daily deploys refresh). */
+export const dynamic = 'force-static'
+export const revalidate = false
 
 export default async function SetsIndexPage() {
   const sets = await fetchCatalogSets()

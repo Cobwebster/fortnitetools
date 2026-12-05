@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+import { LocaleChrome } from '@/components/locale-chrome'
 import { GuideArticleView } from '@/components/guide-article-view'
 import { getLocalizedPosts, getPostBySlug, localizedGuideSlugs } from '@/lib/posts'
 import { assertPrefixedLocale } from '@/i18n/tool-metadata'
@@ -14,6 +13,9 @@ import {
   type PrefixedLocale,
 } from '@/i18n/config'
 import { articleJsonLd, breadcrumbJsonLd } from '@/lib/seo'
+
+export const dynamic = 'force-static'
+export const revalidate = false
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
@@ -29,9 +31,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const key = guideMessageKey(slug)
   if (!post || !key) return {}
 
-  const messages = await getMessages(locale)
-  const article = (messages as { guides?: Record<string, { metaTitle?: string; metaDescription?: string; title?: string; excerpt?: string }> })
-    .guides?.[key]
+  const messages = await getMessages(locale, ['guides'])
+  const article = (
+    messages as {
+      guides?: Record<
+        string,
+        { metaTitle?: string; metaDescription?: string; title?: string; excerpt?: string }
+      >
+    }
+  ).guides?.[key]
   const path = `/guides/${post.category}/${post.slug}`
   const title = article?.metaTitle || article?.title || post.title
   const description = article?.metaDescription || article?.excerpt || post.excerpt
@@ -60,8 +68,9 @@ export default async function LocaleGuideArticlePage({ params }: Props) {
   const key = guideMessageKey(slug)
   if (!post || !key || post.category !== 'how-to') notFound()
 
-  const messages = await getMessages(locale)
-  const article = (messages as { guides?: Record<string, { title?: string; excerpt?: string }> }).guides?.[key]
+  const messages = await getMessages(locale, ['guides'])
+  const article = (messages as { guides?: Record<string, { title?: string; excerpt?: string }> })
+    .guides?.[key]
   const title = article?.title || post.title
   const excerpt = article?.excerpt || post.excerpt
   const path = `/guides/${post.category}/${post.slug}`
@@ -88,7 +97,7 @@ export default async function LocaleGuideArticlePage({ params }: Props) {
   ])
 
   return (
-    <>
+    <LocaleChrome locale={locale} namespaces={['guides']}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }}
@@ -97,14 +106,12 @@ export default async function LocaleGuideArticlePage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbsLd) }}
       />
-      <Navbar />
       <GuideArticleView
         post={post}
         recommended={recommended}
         prevPost={prevPost}
         nextPost={nextPost}
       />
-      <Footer />
-    </>
+    </LocaleChrome>
   )
 }

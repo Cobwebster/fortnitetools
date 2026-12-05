@@ -4,7 +4,7 @@ import { getMessages } from './get-messages'
 
 /**
  * Avoid `headers()` here — it opts routes into dynamic rendering and raises
- * Fluid/ISR cost. Prefixed locales get messages from `app/[locale]/layout.tsx`.
+ * Fluid/ISR cost. Prefixed locales get slim messages via LocaleChrome, not this file.
  */
 export default getRequestConfig(async () => {
   return {
