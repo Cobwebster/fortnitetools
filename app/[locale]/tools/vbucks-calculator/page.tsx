@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from 'next'
 import { LocaleChrome } from '@/components/locale-chrome'
-import { VbucksCalculatorView } from '@/components/vbucks-calculator-view'
+import { VBucksCalculatorView } from '@/components/vbucks-calculator-view'
 import {
   assertPrefixedLocale,
   generateToolLocaleMetadata,
@@ -22,7 +22,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <LocaleChrome locale={locale} namespaces={['tools.vbucks']}>
-      <VbucksCalculatorView />
+      <VBucksCalculatorView />
     </LocaleChrome>
   )
 }

@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from 'next'
 import { LocaleChrome } from '@/components/locale-chrome'
-import { KdCalculatorView } from '@/components/kd-calculator-view'
+import { KDCalculatorView } from '@/components/kd-calculator-view'
 import {
   assertPrefixedLocale,
   generateToolLocaleMetadata,
@@ -22,7 +22,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <LocaleChrome locale={locale} namespaces={['tools.kdCalculator']}>
-      <KdCalculatorView />
+      <KDCalculatorView />
     </LocaleChrome>
   )
 }
