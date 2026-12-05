@@ -675,13 +675,14 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
   {
     slug: 'avengers-doomsday-lego-fortnite-odyssey-doctor-doom',
     title:
-      'Avengers: Doomsday x Fortnite: Doctor Doom, Thor, Cyclops, Gambit Cards & LEGO Odyssey',
+      'Avengers: Doomsday x Fortnite: Doctor Doom LEGO Odyssey, Thor Mythics & Doomstadt',
     excerpt:
-      'Avengers: Doomsday x Fortnite: Doctor Doom, leaked/teased Thor & Cyclops, Gambit’s Playing Cards for Infinite (Gambit skin unconfirmed), LEGO Odyssey: DOOMED from 5 Dec. Fresh: Cyclops officially teased as a Mythic for Fortnite Infinite (“Seeing Red - Careful where you look”); mechanics not revealed.',
+      'Official LEGO trailer (4 Dec): Doctor Doom invades LEGO Fortnite Odyssey on 5 Dec; Doomstadt’s shield drops 18 Dec — Magictech Jammer, fight Doom (“Or is it?”). Doctor Doom skin teased. Avengers: Doomsday promo (Hemsworth & Simu Liu) + gameplay trailer. Leaked MCU Thor + Stormbreaker/hammer Mythics. Web-Shooters teased for LEGO (Spider-Man link = speculation).',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-12-02',
-    readTime: 4,
+    confirmedDate: '2026-12-04',
+    readTime: 6,
     featured: true,
     tags: [
       'fortnite avengers doomsday',
@@ -698,6 +699,22 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
       'avengers doomsday fortnite thor cyclops',
     ],
     content: `
+## Update — 4 December: official LEGO trailer + Avengers promo
+
+Epic’s official **LEGO Fortnite** trailer (**4 December 2026**) locks the Odyssey beat:
+
+- On **5 December**, **Doctor Doom** invades **LEGO Fortnite Odyssey** and his machines start remaking your world in his image
+- On **18 December**, **Doomstadt’s shield** comes down — build a **Magictech Jammer** to break through, fight inside, and face **Doctor Doom** himself (with an **“Or is it?”** twist tease)
+- A **Doctor Doom** skin was **teased** alongside (name / price / BR path **not announced**)
+
+Also official around the same window: an **Avengers: Doomsday × Fortnite** promo starring **Chris Hemsworth** and **Simu Liu**, plus an official **gameplay trailer**.
+
+**Leaked for Infinite:** first look at an **MCU Thor** outfit in the Infinite lobby, and **Stormbreaker** plus Thor’s **hammer** leaked as **Mythics** for **[Fortnite Infinite](/leaks/fortnite-infinite-season-1)**. **Cyclops** and **Thor** skins were already known from earlier art / teasers. Prices **not announced**.
+
+**LEGO Web-Shooters:** LEGO teased **Web-Shooters** coming to LEGO Fortnite for the collab. Fans link that to **Spider-Man** rumours — that link is **speculation**; nothing Spider-Man-named has been announced. Do **not** treat actor casting chatter as confirmed.
+
+Epic’s community post covers the Odyssey invasion / Doomstadt timeline in more detail: [Doctor Doom wants your world](https://communities.epicgames.com/thread/doctor-doom-wants-your-world-defend-lego-fortnite-odyssey/u2JA).
+
 ## Update — 3 December: Cyclops Mythic tease
 
 Cyclops is now **officially teased** as a **Mythic** item for **[Fortnite Infinite](/leaks/fortnite-infinite-season-1)** with the line **“Seeing Red - Careful where you look.”** Exact Mythic **mechanics are not revealed**. Treat this as an Infinite-season Marvel tease, separate from the LEGO Odyssey key-art Cyclops until Epic posts kit details.
@@ -757,15 +774,21 @@ The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key a
 **Is DOOMED the next LEGO Pass?**
 **Unknown.** Soaring Skies ends **5 December** (Crew perk); DOOMED launches the same day. Treat any “next pass” claim as **unconfirmed**.
 
-**Filed:** 1 December 2026. **Updated:** 3 December 2026. Status: **Watching**.
+**When does Doomstadt’s shield drop?**
+**18 December 2026** (official LEGO trailer / community post). Build a **Magictech Jammer**, fight inside, face Doctor Doom — with an **“Or is it?”** tease.
+
+**Is there a Doctor Doom / Thor skin?**
+A **Doctor Doom** skin was **teased**. **Cyclops** and **Thor** looks were already in the art / Infinite teasers; MCU **Thor** plus **Stormbreaker** / hammer Mythics are **leaked** for Infinite. Prices **not announced**.
+
+**Filed:** 1 December 2026. **Updated:** 4 December 2026. Status: **Watching**.
 `,
   },
   {
     slug: 'fortnite-infinite-season-1',
     title:
-      'Fortnite Infinite Season 1 (Dec 5): Locker Carryover, Teasers, Hope Pickaxe & Marvel',
+      'Fortnite Infinite Season 1 Dec 5: Map Teasers, Continue Run, Infinite Rarity & Marvel',
     excerpt:
-      'Official: Fortnite Infinite Season 1 launches 5 Dec after Out of Time — Locker carries over. Fresh 2–3 Dec teasers: Octo-Arms (“The Upper Hand”), more map looks + Jonesy statue, code 0PT-CBL-457 “NaNa Fight,” Cyclops Mythic “Seeing Red,” leaked login screen. Same day: Design Mode + UEFN custom outfits (v44.00). Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
+      'Official: Infinite Season 1 launches 5 Dec after Out of Time. Fresh 3–4 Dec teasers: “Cry me a river,” “Something’s fishy,” “The Big Guns,” Afu Chan loading screen code 1ST-5TR-1K3, Continue Run, Infinite rarity tier, Sprites stay. Leaked MCU Thor + Stormbreaker/hammer Mythics. Epic: season on track for 100M+ players.',
     category: 'chapter',
     status: 'watching',
     date: '2026-11-30',
@@ -796,8 +819,35 @@ The update is titled **LEGO Odyssey: DOOMED**, centres on Doctor Doom, and key a
       'cyclops mythic fortnite',
       '0pt-cbl-457 fortnite',
       'uefn custom outfits infinite',
+      '1st-5tr-1k3 fortnite',
+      'continue run fortnite',
+      'infinite rarity fortnite',
+      'thor stormbreaker fortnite',
     ],
     content: `
+## Update — 3–4 December 2026
+
+New official teasers across **3–4 December**:
+
+- **“Cry me a river — Or something a little more useful”**
+- **“Something’s fishy — And it’s not the fish”**
+- **“The Big Guns — you haven’t seen anything yet”**
+- Loading screen by artist **Afu Chan** with code **1ST-5TR-1K3** and the line **“Ride of the Wall Warden — Dangers lie beyond that Wall”**
+- More **map teasers / close looks** at the Infinite map
+- A new **skin & weapons** teaser
+- **Battle Royale key art**
+- **Leaked Battle Pass skins** glimpsed on the map art (treat as **leaked / unconfirmed** names until Epic posts a roster)
+- A new **Infinite lobby**
+- A new **“Continue Run”** feature shown in-game — how it works is **not explained**; do not invent mechanics
+- **Sprites confirmed to stay** in Infinite
+- A new **“Infinite”** item rarity tier with upgraded graphics
+
+**Epic player notes:** Epic says the current season will top **100 million** players, and **November** was Fortnite’s **biggest month of the year**.
+
+**Marvel / Thor (leaked):** first look at an **MCU Thor** skin in the Infinite lobby, plus **Stormbreaker** and Thor’s **hammer** leaked as **Mythics** for Infinite — see **[Avengers: Doomsday / LEGO Doom](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**. Prices **not announced**.
+
+**27 December portal teaser date:** files still list a teaser slot around **27 December** — possibly a **placeholder** or **Winterfest**-related; that reading is **speculation**. Context: **[Winterfest 2026 dates](/leaks/fortnite-winterfest-2026-dates)**.
+
 ## Update — 2–3 December 2026
 
 New teasers across **2–3 December**:
@@ -842,7 +892,7 @@ On **30 November 2026**, Epic officially announced **Fortnite Infinite: Season 1
 | **Out of Time** event start | **5 Dec · 11:00 AM PT** / **2:00 PM ET** / **7:00 PM UK** |
 | **Fortnite Infinite: Season 1** | **Saturday 5 December 2026**, right after Out of Time |
 
-Out of Time is the Chapter 7 wrap show — Captain X’s identity reveal sits there. Full event detail: **[Out of Time / Captain X](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Identity speculation: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+Out of Time is the Chapter 7 wrap show — and the **Drake concert** (**Captain X** is **Drake**, official). Full event detail: **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**. Identity write-up: **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**.
 
 Same day also stacks **[Fortnite Crew changes](/leaks/fortnite-crew-changes-december-2026-neko-final-crew-skin)** (including **N.E.K.O.** as the final Crew Pack outfit), **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, and **[LEGO Odyssey: DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)**.
 
@@ -913,9 +963,11 @@ A previously leaked **Season 2** start of **4 March 2027** still appears on the 
 
 ## What is confirmed vs not
 
-**Confirmed / official teasers (30 Nov–3 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; **entire Locker carries over**; map key art + newer HD / wall teasers; Marvel credited (including Gambit Playing Cards tease); daily portal codes at **14:00 UK**; **1ST-P3R-50N** / HD first-person teasers; **4C3-0F5-P4D** Warden Ambush skins tease; all Treasure Hunters Sprites → Strongbox Back Bling on launch day; free **Hope Pickaxe** login reward through **4 Dec 11:59 PM ET**; teaser cadence (~20 pieces; timed clips + some codes).
+**Confirmed / official teasers (30 Nov–4 Dec 2026):** brand is **Fortnite Infinite: Season 1**; numbered Chapters are ending; launch **5 December 2026** after Out of Time; **entire Locker carries over**; map key art + newer HD / wall teasers; **Cry me a river / Something’s fishy / The Big Guns**; **1ST-5TR-1K3** Wall Warden loading screen (Afu Chan); **Continue Run** shown (mechanics unexplained); **Sprites stay**; **Infinite** rarity tier; Marvel credited (Gambit Playing Cards + Cyclops Mythic tease); daily portal codes at **14:00 UK**; **1ST-P3R-50N** / HD first-person teasers; **4C3-0F5-P4D** Warden Ambush; Sprites → Strongbox Back Bling on launch day; free **Hope Pickaxe** through **4 Dec 11:59 PM ET**; Epic **100M+** season / November biggest-month notes; teaser cadence (~20 pieces; timed clips + some codes).
 
-**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; whether first-person is a BR camera toggle or a separate playlist; whether the leaked **4 Mar 2027** Season 2 date still holds.
+**Leaked / unconfirmed:** MCU **Thor** lobby look; **Stormbreaker** / hammer as Mythics; Battle Pass skins glimpsed on map art; meaning of a **27 Dec** portal teaser date in files.
+
+**Not confirmed:** future numbering after Season 1; official POI names (including “Loop Island” / “Barrier Bay”); full Battle Pass roster; Continue Run rules; whether first-person is a BR camera toggle or a separate playlist; whether the leaked **4 Mar 2027** Season 2 date still holds.
 
 ## Quick FAQ
 
@@ -935,7 +987,7 @@ Out of Time starts **11:00 AM PT / 2:00 PM ET / 7:00 PM UK** (doors **40 minutes
 Marvel is **credited** in the Season 1 teasers. LEGO Fortnite’s **[DOOMED / Avengers: Doomsday](/leaks/avengers-doomsday-lego-fortnite-odyssey-doctor-doom)** update also lands **5 December**. Specific BR Marvel locker rows are still **unconfirmed**.
 
 **What skins are in Fortnite Infinite Season 1?**
-Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and two unrevealed background characters. The Battle Pass lineup is **not** out yet. All Treasure Hunters Sprites become **Strongbox Back Bling** on launch day (Ted Timmins).
+Key art / loading art shows a new superhero-style **Brite Bomber**, an evil / armoured **Peely**, and more characters still being teased (including Wall Warden art via **1ST-5TR-1K3**). Leaked Battle Pass glimpses on map art and an MCU **Thor** lobby look are **unconfirmed**. The Battle Pass lineup is **not** fully out. **Sprites stay** in Infinite; Treasure Hunters Sprites also become **Strongbox Back Bling** on launch day (Ted Timmins).
 
 **How do Fortnite Infinite codes and teasers work?**
 Most video clips unlock on a **timer** on the teaser site (no code). Daily portal codes unlock at **14:00 UK** (**6:00 AM PT**) from **30 Nov–5 Dec**. **30 Nov:** **1NC0M1NG!** (Brite Landing). **1 Dec:** **1ST-P3R-50N** (first-person tease). The site also posts GPS coordinates for real-world anomaly teasers.
@@ -943,17 +995,19 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
 **Is first-person coming to Infinite?**
 **Officially teased** via the **1ST-P3R-50N** portal code and a short Epic gameplay clip on **1 December** — still **not** shipped, and the BR toggle vs separate playlist question is open. Details: **[First-person page](/leaks/fortnite-first-person-mode-battle-royale-leak)**.
 
-**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching**.
+**Filed:** 30 November 2026. **Updated:** 4 December 2026. Status: **Watching**.
 `,
   },
   {
     slug: 'fortnite-drake-captain-x',
-    title: 'Is Drake Captain X in Fortnite? Toronto Billboard & What We Know',
+    title:
+      'Drake Is Captain X: Fortnite Drake Concert Dec 5 Time (2 PM ET / 7 PM UK) & Skins',
     excerpt:
-      'Toronto Out of Time billboard watch still the leading Drake theory. Fresh: on 2 Dec Captain X gave Lacy (and StableRonaldo) Drake’s red Hotline Bling Moncler puffer on stream — read as a Hotline Bling-style skin tease. Epic has not named Captain X. Reveal 5 Dec · 2:00 PM ET.',
+      'Official: Drake is Captain X. Drake x Fortnite concert is the Out of Time finale on 5 Dec 2026 at 2:00 PM ET (7:00 PM UK / 19:00 UTC). Doors 1:20 PM ET. Teaser trailer out; Instagram hit 2M+ likes / 33M+ views. Drake outfit names and prices still not announced.',
     category: 'cosmetics',
     status: 'watching',
     date: '2026-11-30',
+    confirmedDate: '2026-12-04',
     readTime: 8,
     featured: true,
     image: '/images/leaks/fortnite-drake-captain-x.webp',
@@ -962,156 +1016,114 @@ Most video clips unlock on a **timer** on the teaser site (no code). Daily porta
       'drake captain x',
       'drake icon series skin',
       'who is captain x',
-      'out of time billboard',
+      'drake fortnite concert',
       'drake fortnite skin',
       'is drake captain x fortnite',
       'captain x fortnite identity',
-      'toronto fortnite billboard',
-      'drake toosie slide fortnite',
       'fortnite out of time drake',
+      'drake concert december 5',
+      'drake toosie slide fortnite',
       'solid gold captain x',
+      'hotline bling fortnite',
     ],
     content: `
-## Update — 2–3 December: Hotline Bling jacket tease
+## Update — 4 December: official — Drake is Captain X
 
-On **2 December 2026**, Captain X appeared on streamer **Lacy’s** stream and gave **Lacy** (and **StableRonaldo**) the **red Moncler puffer jacket** Drake wore in the **“Hotline Bling”** music video. Community coverage is reading that as a tease that a **Hotline Bling-style Drake skin** may also be coming. That is still a **tease / theory** — **Epic has not officially confirmed** Captain X is Drake, and there is still **no** Drake Icon Series outfit named in official materials.
+On **4 December 2026**, Fortnite **officially confirmed** that **Drake is Captain X**. Epic’s statement: Captain X arrived in the most recent season guiding players on an in-game adventure and appearing in real-world locations, sparking theories about who was behind the mask — and **“Drake is Captain X.”**
 
-## Update — 2 December: more city billboards + London bus
+Fortnite also announced a **Drake × Fortnite concert** on **Saturday 5 December 2026 at 2:00 PM ET** (**7:00 PM UK / 19:00 UTC**). That show **is** the Chapter 7 finale **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** musical performance — same date and start time as Epic’s [Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5) post. The announcement landed alongside streamers **Lacy** and **Clix**. An official **Drake × Fortnite teaser trailer** is out. Drake’s Instagram announcement passed **2 million likes** and **33 million views** within hours.
 
-More **Captain X** billboards have been reported in cities that match Drake’s timestamp-song titles:
-
-- **Toronto** — tied to **“5AM in Toronto”** (alongside the earlier Out of Time watch board)
-- **Charlotte** — **“8AM in Charlotte”**
-- **Dallas** — **“9AM in Dallas”**
-- **Calabasas** — **“4PM in Calabasas”**
-- **New York** — **“6PM in New York”**
-
-Separately, Captain X was spotted on a **London bus**, a placement community reports link to Drake’s **2018 “Nonstop”** music video. Those are **real-world teaser sightings** and song-geography breadcrumbs — **Epic still has not officially confirmed** Captain X is Drake.
-
-## Update — 30 November
-
-Captain X has made appearances in **Houston**, **Atlanta**, and **Las Vegas**, which fans link to Drake’s song **“Houstatlantavegas.”** He was also seen in **Beverly Hills** (where Drake owns a home) and around **Lil Wayne**, **Kai Cenat**, and NBA player **Jared McCain**, all of whom have ties to Drake. McCain was filmed saying he would see **“my guy”** on **December 5th**.
-
-The person appearing in costume at these sightings is **very unlikely** to be the actual artist. Captain X’s identity remains **unconfirmed** until the **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** reveal on **5 December**.
-
-Out of Time leads directly into **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**.
-
-## The Toronto billboard (30 November)
-
-Overnight **29/30 November 2026** (community posts circulating from about **02:00 UK on 30 Nov**), a Fortnite **Out of Time** live-event billboard was spotted in **Toronto** (Citytv / Yonge–Dundas area). The digital board reads roughly **“OUT OF TIME / LIVE IN FORTNITE”**, shows a large round **chronograph / sports-watch face**, then **“DEC 05 / 1:20PM EST”**, with a QR code and rating bug.
-
-That **1:20 PM EST** stamp matches Epic’s already-announced **doors-open** time — **not** the **2:00 PM ET** event start. Epic’s own Out of Time page had flagged **more event teasers around 30 November**; this board fits that window. It is still **not** a name confirmation.
-
-Community reports are treating the watch as a strong visual match for **Drake’s one-of-one custom iced white-gold Rolex Daytona** from his **Iceman** era. That reading is **speculation** until the **5 December** unmask. **Epic has not named Drake** as Captain X.
-
-Full event times, free reward, and official story beats: **[Out of Time live event / Captain X reveal](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
-
-## What the billboard confirms vs what it does not
-
-| Detail | Status |
+| Beat | Detail |
 | --- | --- |
-| Out of Time is live in Fortnite on **5 Dec** | **Already official** (Epic) — billboard repeats the date |
-| **1:20 PM EST** on the board | Matches Epic **doors open** (**1:20 PM ET** / **6:20 PM UK**) |
-| Event start | Still **2:00 PM ET** / **7:00 PM UK** (Epic) — not the billboard’s 1:20 stamp |
-| Watch = Drake’s Iceman Daytona | **Community theory** — strong visual chatter, **not** Epic-confirmed |
-| Captain X **is** Drake | **Unconfirmed** — Epic has not confirmed this |
-| Drake Icon Series outfit in files | **No** as of public file trackers checked **30 Nov 2026** |
+| Identity | **Official** — Drake is Captain X |
+| Concert / finale | **5 Dec · 2:00 PM ET** / **7:00 PM UK** (doors **1:20 PM ET** / **6:20 PM UK**) |
+| How to join | Discover → **Out of Time** playlist (console, PC, mobile) |
+| Drake skins / outfit names / prices | **Not announced** |
 
-## What’s officially known about Out of Time (5 Dec)
+Out of Time still leads straight into **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** the same calendar day.
 
-From Epic’s **[Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)** post and our event page:
+## Update — 2–3 December: Hotline Bling jacket tease (context)
+
+On **2 December 2026**, Captain X appeared on streamer **Lacy’s** stream and gave **Lacy** (and **StableRonaldo**) the **red Moncler puffer jacket** Drake wore in the **“Hotline Bling”** music video. That read as a **Hotline Bling-style skin** tease at the time. Skin names, styles, and prices are still **not announced**. Fans also guess songs such as **Hotline Bling** for the set — that is **speculation only**.
+
+## Lead-up teasers (billboards & sightings)
+
+Before the official name drop, Captain X billboards and sightings stacked up as breadcrumbs:
+
+- **Toronto** Out of Time board (**29/30 Nov**) with a chronograph face and **DEC 05 / 1:20PM EST** (Epic’s **doors-open** clock)
+- More city boards tied to Drake timestamp-song titles: **Charlotte**, **Dallas**, **Calabasas**, **New York**
+- A **London bus** placement fans linked to **“Nonstop”**
+- Appearances around **Houston / Atlanta / Las Vegas**, **Lil Wayne**, **Kai Cenat**, and others
+
+Those remain **real-world teaser history**. The identity question is now **settled**: Drake is Captain X.
+
+## What’s officially known about the 5 Dec show
+
+From Epic’s **[Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)** post and the Drake confirmation:
 
 - Playlist: **Chapter Finale — Out Of Time**, **Saturday 5 December 2026**
-- **Doors 1:20 PM ET** (**6:20 PM UK**); event **2:00 PM ET** (**7:00 PM UK**)
-- Captain X’s identity is revealed in a **one-time-only musical performance**. Trailer framing: Captain X removes the mask ahead of the performance. Official tagline asks who’s Captain X, what’s inside the Mega Chest, and what happens to the Seven
-- Epic: **the end of Chapter 7 and the beginning of something new**
-- **The Foundation** returns
-- Attendees get **one random unowned Gold Captain outfit** from this season plus the **Out of Time Loading Screen**. Epic’s listed pool includes **Solid Gold Miku**, **Solid Gold Kasane Teto**, **Solid Gold A$AP Rocky**, **Solid Gold Lil Uzi Vert**, and **Solid Gold Captain X**
+- **Doors 1:20 PM ET** (**6:20 PM UK**); event / concert **2:00 PM ET** (**7:00 PM UK**)
+- One-time musical performance — the Chapter 7 wrap; Epic: **the end of Chapter 7 and the beginning of something new**
+- **The Foundation** returns; story beats include the **Mega Chest** and **the Seven**
+- Attendees get **one random unowned Gold Captain outfit** from this season plus the **Out of Time Loading Screen**. Listed pool: **Solid Gold Miku**, **Solid Gold Kasane Teto**, **Solid Gold A$AP Rocky**, **Solid Gold Lil Uzi Vert**, and **Solid Gold Captain X**
 
-Captain X is the masked mystery captain of the **Treasure Hunters** mini-season. **Solid Gold Captain X** has been dropping from chests since **28 Nov** during **[Golden Week](/leaks/fortnite-golden-week-november-2026)**. Real musicians **A$AP Rocky** and **Lil Uzi Vert** already got captains, ships, and gold skins this mini-season — which is why many players expect Captain X to also be a real artist.
+Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** before doors: **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK**) — **20×** Gold Outfits, **10×** Pirate Shop Access, **10×** Gold Vehicles.
 
-Public teasers (not a name): Captain X appeared alongside **Lil Wayne**; on **28 Nov** Captain X appeared on **Kai Cenat’s** stream with **“December 5th — Don’t Be Late.”** Also reported at real-world appearances (Streamer Awards, Las Vegas Grand Prix) and leaving Electric Lady Studios. Those are teasers; the mask stays on until the show.
+## Drake’s Fortnite history
 
-Treasure Hours context before doors: **[Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)**.
-
-## Why people think it’s Drake (speculation only)
-
-Everything in this section is a **fan / community theory**, **not** an Epic identity announcement and **not** a datamine that names Drake.
-
-1. **The billboard watch** — community reports identify it with Drake’s **Iceman-era** custom Daytona. It is a strong hint, but still a theory.
-2. **Lil Wayne pairing** — Captain X was teased alongside Lil Wayne. Wayne signed Drake to Young Money; players read that as a breadcrumb.
-3. **Jam Track chatter** — community speculation also points to a Jam Track tied to Solid Gold Captain X / chests, **“I Follow Rivers”** by **Lykke Li**, a song Drake samples on **“Janice STFU.”** Same theory is covered on the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
-4. **Musician captains this season** — A$AP Rocky and Lil Uzi Vert already got the captain treatment; a musical unmask on **5 Dec** fits another artist.
-5. **Musical performance reveal** — Epic confirmed the identity drop is a **one-time-only musical performance**, which strengthens the musician theory without naming who.
-
-Other names have been suggested (including **Travis Scott**). Travis already has a Fortnite skin and has done a concert event. None of those identities are confirmed; the mask is still **unconfirmed**.
-
-## Drake’s actual Fortnite history
-
-- **2018:** Drake played Fortnite on stream with **Ninja** — a huge mainstream moment for the game. He does **not** currently have a playable Drake Icon Series outfit.
-- **May 2020:** **Toosie Slide** became an **Icon Series emote** (the song/dance). That is the **only** official Drake Icon Series item. Toosie Slide has returned to the Item Shop over the years; check the [Item Shop tracker](/tools/item-shop) for whether it is in the shop now.
-- **2026:** Drake’s **Iceman** era/album. The Toronto billboard watch is being compared to his Iceman **1-of-1 Daytona**. That comparison is still **unconfirmed**.
+- **2018:** Drake played Fortnite on stream with **Ninja**
+- **May 2020:** **Toosie Slide** Icon Series emote — still the **only** official Drake Icon Series item in the locker today
+- **2026:** Captain X season arc → **official** Drake identity + **5 Dec** concert
 
 ### Don’t get confused by name-alikes
 
 - **Champion Drake** — FNCS / competitive-themed outfit. **Not** the musician.
-- **Sgt. Drake** — a duck/bird outfit in a recent shop section. **Not** the musician.
+- **Sgt. Drake** — a duck/bird outfit. **Not** the musician.
 
-Neither is a Drake Icon Series skin.
+## What is still NOT confirmed
 
-## What is NOT confirmed
-
-- **Captain X’s identity** — still unknown until the **5 Dec** musical unmask
-- **Any Drake Icon Series outfit** — there is **no** Drake Icon Series outfit in the game files as of the latest public file trackers checked **30 Nov 2026** (latest listed file additions on **28 Nov** included Solid Gold Captain X and others, **not** Drake). No Drake Icon Series outfit has been found in the files
-- **Shop date, price, styles, or bundle** for a hypothetical Drake outfit — none have been announced or found in files
-- **Fan / concept “Drake Icon Series Skin x Fortnite” 3D renders** circulating around **29 Nov** — these look like **fan/concept art** (artist watermark), **not** a datamine. Fan art is **not** a file leak
-
-**If** Captain X is Drake, an Icon Series Drake outfit would be the obvious follow-up — that is **speculation**. No name, price, styles, or release date exists in official materials or public files for such a skin.
+- **Any new Drake Icon Series outfit** — names, styles, shop date, and **prices** are **not announced**
+- **Setlist** — fan guesses (including **Hotline Bling**) are **speculation only**
+- Fan / concept 3D “Drake Icon Series” renders — **not** datamines
 
 ## What to watch on 5 December
 
-1. The **one-time musical performance** — that is when Epic says Captain X unmasks. Until then, every identity claim is still theory.
-2. **Free attendance reward** — one random unowned Gold Captain from this season’s pool (which **can** include **Solid Gold Captain X** if you do not already own it) plus the Out of Time Loading Screen. Details: [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
-3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)** / **[Golden Week](/leaks/fortnite-golden-week-november-2026)**, and **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)** — those are separate from the identity reveal.
+1. The **Out of Time** Drake concert / Captain X show at **2:00 PM ET**
+2. **Free attendance reward** — one random unowned Gold Captain + Out of Time Loading Screen — details on the **[event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**
+3. Same-day stack: **[Community Day](/leaks/fortnite-community-day-golden-umbrella)**, final **[Treasure Hours](/leaks/pirate-shop-power-hours)**, and **[Fortnite Infinite: Season 1](/leaks/fortnite-infinite-season-1)**
 
 ## Quick FAQ
 
-**Is Drake Captain X in Fortnite?**
-**Unknown.** Community reports (Toronto billboard watch, Lil Wayne teaser, Jam Track chatter) make Drake a leading theory. **Epic has not confirmed** the identity. The reveal is the **5 Dec** musical performance.
+**Is Drake Captain X?**
+**Yes (official).** Fortnite confirmed on **4 December 2026** that **Drake is Captain X**.
 
-**Did Drake get an Icon Series skin?**
-**No playable Drake Icon Series outfit** exists in files or the shop as of **30 Nov 2026**. The only official Drake Icon Series item is the **Toosie Slide** emote (**May 2020**). Fan 3D renders are **not** leaks.
+**What time is the Drake Fortnite concert?**
+**Saturday 5 December 2026 at 2:00 PM ET** (**7:00 PM UK / 19:00 UTC**). Doors **1:20 PM ET** (**6:20 PM UK**). Same show as **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)**.
 
-**When is the Captain X reveal?**
-**Saturday 5 December 2026**, during the **Out of Time** Chapter Finale — a **one-time-only musical performance**.
+**Is there a Drake skin?**
+**Not announced.** No Drake outfit names or prices are out. The earlier Hotline Bling jacket tease on Lacy’s stream is context only. The only Drake Icon Series item today is the **Toosie Slide** emote.
 
-**What time is it in the UK?**
-Doors **6:20 PM GMT**; event **7:00 PM GMT**. (ET: doors **1:20 PM**, event **2:00 PM**.)
-
-**Is the Toronto billboard official?**
-It is a **real-world Fortnite Out of Time promo board** spotted in Toronto, timed to Epic’s teaser window and matching the **doors-open** clock. It does **not** print Drake’s name. Treating the watch as Drake’s Daytona is **community speculation**.
-
-**What is Toosie Slide vs a Drake skin?**
-**Toosie Slide** is an Icon Series **emote**. A Drake **outfit** would be a separate cosmetic — and **no** such outfit is in public files right now.
+**How do I watch?**
+Open Fortnite → Discover → **Out of Time** playlist. Finish other By Epic matches before **1:20 PM ET**.
 
 **Will I get Solid Gold Captain X for free?**
-Attendees get **one random** unowned Gold Captain from Epic’s season pool (which includes Solid Gold Captain X among others). You do **not** pick which one. See the [event page](/leaks/fortnite-out-of-time-live-event-captain-x-reveal).
+Attendees get **one random** unowned Gold Captain from Epic’s season pool (which includes Solid Gold Captain X among others). You do **not** pick which one.
 
 ## Sources
 
 - Epic Games: [Out of Time Chapter Finale Event](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5)
-- Community reports of the Toronto Out of Time billboard (described in our own words; overnight **29/30 Nov 2026**)
-- Cross-links: [Out of Time / Captain X event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
+- Fortnite / Epic confirmation that Drake is Captain X (**4 Dec 2026**)
+- Cross-links: [Out of Time event](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1) · [Pirate Shop Power Hours](/leaks/pirate-shop-power-hours)
 
-**Filed:** 30 November 2026. **Updated:** 3 December 2026. Status: **Watching** (billboard + Hotline Bling jacket tease; identity **unconfirmed**).
+**Filed:** 30 November 2026. **Confirmed:** 4 December 2026. **Updated:** 4 December 2026. Status: **Watching** (identity official; concert still ahead; skins **not announced**).
 `,
   },
   {
     slug: 'fortnite-out-of-time-live-event-captain-x-reveal',
     title:
-      'Fortnite Out of Time Live Event (Dec 5): Times, Free Gold Captain Skin & Captain X Reveal',
+      'Fortnite Out of Time Live Event Dec 5: Drake Concert Time, Free Gold Captain & Treasure Hours',
     excerpt:
-      'Official: Out Of Time is 5 Dec 2026 — doors 1:20 PM ET / event 2:00 PM ET. Final Treasure Hours 11:20 AM ET (16:20 UK) for 2 hours only: Gold Outfits 20×, Pirate Shop Access 10×, Gold Vehicles 10× (will not repeat). Free Hope Pickaxe login until 4 Dec 11:59 PM ET. Captain X musical reveal + free Gold Captain for attendees.',
+      'Official: Out of Time = Drake concert on 5 Dec 2026 — doors 1:20 PM ET / show 2:00 PM ET (7:00 PM UK). Drake is Captain X. Final Treasure Hours 11:20 AM–1:20 PM ET: Gold 20×, Access 10×, Vehicles 10×. Free Hope Pickaxe through 4 Dec 11:59 PM ET. Official Spotify countdown playlist live.',
     category: 'season',
     status: 'watching',
     date: '2026-11-28',
@@ -1133,6 +1145,15 @@ Attendees get **one random** unowned Gold Captain from Epic’s season pool (whi
       'the foundation fortnite event',
     ],
     content: `
+
+## Update — 4 December: Drake is Captain X + same-show concert
+
+Fortnite **officially confirmed** that **Drake is Captain X**. The **Drake × Fortnite concert** on **5 December at 2:00 PM ET** (**7:00 PM UK**) **is** this **Out of Time** finale — same playlist, doors, and start time as Epic’s [Out of Time Chapter Finale](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5) post. Full identity / skin write-up: **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**.
+
+Fortnite also published an official **“Countdown to Out of Time”** Spotify playlist ([listen](https://open.spotify.com/playlist/7AscIavKNgU3gJAvjfGddA)) featuring **Eminem**, **Travis Scott**, **Playboi Carti**, **Hatsune Miku**, **Ariana Grande**, and more. Tracks run roughly in chronological order of Fortnite’s past live concerts — from **Marshmello (2019)** up through **Playboi Carti & Hatsune Miku** during Zero Hour. Fans read that as a hint the finale will nod to past concerts — that reading is **speculation**.
+
+Final **[Treasure Hours](/leaks/pirate-shop-power-hours)** on **5 Dec** remain **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK / UTC**): **10×** Pirate Shop Access, **10×** Gold Vehicles, **20×** Gold Outfits.
+
 ## Update — 2 December: final Treasure Hours multipliers + Hope Pickaxe
 
 Epic has now locked the **final boost** window on **5 December**:
@@ -1156,7 +1177,7 @@ Epic’s official Out of Time event teaser (with sound) on **1 December 2026** s
 
 ## Update — 30 November: Toronto billboard watch teaser
 
-A Fortnite **Out of Time** digital billboard was spotted in **Toronto** overnight **29/30 November**, promoting **LIVE IN FORTNITE** with a large chronograph watch face and **DEC 05 / 1:20PM EST** (Epic’s **doors-open** clock, not the **2:00 PM ET** start). Community reports are reading the watch as Drake’s Iceman-era custom Daytona — a strong visual hint, **not** a name confirmation. Epic still has **not** said who Captain X is. Full Drake / billboard write-up: **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+A Fortnite **Out of Time** digital billboard was spotted in **Toronto** overnight **29/30 November**, promoting **LIVE IN FORTNITE** with a large chronograph watch face and **DEC 05 / 1:20PM EST** (Epic’s **doors-open** clock, not the **2:00 PM ET** start). Community reports are reading the watch as Drake’s Iceman-era custom Daytona — a strong visual hint, **not** a name confirmation. That board was a teaser breadcrumb; Fortnite has since confirmed **Drake is Captain X**. Full write-up: **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**.
 
 ## Update — 28 November: Epic reveals event details
 
@@ -1212,7 +1233,7 @@ Epic’s **final** window is now locked: **11:20 AM ET** / **16:20 UK** on **5 D
 **Confirmed (Epic):**
 - Playlist **Chapter Finale — Out Of Time** on **5 December 2026**
 - **Doors 1:20 PM ET** · event **2:00 PM ET**
-- **Captain X** unmasks in a **one-time-only musical performance**
+- **Captain X** unmasks in a **one-time-only musical performance** — **Drake is Captain X** (official **4 Dec**); the musical show **is** the Drake concert at **2:00 PM ET**
 - Story beats include the **Mega Chest**, **the Seven**, and **The Foundation** returning
 - **Free** random unowned **Gold Captain** outfit + **Out of Time Loading Screen** for attendees ([Epic post](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5))
 - Final Treasure Hours: **11:20 AM ET** / **16:20 UK**, **2 hours only**, **Gold 20×** / **Access 10×** / **Gold Vehicles 10×** (**will not repeat**)
@@ -1223,20 +1244,18 @@ Epic’s **final** window is now locked: **11:20 AM ET** / **16:20 UK** on **5 D
 **Tease / rumour (labelled):**
 - Epic newsfeed **“The epic conclusion of all Fortnite Chapters begins December 5”** — community talk that this wraps the whole chapter era; stick to the quote
 - Epic staffer **snow biome** hint for the Chapter 8 map — **tease only**
-- **30 Nov** Toronto Out of Time billboard (watch face → Drake chatter) — **not** a name confirmation; see **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**
+- **4 Dec:** Drake confirmed as Captain X; concert = this show — **[Drake page](/leaks/fortnite-drake-captain-x)**
+- Official Spotify **Countdown to Out of Time** playlist — past-concert nod is **fan speculation**
+- **30 Nov** Toronto Out of Time billboard — now historical teaser context
 - Exact show length, full script, and post-event maintenance start — **not announced**
 
 ## Captain X teasers (reported 27–28 Nov)
 
 Captain X teasers have been showing up on big streamer broadcasts. On **28 November**, Captain X appeared on **Kai Cenat’s** stream with the message **“December 5th — Don’t Be Late.”** Earlier, Captain X had been seen alongside **Lil Wayne**. Treat those as public teaser appearances, not as a name reveal — the mask stays on until the **5 Dec** musical performance.
 
-## Fan theory (speculation only — not a leak)
+## Identity lead-up (now confirmed)
 
-**Label clearly:** the following is a **fan theory**, **not** a datamine confirmation and **not** an Epic identity announcement.
-
-Many players theorise Captain X is a **music artist**, with **Drake** often named, because of the **Lil Wayne** teaser pairing and because a Jam Track tied to Captain X is **“I Follow Rivers”** by **Lykke Li** — a song Drake samples on **“Janice STFU.”** Epic’s confirmation that the reveal is a **one-time-only musical performance**, plus **“the end of Chapter 7 and the beginning of something new…”**, **strengthens** that musician theory but **does not confirm** who is under the mask.
-
-**Additional speculation (30 Nov):** the Toronto Out of Time billboard’s chronograph is being identified by community reports as Drake’s Iceman-era custom Daytona. That is still **not** a name confirmation — see **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)** for the full billboard write-up. **Nothing is confirmed** about the identity until Epic shows it on **5 December**.
+The **Lil Wayne** pairing, Jam Track chatter around **“I Follow Rivers”**, and the **Toronto** billboard watch were the breadcrumbs fans followed before Fortnite’s **4 December** confirmation. That trail is archived on **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**. What remains open: **Drake outfit names / prices** and the live show itself on **5 December**.
 
 ## How to watch / tips
 
@@ -1266,7 +1285,7 @@ Many players theorise Captain X is a **music artist**, with **Drake** often name
 **1:20 PM ET** on **5 December** (**6:20 PM UK / 10:20 AM PT**). Epic advises arriving early to explore, duel, and find secrets before the **2:00 PM ET** start.
 
 **What time is it in the UK?**
-Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before it is **16:00–18:20 UK**.
+Doors **6:20 PM GMT**; event **7:00 PM GMT**. The final Treasure Hours before it are **16:20–18:20 UK**.
 
 **Do you get a free skin for watching the Fortnite live event?**
 **Yes (official).** Attend and you get **one random Gold Captain outfit from this season that you do not already own**, plus the **Out of Time Loading Screen**. It is random among unowned season Gold Captains — you do not choose. Context: [Golden Week](/leaks/fortnite-golden-week-november-2026) · [Power Hours](/leaks/pirate-shop-power-hours).
@@ -1275,7 +1294,7 @@ Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before i
 **Yes** — Epic says **The Foundation** returns during Out of Time.
 
 **Who is Captain X?**
-**Unknown until 5 December.** Epic will reveal who’s behind the mask in a **one-time-only musical performance**. Streamer teasers do not name the person. Music-artist / Drake chatter is **fan speculation only** — the musical-performance framing strengthens that theory but does **not** confirm an identity. The **30 Nov** Toronto billboard watch teaser is more of the same: a strong community hint, **not** an Epic name drop — details on **[Is Drake Captain X?](/leaks/fortnite-drake-captain-x)**.
+**Drake (official as of 4 Dec 2026).** The **5 December** show is the live Drake concert / unmask inside **Out of Time**. Skin names and prices are still **not announced** — see **[Drake is Captain X](/leaks/fortnite-drake-captain-x)**.
 
 **Is there a special Treasure Hour?**
 **Yes** — **11:20 AM ET** (**16:20 UK**) on **5 December** for **2 hours only** (**will not repeat**): **Gold Outfits 20×**, **Pirate Shop Access 10×**, **Gold Vehicles 10×**.
@@ -1283,7 +1302,7 @@ Doors **6:20 PM GMT**; event **7:00 PM GMT**. The special Treasure Hour before i
 **Is this the end of Chapter 7?**
 Epic calls it **the end of Chapter 7 and the beginning of something new**, ahead of **[Chapter 8 Season 1](/leaks/fortnite-chapter-8-season-2-release-date)** on the **same calendar day**. The newsfeed line about the **“epic conclusion of all Fortnite Chapters”** is quoted as-is — do not treat it as a full lore manifesto beyond Epic’s words. Exact downtime for the chapter flip is **not announced**.
 
-**Filed:** 28 November 2026. **Updated:** 2 December 2026. Status: **Watching**.
+**Filed:** 28 November 2026. **Updated:** 4 December 2026. Status: **Watching**.
 `,
   },
   {
@@ -2765,6 +2784,10 @@ Files also reference a **“Seasonal Locker Filter”** tagged **winterfest / ch
 | Cabin / daily presents | **Not confirmed** |
 
 
+## Portal teaser date note (unconfirmed)
+
+Infinite teaser files also list a slot around **27 December** — possibly a **placeholder** or Winterfest-related; that reading is **speculation**. See **[Fortnite Infinite Season 1](/leaks/fortnite-infinite-season-1)**.
+
 ## Santa / Family Guy tease (2 Dec)
 
 Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1–2 December 2026** — widely expected to be **Santa Peter Griffin** and tagged by leakers as a likely first Winterfest 2026 skin. Full write-up: **[Santa Peter Griffin](/leaks/santa-peter-griffin-fortnite-skin-family-guy)**. Release date and price for that outfit are **not announced**; this page’s **17 Dec** Winterfest window remains the leaked holiday calendar to watch.
@@ -2775,7 +2798,7 @@ Family Guy and Fortnite teased a **Santa-themed Family Guy outfit** around **1�
 - Live announce path: [News](/news)
 - Mid‑season cadence: [Captain’s Days](/leaks/captain-days-content-stack)
 
-**Filed:** 12 November 2026. **Updated:** 2 December 2026. Status: **Unconfirmed**.
+**Filed:** 12 November 2026. **Updated:** 4 December 2026. Status: **Unconfirmed**.
 `,
   },
   {
@@ -3422,9 +3445,9 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
   {
     slug: 'upcoming-item-shop-leaks',
     title:
-      'Upcoming Fortnite Item Shop Leaks — Dec 5–8 Schedule, Suisei Return & Angry Birds',
+      'Upcoming Fortnite Item Shop Leaks — Dec 4 Eminem & Star Wars Returns + Dec 5–8',
     excerpt:
-      'Leaked week: 5 Dec Elf on the Shelf (Sidekicks), 6 Dec Fubuki & Pekora, 7 Dec Chill Vibez Pack (~1,000 days), 8 Dec Game of Thrones. 2 Dec night shop: Suisei return, new ICON emote, ICON refresh, Agata. CORTIS “RED RED” emote 3 Dec. Angry Birds cosmetics leaked for 16 Dec. Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
+      '4 Dec shop (00:00 UTC): Eminem, Star Wars: The Clone Wars, and The Mandalorian returned. Still ahead: 5 Dec Elf on the Shelf, 6 Dec Fubuki & Pekora, 7 Dec Chill Vibez, 8 Dec Game of Thrones, Angry Birds cosmetics ~16 Dec. Free Hope Pickaxe through 4 Dec 11:59 PM ET.',
     category: 'shop',
     status: 'watching',
     date: '2026-12-03',
@@ -3495,6 +3518,28 @@ Filed 7 Nov as “one more day” on Gold A$AP Rocky; on **8 November 2026** (ar
       'agata fortnite',
     ],
     content: `
+## Update — 4 December
+
+### 4 December shop (00:00 UTC)
+
+The **4 December 2026** shop reset (**00:00 UTC**) brought back:
+
+- **Eminem** items
+- **Star Wars: The Clone Wars** items
+- **The Mandalorian** items
+
+Confirm every tile and leave timer on the [Item Shop tracker](/tools/item-shop).
+
+### Still ahead (leaked / watching)
+
+| Shop day (00:00 UTC) | What’s listed | Page |
+| --- | --- | --- |
+| **5 Dec** | **[Elf on the Shelf](/leaks/elf-on-the-shelf-fortnite-scout-elf-sidekick)** (Sidekicks) | Scout Elf |
+| **6 Dec** | **[Fubuki & Pekora](/leaks/hololive-fubuki-pekora-fortnite-collab)** | Hololive |
+| **7 Dec** | **Chill Vibez Pack** (~1,000 days; price **not announced**) | This page |
+| **8 Dec** | **[Game of Thrones](/leaks/game-of-thrones-fortnite-skins-return)** | Ice and Fire return |
+| **~16 Dec** | **[Angry Birds](/leaks/angry-birds-fortnite-egg-wars)** cosmetics (leaked / teased) | Egg Wars |
+
 ## Update — 3 December
 
 ### 2 December night shop
@@ -3756,7 +3801,7 @@ Season beat: **Friendship Villa** (Miku + Teto) — [Kasane Teto page](/leaks/ka
 
 Watch order only — confirm after reset (**~00:00 UK** / Epic’s **7 PM ET** collab drops). Prices: [Item Shop tracker](/tools/item-shop). Season: [Treasure Hunters guide](/guides/season/fortnite-treasure-hunters) · [Captain’s Days](/leaks/captain-days-content-stack) · [Out of Time finale](/leaks/fortnite-out-of-time-live-event-captain-x-reveal) · [Infinite Season 1](/leaks/fortnite-infinite-season-1).
 
-**Updated:** 3 December 2026.
+**Updated:** 4 December 2026.
 `,
   },
   {
@@ -3868,7 +3913,7 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
     category: 'shop',
     status: 'watching',
     date: '2026-11-28',
-    confirmedDate: '2026-11-07',
+    confirmedDate: '2026-12-04',
     readTime: 5,
     featured: true,
     image: '/images/guides/pirate-shop-access.jpg',
@@ -3890,6 +3935,19 @@ Map context: [interactive map](/fortnite-map) · season loot notes: [season hub]
       'hope pickaxe fortnite',
     ],
     content: `
+## Update — 4 December: final Treasure Hours re-confirmed
+
+Epic’s **4 December** blog / schedule notes re-confirm the **final Treasure Hours** on **5 December 2026**:
+
+| Detail | Value |
+| --- | --- |
+| **When** | **11:20 AM–1:20 PM ET** (**4:20–6:20 PM UK / UTC**) |
+| **Pirate Shop Access** | **10×** |
+| **Gold Vehicles** | **10×** |
+| **Gold Outfits** | **20×** |
+
+Same window as before — times and multipliers unchanged. Out of Time doors follow at **1:20 PM ET**.
+
 ## Update — 2 December: final 5 Dec 20× window locked
 
 Epic’s **final** Treasure Hours boost before **[Out of Time](/leaks/fortnite-out-of-time-live-event-captain-x-reveal)** is now specified:
@@ -3977,7 +4035,7 @@ They are **expected** to match **14 Nov** (**1.5× Token**, **7.5× Gold**) and 
 
 We’ll keep this page updated — future Power Hours windows and multipliers will be added here when Epic announces them.
 
-**Filed:** 4 November 2026. **Updated:** 2 December 2026. Status: **Watching** — confirm the **5 Dec 20×** window in‑client when it opens.
+**Filed:** 4 November 2026. **Updated:** 4 December 2026. Status: **Watching** — final **5 Dec** window re-confirmed (**20×** Gold / **10×** Access / **10×** Vehicles).
 `,
   },
   {
